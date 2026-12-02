@@ -35,6 +35,7 @@ import changelog  # noqa: E402
 import geo  # noqa: E402
 import analysis  # noqa: E402
 import serial_killers  # noqa: E402
+import books  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA_FILE = os.path.join(ROOT, 'data', 'cases.json')
@@ -1050,6 +1051,8 @@ def render_case(c, related, state_links, region_counts):
       {sources_html(c)}
 
       {help_html(c)}
+
+      {books.books_html(c)}
 
       <p class="case-updated">Entry last updated {mod_h}.</p>
 
