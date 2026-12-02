@@ -101,6 +101,28 @@ SEARCH_URL = f'https://www.amazon.com/s?k=true+crime+cold+case+books&i=stripbook
 LINK_ATTRS = 'target="_blank" rel="sponsored nofollow noopener"'
 
 
+# Top sticky bar: shown below the sticky site header once the CTA has scrolled up out of view,
+# hidden again while the CTA or the further-reading list is on screen. Dismissal lasts for the
+# browser session. The bottom of the viewport is left to Mediavine's sticky ad.
+BAR_JS = ("(function(){function init(){var bar=document.getElementById('aff-bar'),cta=document.getElementById('amazon-cta'),"
+          "rd=document.querySelector('.case-reading'),hd=document.querySelector('.site-header');"
+          "if(!bar||!cta||!('IntersectionObserver' in window))return;"
+          "try{if(sessionStorage.getItem('affBarClosed'))return;}catch(e){}"
+          "var closed=false,above=false,inView={};"
+          "function place(){bar.style.top=(hd?hd.offsetHeight:0)+'px';}"
+          "function upd(){bar.hidden=closed||!above||inView.c||inView.r;}"
+          "place();window.addEventListener('resize',place);"
+          "bar.querySelector('.aff-bar-close').addEventListener('click',function(){closed=true;upd();"
+          "try{sessionStorage.setItem('affBarClosed','1');}catch(e){}});"
+          "new IntersectionObserver(function(es){es.forEach(function(x){var k=x.target===cta?'c':'r';"
+          "inView[k]=x.isIntersecting;if(k==='c')above=!x.isIntersecting&&x.boundingClientRect.top<0;});upd();},"
+          "{threshold:0}).observe(cta);"
+          "if(rd)new IntersectionObserver(function(es){es.forEach(function(x){inView.r=x.isIntersecting;});upd();},"
+          "{threshold:0}).observe(rd);}"
+          "if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init);else init();"
+          "})();")
+
+
 def cta_html(c):
     """Button under the case summary: the book about this case if there is one, else a book search."""
     own = CASE_BOOKS.get(c['id'], [])
@@ -109,10 +131,21 @@ def cta_html(c):
         href, label = url(asin), f'Read {e(title)} on Amazon'
     else:
         href, label = SEARCH_URL, 'Browse true crime books on Amazon'
-    return f'''<div class="top-cta" data-mediavine-no-ads>
+    bar_label = 'The book about this case' if own else 'True crime reading'
+    short = 'Get the book on Amazon' if own else 'True crime books on Amazon'
+    return f'''<div class="top-cta" id="amazon-cta" data-mediavine-no-ads>
         <a class="cta-btn" href="{href}" {LINK_ATTRS}>{label}</a>
         <span class="cta-disc">Affiliate link. As an Amazon Associate, ColdCaseIndex earns from qualifying purchases.</span>
-      </div>'''
+      </div>
+      <div class="aff-bar" id="aff-bar" hidden data-mediavine-no-ads>
+        <div class="aff-bar-inner">
+          <span class="aff-bar-label">{bar_label}</span>
+          <a class="aff-bar-btn" href="{href}" {LINK_ATTRS}><span class="aff-long">{label}</span><span class="aff-short">{short}</span></a>
+          <a class="aff-bar-disc" href="../../privacy/#affiliate-links">Affiliate link</a>
+          <button type="button" class="aff-bar-close" aria-label="Dismiss">&times;</button>
+        </div>
+      </div>
+      <script>{BAR_JS}</script>'''
 
 
 def books_html(c):

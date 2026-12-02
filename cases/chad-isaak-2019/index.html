@@ -34,7 +34,7 @@
 <link rel="manifest" href="/manifest.json">
 <link rel="alternate" type="application/atom+xml" title="ColdCaseIndex updates" href="/feed.xml">
 
-<link rel="stylesheet" href="../../site.css?v=f91a5c65eb">
+<link rel="stylesheet" href="../../site.css?v=96bbb93042">
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
@@ -184,10 +184,19 @@
 
       <p class="case-summary">Four employees of RJR Maintenance and Management in Mandan, North Dakota, were shot and stabbed to death on April 1, 2019. Washburn chiropractor Chad Isaak, whose mobile home sat on a property RJR managed, was convicted of four murders in August 2021 and sentenced to four consecutive life terms. He died in prison in July 2022; his conviction stands.</p>
 
-      <div class="top-cta" data-mediavine-no-ads>
+      <div class="top-cta" id="amazon-cta" data-mediavine-no-ads>
         <a class="cta-btn" href="https://www.amazon.com/s?k=true+crime+cold+case+books&i=stripbooks&tag=coldcaseindex-20" target="_blank" rel="sponsored nofollow noopener">Browse true crime books on Amazon</a>
         <span class="cta-disc">Affiliate link. As an Amazon Associate, ColdCaseIndex earns from qualifying purchases.</span>
       </div>
+      <div class="aff-bar" id="aff-bar" hidden data-mediavine-no-ads>
+        <div class="aff-bar-inner">
+          <span class="aff-bar-label">True crime reading</span>
+          <a class="aff-bar-btn" href="https://www.amazon.com/s?k=true+crime+cold+case+books&i=stripbooks&tag=coldcaseindex-20" target="_blank" rel="sponsored nofollow noopener"><span class="aff-long">Browse true crime books on Amazon</span><span class="aff-short">True crime books on Amazon</span></a>
+          <a class="aff-bar-disc" href="../../privacy/#affiliate-links">Affiliate link</a>
+          <button type="button" class="aff-bar-close" aria-label="Dismiss">&times;</button>
+        </div>
+      </div>
+      <script>(function(){function init(){var bar=document.getElementById('aff-bar'),cta=document.getElementById('amazon-cta'),rd=document.querySelector('.case-reading'),hd=document.querySelector('.site-header');if(!bar||!cta||!('IntersectionObserver' in window))return;try{if(sessionStorage.getItem('affBarClosed'))return;}catch(e){}var closed=false,above=false,inView={};function place(){bar.style.top=(hd?hd.offsetHeight:0)+'px';}function upd(){bar.hidden=closed||!above||inView.c||inView.r;}place();window.addEventListener('resize',place);bar.querySelector('.aff-bar-close').addEventListener('click',function(){closed=true;upd();try{sessionStorage.setItem('affBarClosed','1');}catch(e){}});new IntersectionObserver(function(es){es.forEach(function(x){var k=x.target===cta?'c':'r';inView[k]=x.isIntersecting;if(k==='c')above=!x.isIntersecting&&x.boundingClientRect.top<0;});upd();},{threshold:0}).observe(cta);if(rd)new IntersectionObserver(function(es){es.forEach(function(x){inView.r=x.isIntersecting;});upd();},{threshold:0}).observe(rd);}if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init);else init();})();</script>
 
       <dl class="case-details-grid">
         <div class="case-detail-item">
