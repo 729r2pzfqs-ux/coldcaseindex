@@ -97,21 +97,38 @@ def url(asin):
     return f'https://www.amazon.com/dp/{asin}?tag={TAG}'
 
 
+SEARCH_URL = f'https://www.amazon.com/s?k=true+crime+cold+case+books&i=stripbooks&tag={TAG}'
+LINK_ATTRS = 'target="_blank" rel="sponsored nofollow noopener"'
+
+
+def cta_html(c):
+    """Button under the case summary: the book about this case if there is one, else a book search."""
+    own = CASE_BOOKS.get(c['id'], [])
+    if own:
+        asin, title, _a, _b = BOOKS[own[0]]
+        href, label = url(asin), f'Read {e(title)} on Amazon'
+    else:
+        href, label = SEARCH_URL, 'Browse true crime books on Amazon'
+    return f'''<div class="top-cta" data-mediavine-no-ads>
+        <a class="cta-btn" href="{href}" {LINK_ATTRS}>{label}</a>
+        <span class="cta-disc">Affiliate link. As an Amazon Associate, ColdCaseIndex earns from qualifying purchases.</span>
+      </div>'''
+
+
 def books_html(c):
-    cards = []
+    """Plain further-reading list lower on the page."""
     own = set(CASE_BOOKS.get(c['id'], []))
+    items = []
     for k in pick(c):
         asin, title, author, blurb = BOOKS[k]
-        label = '<span class="book-label">About this case</span>' if k in own else ''
-        cards.append(f'''<a class="book-card" href="{url(asin)}" target="_blank" rel="sponsored nofollow noopener">
-            {label}<span class="book-title">{e(title)}</span>
-            <span class="book-author">{e(author)}</span>
-            <span class="book-blurb">{e(blurb)}</span>
-            <span class="book-cta">View on Amazon &rarr;</span>
-          </a>''')
-    return f'''<div class="case-books" data-mediavine-no-ads>
-        <h2 class="section-label">Recommended books</h2>
-        <p class="case-books-note">Further reading on cold case investigation and true crime, chosen for the kind of case this is.</p>
-        <div class="book-grid">{''.join(cards)}</div>
-        <p class="case-books-disclosure">{DISCLOSURE} Links open Amazon.com.</p>
+        tag = ' <span class="reading-tag">(about this case)</span>' if k in own else ''
+        items.append(f'<li><a href="{url(asin)}" {LINK_ATTRS}><cite>{e(title)}</cite></a> '
+                     f'by {e(author)}{tag}. {e(blurb)}</li>')
+    return f'''<div class="case-reading">
+        <h2 class="section-label">Further reading</h2>
+        <ul class="reading-list">
+          {''.join(items)}
+        </ul>
+        <p class="case-reading-more">More on cold case investigation: <a href="{SEARCH_URL}" {LINK_ATTRS}>browse true crime books on Amazon</a>.</p>
+        <p class="case-reading-disc">{DISCLOSURE}</p>
       </div>'''

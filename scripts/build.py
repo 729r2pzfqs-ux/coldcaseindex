@@ -1036,6 +1036,8 @@ def render_case(c, related, state_links, region_counts):
 
       <p class="case-summary">{e(c.get('summary') or '')}</p>
 
+      {books.cta_html(c)}
+
       <dl class="case-details-grid">
         {grid}
       </dl>
