@@ -865,9 +865,9 @@ dl.case-details-grid dd { margin: 0; }
 /* Amazon affiliate: top CTA and further reading */
 .top-cta {
   display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: var(--space-2) var(--space-3);
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--space-2);
   margin: 0 0 var(--space-8);
 }
 .cta-btn {
@@ -891,11 +891,14 @@ dl.case-details-grid dd { margin: 0; }
   transform: translateY(-1px);
 }
 .cta-disc {
+  display: block;
   font-size: var(--text-xs);
   color: var(--color-text-faint);
+  line-height: 1.5;
 }
 @media (max-width: 640px) {
-  .cta-btn { flex: 1 1 100%; justify-content: center; text-align: center; }
+  .top-cta { align-items: stretch; }
+  .cta-btn { justify-content: center; text-align: center; }
 }
 .case-reading {
   margin-top: var(--space-10);

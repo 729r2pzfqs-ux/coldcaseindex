@@ -1068,9 +1068,9 @@ dl.case-details-grid dd { margin: 0; }
 .case-alias { font-family: var(--font-display); font-size: var(--text-lg); color: var(--color-text-muted); font-style: italic; margin-top: var(--space-2); }
 .top-cta {
 display: flex;
-flex-wrap: wrap;
-align-items: center;
-gap: var(--space-2) var(--space-3);
+flex-direction: column;
+align-items: flex-start;
+gap: var(--space-2);
 margin: 0 0 var(--space-8);
 }
 .cta-btn {
@@ -1094,11 +1094,14 @@ color: var(--color-text-inverse);
 transform: translateY(-1px);
 }
 .cta-disc {
+display: block;
 font-size: var(--text-xs);
 color: var(--color-text-faint);
+line-height: 1.5;
 }
 @media (max-width: 640px) {
-.cta-btn { flex: 1 1 100%; justify-content: center; text-align: center; }
+.top-cta { align-items: stretch; }
+.cta-btn { justify-content: center; text-align: center; }
 }
 .case-reading {
 margin-top: var(--space-10);
