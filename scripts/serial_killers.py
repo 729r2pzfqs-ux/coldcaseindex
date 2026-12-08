@@ -451,6 +451,16 @@ def list_entries(profiles):
 
 # ─────────────────────────── renderers ───────────────────────────
 
+def first_fit(*options, limit=158, floor=120):
+    """First option that fits the meta description limit and is not too short; else trim the first."""
+    opts = [' '.join(o.split()) for o in options]
+    for o in opts:
+        if floor <= len(o) <= limit:
+            return o
+    fitting = [o for o in opts if len(o) <= limit]
+    return max(fitting, key=len) if fitting else B.fit(opts[0], limit)
+
+
 def render_hub(profiles, serial_cases):
     prefix = '../'
     url = f'{B.BASE_URL}/{SECTION}/'
@@ -527,7 +537,7 @@ def render_hub(profiles, serial_cases):
                                canonical=url, prefix=prefix, body=body, schema=schema, active=NAV_LABEL)
 
 
-def render_state(state, profs, serial_cases, all_states):
+def render_state(state, profs, serial_cases, all_states, has_cases=True):
     prefix = '../../'
     slug = state_slug(state)
     url = f'{B.BASE_URL}/{SECTION}/{slug}/'
@@ -550,6 +560,7 @@ def render_state(state, profs, serial_cases, all_states):
       <div class="cases-grid">{''.join(B.case_card(c, prefix) for c in serial_cases)}</div>'''
     others = ''.join(f'<a href="../{state_slug(s)}/"><strong>{len(BY_STATE[s])}</strong> {e(s)}</a>'
                      for s in sorted(BY_STATE, key=lambda s: (-len(BY_STATE[s]), s)) if s != state)
+    state_link = f'<a href="{prefix}states/{slug}/">All {e(state)} cold cases</a>'
     if n:
         years = sorted(p['activeFrom'] for p in ordered)
         span = str(years[0]) if years[0] == years[-1] else f'{years[0]} to {years[-1]}'
@@ -557,9 +568,10 @@ def render_state(state, profs, serial_cases, all_states):
         caught = sum(1 for p in profs if p['_caught'])
         linked = sum(len(p['cases']) for p in profs)
         title = next(t for t in (f'{name}: {B.plural(n, "Documented Profile")}', f'{name} | {B.SITE}', name) if len(t) <= 60)
-        desc = B.fit(f'{B.plural(n, "documented serial killer")} in {state}, active {span}: '
-                     f'{", ".join(p["name"] for p in ordered[:3])}. Years active, victim counts, how each '
-                     f'was caught, legal outcome and sources.', 158)
+        lead = f'{B.plural(n, "documented serial killer")} in {state}, active {span}: {", ".join(p["name"] for p in ordered[:3])}.'
+        desc = first_fit(f'{lead} Years active, victim counts, how each was caught, legal outcome and sources.',
+                         f'{lead} Victim counts, capture, sentences and sources.',
+                         f'{lead} Victims, capture and sources.')
         intro = (f'{B.SITE} documents {B.plural(n, "serial killer")} whose murders took place in {e(state)}, '
                  f'with first known killings from {span}. {caught} of them {"was" if caught == 1 else "were"} '
                  f'caught; {B.plural(linked, "linked case file")} document their victims. The earliest series is '
@@ -574,12 +586,18 @@ def render_state(state, profs, serial_cases, all_states):
                             (sum(1 for p in profs if p['_alive']), 'still alive'), (linked, 'linked case files')])
     else:
         title = next(t for t in (f'{name} | {B.SITE}', name) if len(t) <= 60)
-        desc = B.fit(f'No serial killer profiles for {state} have been published yet. '
-                     f'{B.plural(len(serial_cases), "serial murder case file")} and '
-                     f'the state cold case list are available while profiles are researched.', 158)
+        files = (f'{B.plural(len(serial_cases), "serial murder case file")} and ' if serial_cases else '')
+        desc = first_fit(f'No serial killer profiles for {state} have been published yet. {files}'
+                         + ('the state cold case list are available while profiles are researched.' if has_cases
+                            else 'Profiles are added in order of public interest; see cold cases by state meanwhile.'),
+                         f'No serial killer profiles for {state} have been published yet. Profiles are added in '
+                         f'order of public interest.')
+        state_link = (f'<a href="{prefix}states/{slug}/">All {e(state)} cold cases</a>' if has_cases
+                      else f'<a href="{prefix}states/">Cold cases by state</a>')
         intro = (f'{B.SITE} has not yet published a serial killer profile for {e(state)}. Profiles are '
                  f'researched in order of public interest and this page will list them as they are added. '
-                 f'The <a href="{prefix}states/{slug}/">{e(state)} cold case list</a> is available now.')
+                 + (f'The <a href="{prefix}states/{slug}/">{e(state)} cold case list</a> is available now.' if has_cases
+                    else f'The index has no {e(state)} cold cases yet; <a href="{prefix}states/">cold cases by state</a> lists the states it covers.'))
         main = ''
         stats = ''
     body = f'''
@@ -593,7 +611,7 @@ def render_state(state, profs, serial_cases, all_states):
       {main}
       {cases_html}
       <h2 class="sub-heading">More</h2>
-      <div class="hub-links"><a href="{prefix}states/{slug}/">All {e(state)} cold cases</a>{section_links(prefix)}</div>
+      <div class="hub-links">{state_link}{section_links(prefix)}</div>
       <h2 class="sub-heading">Other states with profiles</h2>
       <div class="hub-links">{others}<a href="../">All states</a></div>
     </div>
@@ -789,7 +807,11 @@ def render_list(slug, title, h1, intro, entries):
     n = len(entries)
     indexable = n >= MIN_LIST
     names = ', '.join(p['name'] for p in entries[:3])
-    desc = B.fit(f'{B.plural(n, "serial killer")} on this list: {names}. {intro}', 158) if n else B.fit(f'{title}: {intro}', 158)
+    desc = (first_fit(f'{B.plural(n, "serial killer")} on this list: {names}. {intro}',
+                      f'{B.plural(n, "serial killer")} on this list, including {names}. Years active, victims, '
+                      f'legal outcome and sources for each.',
+                      f'{B.plural(n, "serial killer")} on this list, including {names}, with sources.')
+            if n else B.fit(f'{title}: {intro}', 158))
     answer = (f'{B.SITE} currently lists {B.plural(n, "serial killer")} in this group, out of '
               f'{len(PROFILES)} profiles. The list is computed from the dataset on every build, so it changes as '
               f'profiles are added.' if n else
@@ -1064,13 +1086,16 @@ def write_all(pages, cases, state_links):
     for c in serial_cases:
         by_state_cases[c['_region']].append(c)
     all_states = sorted(B.viz.STATE_ABBR)
+    # states with no cases have only a redirect stub under /states/, so don't link to it
+    case_regions = {c['_region'] for c in cases}
 
     pages.write(f'{SECTION}/index.html', render_hub(profiles, serial_cases), True, '0.8')
     live = set(RESERVED) | {'lists'}
     n_index = 0
     for s in all_states:
         slug = state_slug(s)
-        render, indexable = render_state(s, BY_STATE.get(s, []), sorted(by_state_cases.get(s, []), key=lambda c: -(c.get('year') or 0)), all_states)
+        render, indexable = render_state(s, BY_STATE.get(s, []), sorted(by_state_cases.get(s, []), key=lambda c: -(c.get('year') or 0)), all_states,
+                                         has_cases=s in case_regions)
         pages.write(f'{SECTION}/{slug}/index.html', render, indexable, '0.7')
         live.add(slug)
         n_index += indexable
