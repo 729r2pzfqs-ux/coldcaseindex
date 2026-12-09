@@ -185,6 +185,12 @@
 "query": "Baton Rouge",
 "match": "Baton Rouge, East Baton Rouge Parish, Louisiana, United States"
 },
+"Bay Minette|Alabama": {
+"lat": 30.883,
+"lon": -87.773,
+"query": "Bay Minette",
+"match": "Bay Minette, Baldwin County, Alabama, 36507, United States"
+},
 "Bay Village|Ohio": {
 "lat": 41.485,
 "lon": -81.9208,
@@ -976,6 +982,12 @@
 "lon": -104.9383,
 "query": "Frederick",
 "match": "Frederick, Weld County, Colorado, 80530, United States"
+},
+"Frederick|Maryland": {
+"lat": 39.4158,
+"lon": -77.4128,
+"query": "Frederick",
+"match": "Frederick, Frederick County, Maryland, United States"
 },
 "Fremont|California": {
 "lat": 37.5483,
@@ -1782,6 +1794,12 @@
 "query": "Money",
 "match": "Money, Leflore County, Mississippi, 38945, United States"
 },
+"Monroe|Louisiana": {
+"lat": 32.5025,
+"lon": -92.1162,
+"query": "Monroe",
+"match": "Monroe, Ouachita Parish, Louisiana, United States"
+},
 "Montauk|New York": {
 "lat": 41.042,
 "lon": -71.9415,
@@ -2081,6 +2099,12 @@
 "lon": -121.5564,
 "query": "Oroville",
 "match": "Oroville, Butte County, California, United States"
+},
+"Oviedo|Florida": {
+"lat": 28.6703,
+"lon": -81.2085,
+"query": "Oviedo",
+"match": "Oviedo, Seminole County, Florida, 32765, United States"
 },
 "Pacific Palisades|California": {
 "lat": 34.0481,
@@ -2413,6 +2437,12 @@
 "lon": -73.5407,
 "query": "Sand Lake",
 "match": "Town of Sand Lake, Rensselaer County, New York, United States"
+},
+"Santa Barbara|California": {
+"lat": 34.4221,
+"lon": -119.7027,
+"query": "Santa Barbara",
+"match": "Santa Barbara, Santa Barbara County, California, United States"
 },
 "Santa Catalina Island|California": {
 "lat": 33.3889,
