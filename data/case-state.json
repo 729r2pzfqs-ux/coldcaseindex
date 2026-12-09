@@ -674,6 +674,15 @@
 "text": "cf18a95579ea",
 "timeline": "a499e586ad40"
 },
+"billie-joe-mullins-1991": {
+"events": 5,
+"last_date": "2026-12-01",
+"last_event": "Maryland State Police publicly identify the woman as Billie Joe Mullins of Logan, West Virginia, and ask for information about her death.",
+"name": "Billie Joe Mullins (\"I-270 Jane Doe\")",
+"status": "Identified",
+"text": "bb7bc1e4031b",
+"timeline": "558dd2092503"
+},
 "binnicker-thames-murders-1944": {
 "events": 5,
 "last_date": "2014-12-16",
@@ -1106,6 +1115,15 @@
 "text": "2f52d492d9bc",
 "timeline": "c562ef53adb5"
 },
+"charles-collins-1985": {
+"events": 7,
+"last_date": "2026-12-02",
+"last_event": "Ray, 73, is arrested near his home in Georgia and held in the Gwinnett County Jail pending extradition to Seminole County.",
+"name": "Charles Collins",
+"status": "Arrest Made",
+"text": "19ef226e9115",
+"timeline": "238a414b4a8b"
+},
 "charles-manson-victims": {
 "events": 12,
 "last_date": "2023-07-11",
@@ -1537,6 +1555,15 @@
 "status": "Unsolved",
 "text": "fa32e4d6166a",
 "timeline": "a5106e3f015b"
+},
+"darlene-gervins-1992": {
+"events": 6,
+"last_date": "2026-12-11",
+"last_event": "Scheduled preliminary hearing.",
+"name": "Darlene Gervins",
+"status": "Arrest Made",
+"text": "9d0c217da029",
+"timeline": "0c9d82efc901"
 },
 "darlie-routier-1996": {
 "events": 10,
@@ -3059,6 +3086,15 @@
 "text": "ec0726f70631",
 "timeline": "93d96da41720"
 },
+"jerry-bishop-1987": {
+"events": 6,
+"last_date": "2026-12-08",
+"last_event": "The sheriff's office publicly appeals for information on the 39-year-old killing.",
+"name": "Jerry Lewis Bishop",
+"status": "Unsolved",
+"text": "8bc526ffc053",
+"timeline": "a7ac8056c900"
+},
 "jessica-chambers": {
 "events": 9,
 "last_date": "2026-07-23",
@@ -3545,6 +3581,15 @@
 "text": "ab9f9d20d792",
 "timeline": "2a72e268d94b"
 },
+"kathy-whorton-1981": {
+"events": 4,
+"last_date": "2026-12-07",
+"last_event": "An Ouachita Parish grand jury indictment charging Anthony Glen Wilson with first-degree murder, aggravated rape and aggravated kidnapping is announced.",
+"name": "Kathy Whorton",
+"status": "Pending Trial",
+"text": "f3d77d1424fe",
+"timeline": "49d1e0f06d7f"
+},
 "katrice-lee-1981": {
 "events": 10,
 "last_date": "2026-06",
@@ -3582,13 +3627,13 @@
 "timeline": "606b3881f01f"
 },
 "kellie-poppleton": {
-"events": 7,
-"last_date": "2025-12-03",
-"last_event": "Patch reports the case remains unsolved as deputies renew their appeal.",
+"events": 8,
+"last_date": "2026-12-06",
+"last_event": "On the 43rd anniversary, the Alameda County Sheriff's Office renews its appeal for information, again citing a black Pontiac Trans Am seen near the scene.",
 "name": "Kellie Poppleton",
 "status": "Unsolved",
-"text": "08c6a89ef210",
-"timeline": "db88486cc434"
+"text": "41d5e74aeb55",
+"timeline": "02629f860435"
 },
 "kelsey-berreth-2018": {
 "events": 7,
@@ -4687,6 +4732,15 @@
 "status": "Unsolved",
 "text": "f452734133ae",
 "timeline": "2c2d7557171b"
+},
+"mitchell-buster-garcia-1988": {
+"events": 4,
+"last_date": "2026-12-02",
+"last_event": "The FBI offers a reward of up to $20,000; detectives say they are seeking to interview a person of interest believed to be in Mexico.",
+"name": "Mitchell \"Buster\" Garcia",
+"status": "Unsolved",
+"text": "25e1a56b2177",
+"timeline": "9c6c8b65c8d7"
 },
 "mitrice-richardson-2009": {
 "events": 6,
@@ -6651,13 +6705,13 @@
 "timeline": "3e1193f8a50e"
 },
 "trudy-appleby-1996": {
-"events": 9,
-"last_date": "2026-11-18",
-"last_event": "Scheduled hearing on a prosecution motion to hold Fisher in contempt.",
+"events": 10,
+"last_date": "2027-03",
+"last_event": "Scheduled start of Fisher's bench trial before Judge Norma Kauzlarich.",
 "name": "Trudy Appleby",
 "status": "Pending Trial",
-"text": "64b0874c66f8",
-"timeline": "14fe2530a73d"
+"text": "f0af1fcf54f9",
+"timeline": "ff7d2e5fa0cc"
 },
 "tsutomu-miyazaki-japan-1989": {
 "events": 9,

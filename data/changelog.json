@@ -3770,5 +3770,13 @@
 {"date": "2026-11-24", "id": "jim-johnson-jr-2013", "kind": "added", "name": "Jim Johnson Jr."},
 {"date": "2026-11-24", "id": "kyong-ok-kim-1990", "kind": "added", "name": "Kyong-Ok Kim (Riverhead Jane Doe)"},
 {"date": "2026-11-24", "from": "Pending Trial", "id": "richard-glossip-oklahoma", "kind": "status", "name": "Richard Glossip (case)", "to": "Conviction"},
-{"count": 2, "date": "2026-11-24", "event": "Scheduled sentencing on the accessory charge.", "id": "richard-glossip-oklahoma", "kind": "extended", "name": "Richard Glossip (case)", "when": "2026-12-17"}
+{"count": 2, "date": "2026-11-24", "event": "Scheduled sentencing on the accessory charge.", "id": "richard-glossip-oklahoma", "kind": "extended", "name": "Richard Glossip (case)", "when": "2026-12-17"},
+{"date": "2026-12-09", "id": "billie-joe-mullins-1991", "kind": "added", "name": "Billie Joe Mullins (\"I-270 Jane Doe\")"},
+{"date": "2026-12-09", "id": "charles-collins-1985", "kind": "added", "name": "Charles Collins"},
+{"date": "2026-12-09", "id": "darlene-gervins-1992", "kind": "added", "name": "Darlene Gervins"},
+{"date": "2026-12-09", "id": "jerry-bishop-1987", "kind": "added", "name": "Jerry Lewis Bishop"},
+{"date": "2026-12-09", "id": "kathy-whorton-1981", "kind": "added", "name": "Kathy Whorton"},
+{"date": "2026-12-09", "id": "mitchell-buster-garcia-1988", "kind": "added", "name": "Mitchell \"Buster\" Garcia"},
+{"count": 1, "date": "2026-12-09", "event": "On the 43rd anniversary, the Alameda County Sheriff's Office renews its appeal for information, again citing a black Pontiac Trans Am seen near the scene.", "id": "kellie-poppleton", "kind": "extended", "name": "Kellie Poppleton", "when": "2026-12-06"},
+{"count": 1, "date": "2026-12-09", "event": "Scheduled start of Fisher's bench trial before Judge Norma Kauzlarich.", "id": "trudy-appleby-1996", "kind": "extended", "name": "Trudy Appleby", "when": "2027-03"}
 ]
