@@ -19,6 +19,9 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
+    outputs:
+      before: ${{ steps.push.outputs.before }}
+      after: ${{ steps.push.outputs.after }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -35,6 +38,7 @@ jobs:
         run: python3 scripts/check.py
 
       - name: Commit and push if anything changed
+        id: push
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -45,3 +49,18 @@ jobs:
           fi
           git commit -m "Daily rebuild for $(date -u +%Y-%m-%d)"
           git push
+          echo "before=$(git rev-parse HEAD~1)" >> "$GITHUB_OUTPUT"
+          echo "after=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+
+  # A push made with the workflow token does not start other workflows, so
+  # call the IndexNow workflow directly for the pages the rebuild changed.
+  indexnow:
+    needs: build
+    if: needs.build.outputs.after != ''
+    permissions:
+      contents: read
+      pages: read
+    uses: ./.github/workflows/indexnow.yml
+    with:
+      before: ${{ needs.build.outputs.before }}
+      after: ${{ needs.build.outputs.after }}
