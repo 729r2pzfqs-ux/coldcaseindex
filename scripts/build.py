@@ -669,7 +669,7 @@ def case_title(c):
     has_year = bool(year) and str(year) in name
     yr = '' if has_year or not year else f' ({year})'
     event = TITLE_EVENT.get(c['type'], '')
-    if event == 'Murder' and re.search(r' & |, | and |\b(children|family|brothers|sisters|sons|daughters)\b', name, re.I):
+    if event == 'Murder' and re.search(r' & |, | and |\b(family|brothers|sisters|sons|daughters)\b', name, re.I):
         event = 'Murders'
     base = name if not event or NAMED_EVENT.search(name) or name.startswith('The ') else f'{name} {event}'
     options = []
