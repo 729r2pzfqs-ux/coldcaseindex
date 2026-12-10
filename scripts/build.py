@@ -643,17 +643,42 @@ def decade_figure(cases, prefix, title, min_cases=4):
 
 # ─────────────────────────── case pages ───────────────────────────
 
+# Title hooks per status: (long, short). Most search traffic to case pages is a bare name
+# ("amy lord", "frankford slasher"), so the title says what the page answers, not what kind of
+# database row it is.
+TITLE_HOOK = {
+    'Conviction': ('What Happened & Who Was Convicted', 'Who Was Convicted'),
+    'Solved': ('What Happened & How It Was Solved', 'How It Was Solved'),
+    'Unsolved': ('Still Unsolved, What We Know', 'Still Unsolved'),
+    'Partially Solved': ('Partly Solved, What We Know Now', 'What We Know Now'),
+    'Identified': ('How They Were Identified', 'Identified'),
+    'Arrest Made': ('Arrest Made, What We Know', 'Arrest Made'),
+    'Pending Trial': ('Suspect Charged, What We Know', 'Awaiting Trial'),
+    'No Conviction': ('What Happened, No Conviction', 'No Conviction'),
+    'Wanted': ('What Happened, Suspect Still Wanted', 'Suspect Wanted'),
+    'Ruled Suicide': ('Ruled Suicide, What Happened', 'Ruled Suicide'),
+}
+TITLE_EVENT = {'Homicide': 'Murder', 'Multiple Homicide': 'Murders', 'Missing Person': 'Disappearance',
+               'Suspicious Death': 'Death', 'Abduction': 'Abduction', 'Mass Shooting': 'Shooting'}
+NAMED_EVENT = re.compile(r'murder|killing|victim|slash|strangl|killer|massacre|shooting|ax|case|disappear|'
+                         r'fire|bomb|death|doe\b|unknown|unidentified|riddle|mystery|tragedy', re.I)
+
+
 def case_title(c):
     name, year, status = c['name'], c.get('year'), c.get('status') or 'Unsolved'
-    noun = TYPE_NOUN.get(c['type'], 'case')
-    lead = {'Unsolved': 'Unsolved', 'Conviction': 'Solved', 'Solved': 'Solved',
-            'Identified': 'Identified', 'Partially Solved': 'Partly Solved'}.get(status)
     has_year = bool(year) and str(year) in name
     yr = '' if has_year or not year else f' ({year})'
+    event = TITLE_EVENT.get(c['type'], '')
+    if event == 'Murder' and re.search(r' & |, | and |\b(family|brothers|sisters|sons|daughters)\b', name, re.I):
+        event = 'Murders'
+    base = name if not event or NAMED_EVENT.search(name) or name.startswith('The ') else f'{name} {event}'
     options = []
-    if lead:
-        options.append(f'{name}: {lead} {noun.title()}{yr} | {SITE}')
-        options.append(f'{name}: {lead} {noun.title()}{yr}')
+    hook = TITLE_HOOK.get(status)
+    if hook:
+        long_, short = hook
+        options += [f'{base}{yr}: {long_}', f'{base}{yr}: {short}', f'{base}: {long_}', f'{base}: {short}']
+        if base != name:
+            options += [f'{name}{yr}: {short}', f'{name}: {short}']
     options += [f'{name}{yr} | {SITE}', f'{name}{yr}', f'{name} | {SITE}', name]
     for o in options:
         o = o[0].upper() + o[1:]
@@ -662,12 +687,17 @@ def case_title(c):
     return fit(name, 60)
 
 
+DESC_LABEL = {'Conviction': 'Solved', 'Solved': 'Solved', 'Unsolved': 'Unsolved',
+              'Partially Solved': 'Partly solved'}
+
+
 def case_desc(c):
     """Answer first: status, what, where, when; then the lead of the summary."""
     status = c.get('status') or 'Unsolved'
     noun = TYPE_NOUN.get(c['type'], 'case')
     where = c['_place']
-    head = f'{status}: {noun}'
+    label = DESC_LABEL.get(status)
+    head = f'{label} {noun}' if label else f'{status}: {noun}'
     if where:
         head += f', {where}'
     if c.get('year'):
@@ -676,7 +706,7 @@ def case_desc(c):
     body = fit(c.get('summary') or '', 158 - len(head))
     if len(body) < 40:
         # location too long to leave room for a useful lead: drop it
-        head = f'{status} {noun}' + (f', {c["year"]}' if c.get('year') else '') + '. '
+        head = (f'{label} {noun}' if label else f'{status} {noun}') + (f', {c["year"]}' if c.get('year') else '') + '. '
         body = fit(c.get('summary') or '', 158 - len(head))
     return head + body
 

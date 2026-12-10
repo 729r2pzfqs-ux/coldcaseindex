@@ -646,20 +646,84 @@ def related(p, profiles):
     return same, similar
 
 
+NICK_WORDS = re.compile(r'killer|strangler|stalker|slasher|ripper|butcher|angel|mauler|monster|cannibal|clown|'
+                        r'phantom|candy man|son of sam|btk|bone collector|bogeyman|vampire', re.I)
+NAME_GENERIC = {'the', 'killer', 'serial', 'of'}
+
+
+def nickname(p):
+    """The first alias that is a media nickname (The Night Stalker), not a variant of the legal name."""
+    if p['legalStatus'] == 'Unidentified':
+        return ''
+    own = {w.lower().strip('.,()') for w in p['name'].split()} - NAME_GENERIC
+    for a in p['aliases']:
+        words = {w.lower().strip('.,()') for w in a.split()} - NAME_GENERIC
+        if words & own or '(' in a:
+            continue
+        if a.startswith('The ') or NICK_WORDS.search(a):
+            return ' '.join(w[:1].upper() + w[1:] for w in re.sub(r'^The ', '', a).split())
+    return ''
+
+
+def victims_phrase(p):
+    """'11 Victims' for search titles: the convicted count, or a larger plain attributed count."""
+    v = p['victims']
+    conv = v['convicted'] or 0
+    n, plus = conv, False
+    m = re.match(r'^(at least |about )?(\d+)\b(?! to)(\s*(?:or more|\+))?', str(v['suspected'] or ''), re.I)
+    if m and int(m.group(2)) > conv:
+        n, plus = int(m.group(2)), bool(m.group(3) or (m.group(1) or '').lower().startswith('at least'))
+    return f'{n}{"+" if plus else ""} Victims' if n >= 3 else ''
+
+
+def fate_phrase(p):
+    """Where the killer is now, in a few words: the question name searches are mostly asking."""
+    fate, died = p['fate'], str(p['died'] or '')[:4]
+    detail = f'{p["fateDetail"] or ""} {p["sentence"] or ""}'.lower()
+    if p['legalStatus'] == 'Unidentified' or (fate in ('At large', 'Unknown') and not p['_caught']):
+        return 'Never Identified' if p['legalStatus'] == 'Unidentified' else 'Never Caught'
+    if fate == 'Imprisoned':
+        if re.search(r'death row|sentence of death|condemned', detail):
+            return 'On Death Row'
+        return 'Serving Life' if re.search(r'\blife\b', detail) else 'In Prison'
+    yr = f' in {died}' if re.match(r'^\d{4}$', died) else ''
+    return {'Executed': f'Executed{yr}', 'Died in prison': 'Died in Prison', 'Killed': 'Killed in Prison' if re.search(r'inmate|cellmate|prison', detail) else f'Killed{yr}',
+            'Suicide': f'Suicide{yr}', 'Released': 'Released on Parole', 'Died (other)': f'Died{yr}',
+            'At large': 'Never Caught'}.get(fate, '')
+
+
+def profile_title(p):
+    name, state, years = p['name'], p['primaryState'], p['_years']
+    nick, vic, fate = nickname(p), victims_phrase(p), fate_phrase(p)
+    facts = ', '.join(x for x in (vic, fate) if x)
+    options = []
+    if facts:
+        if nick:
+            options.append(f'{name} ({nick}): {facts}')
+        options.append(f'{name}: {facts}, Full Timeline')
+        if nick and vic:
+            options.append(f'{name} ({nick}): {vic}')
+        options.append(f'{name}: {facts}')
+        if vic and fate:
+            options += [f'{name}: {fate}, {state}, {years}', f'{name}: {fate}']
+    options += [f'{name}: Serial Killer, {state}, {years}', f'{name}: Serial Killer, {state}',
+                f'{name} | {B.SITE}', name]
+    return next(t for t in options if len(t) <= 60)
+
+
+def profile_desc(p):
+    """The summary already opens with the outcome (Executed in 2002. / Under sentence of death.)."""
+    summary = p['summary']
+    tail = f' Victims, timeline, how {"the case stands" if p["_open"] else "the killer was caught"} and sources.'
+    return first_fit(summary, summary + tail)
+
+
 def render_profile(p, profiles, state_links):
     prefix = '../../'
     url = p['_url']
     alias = p['_alias']
-    v = p['victims']
-    nv = v['convicted'] if (v['convicted'] or 0) >= 3 else None
-    title = next(t for t in (
-        (f'{p["name"]}: Unidentified Serial Killer, {p["primaryState"]}, {p["_years"]}' if p['legalStatus'] == 'Unidentified' else ''),
-        (f'{p["name"]}: Unidentified, {p["primaryState"]}, {p["_years"]}' if p['legalStatus'] == 'Unidentified' else ''),
-        (f'{p["name"]}, the {alias.replace("The ", "")}: {nv} Victims, {p["_years"]}' if alias and nv else ''),
-        (f'{p["name"]}: {nv} Victims, {p["primaryState"]}, {p["_years"]}' if nv else ''),
-        f'{p["name"]}: Serial Killer, {p["primaryState"]}, {p["_years"]}',
-        f'{p["name"]}: Serial Killer, {p["primaryState"]}', f'{p["name"]} | {B.SITE}', p['name']) if t and len(t) <= 60)
-    desc = B.fit(f'{p["legalStatus"]}. {p["summary"]}', 158)
+    title = profile_title(p)
+    desc = profile_desc(p)
     same, similar = related(p, profiles)
 
     details = [('Also known as', e(', '.join(p['aliases']))) if p['aliases'] else None,
