@@ -1,0 +1,37 @@
+# External link test for the sites. Requests every external link found on the pages in each
+# sitemap and lists the ones that fail. Script: .github/linkcheck.py. It changes nothing.
+# Run it by hand from the Actions tab; the report is in the job log and the uploaded artifact.
+name: Link check
+
+on:
+  workflow_dispatch:
+    inputs:
+      hosts:
+        description: Host names to test, as a JSON list
+        default: '["coldcaseindex.com"]'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: linkcheck
+  cancel-in-progress: true
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix:
+        host: ${{ fromJSON(inputs.hosts) }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+      - name: Check external links
+        run: python3 .github/linkcheck.py ${{ matrix.host }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: linkcheck-${{ matrix.host }}
+          path: linkcheck-report.json
