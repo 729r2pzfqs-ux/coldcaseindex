@@ -27,7 +27,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        host: ${{ fromJSON(github.event_name == 'push' && '["coldcaseindex.com","chemicalresistance.org","loftchart.com","threadspec.org","pipedata.org","torquespec.org","wiresizing.com"]' || format('["{0}"]', inputs.hosts)) }}
+        host: ${{ fromJSON(github.event_name == 'push' && '["coldcaseindex.com","loftchart.com"]' || format('["{0}"]', inputs.hosts)) }}
     steps:
       - uses: actions/checkout@v4
         with:

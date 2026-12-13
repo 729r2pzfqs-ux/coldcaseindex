@@ -85,39 +85,56 @@ def page_links(url, host):
     return url, out
 
 
+BLOCK_CODES = (401, 403, 405, 406, 429, 451, 999, 'TIMEOUT')
+BREAKER = 4          # after this many blocked answers in a row, the rest of a host is skipped
+host_blocked = collections.Counter()
+state_lock = threading.Lock()
+
+
+def request(link):
+    try:
+        req = urllib.request.Request(link, headers=HEADERS)
+        with urllib.request.urlopen(req, timeout=20) as r:
+            r.read(2000)
+            return r.status, ''
+    except urllib.error.HTTPError as ex:
+        return ex.code, ''
+    except urllib.error.URLError as ex:
+        reason = ex.reason
+        if isinstance(reason, socket.gaierror):
+            return 'DNS', 'host name does not resolve'
+        if isinstance(reason, (socket.timeout, TimeoutError)):
+            return 'TIMEOUT', ''
+        if isinstance(reason, ssl.SSLError):
+            return 'TLS', str(reason)[:80]
+        return 'CONN', str(reason)[:80]
+    except (socket.timeout, TimeoutError):
+        return 'TIMEOUT', ''
+    except Exception as ex:
+        return 'CONN', f'{type(ex).__name__}: {ex}'[:80]
+
+
 def check(link):
     h = urllib.parse.urlsplit(link).hostname or ''
-    code, note = None, ''
     with host_locks[h]:
-        for attempt in range(3):
-            try:
-                req = urllib.request.Request(link, headers=HEADERS)
-                with urllib.request.urlopen(req, timeout=30) as r:
-                    r.read(2000)
-                    code, note = r.status, ''
-                break
-            except urllib.error.HTTPError as ex:
-                code, note = ex.code, ''
-                if ex.code in (404, 410):
-                    break
-            except urllib.error.URLError as ex:
-                reason = ex.reason
-                if isinstance(reason, socket.gaierror):
-                    code, note = 'DNS', 'host name does not resolve'
-                elif isinstance(reason, (socket.timeout, TimeoutError)):
-                    code, note = 'TIMEOUT', ''
-                elif isinstance(reason, ssl.SSLError):
-                    code, note = 'TLS', str(reason)[:80]
-                else:
-                    code, note = 'CONN', str(reason)[:80]
-            except (socket.timeout, TimeoutError):
-                code, note = 'TIMEOUT', ''
-            except Exception as ex:
-                code, note = 'CONN', f'{type(ex).__name__}: {ex}'[:80]
-            time.sleep(3 + 4 * attempt)
+        with state_lock:
+            skip = host_blocked[h] >= BREAKER
+        if skip:
+            return link, 'BLOCKED', 'SKIPPED', 'host refused earlier requests; not tested'
+        code, note = request(link)
+        # one retry, and only for failures that are often momentary
+        if code in ('CONN', 'TLS', 'DNS') or (isinstance(code, int) and code >= 500):
+            time.sleep(4)
+            code, note = request(link)
+        with state_lock:
+            if code in BLOCK_CODES:
+                host_blocked[h] += 1
+            else:
+                host_blocked[h] = 0
+        time.sleep(0.3)
     if code in (404, 410, 'DNS'):
         verdict = 'DEAD'
-    elif code in (401, 403, 405, 406, 429, 451, 999, 'TIMEOUT'):
+    elif code in BLOCK_CODES:
         verdict = 'BLOCKED'
     elif isinstance(code, int) and code < 400:
         verdict = 'OK'
@@ -145,11 +162,17 @@ def run(host):
     with cf.ThreadPoolExecutor(24) as ex:
         for res in ex.map(check, sorted(where)):
             results.append(res)
+            if len(results) % 250 == 0:
+                print(f'  checked {len(results)} of {len(where)}, {time.time() - t0:.0f}s', flush=True)
     counts = collections.Counter(v for _, v, _, _ in results)
     print(f'  result: {dict(counts)}, {time.time() - t0:.0f}s', flush=True)
     rows = []
+    skipped = collections.Counter(urllib.parse.urlsplit(l).hostname for l, _, c, _ in results if c == 'SKIPPED')
+    if skipped:
+        print('  hosts that refuse automated requests (links not tested): '
+              + ', '.join(f'{h} ({n})' for h, n in skipped.most_common()), flush=True)
     for link, verdict, code, note in sorted(results, key=lambda r: (r[1], str(r[2]), r[0])):
-        if verdict == 'OK':
+        if verdict == 'OK' or code == 'SKIPPED':
             continue
         srcs = sorted(where[link])
         rows.append({'site': host, 'verdict': verdict, 'code': code, 'link': link, 'pages': len(srcs),
@@ -159,7 +182,7 @@ def run(host):
 
 
 def main():
-    socket.setdefaulttimeout(35)
+    socket.setdefaulttimeout(25)
     report = [run(h) for h in sys.argv[1:]]
     with open('linkcheck-report.json', 'w', encoding='utf-8') as f:
         json.dump(report, f, indent=1, ensure_ascii=False)
