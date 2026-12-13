@@ -64,6 +64,21 @@ commits the result when anything changed, so `/today/` follows the calendar and 
 dates that have passed. It commits to `main` as `github-actions[bot]`: pull before pushing local
 work.
 
+## Weekly update
+
+The weekly update task (cases, Wednesdays) also keeps the death row section current. In every run:
+
+1. Run `python3 scripts/fetch_texas_death_row.py`. It rewrites `data/death-row-rosters/texas.json` from
+   the Texas Department of Criminal Justice tables. If it exits with an error (host blocked, table
+   changed, row count shrank), leave the file as it was and report the error; never edit it by hand.
+   If the only change is the `fetched` date, revert the file so the run stays a no-op.
+2. When a case or serial killer profile changes in a way that changes a death sentence (execution
+   carried out, execution date set, sentence commuted or overturned, death on death row), update the
+   matching entry in `data/death-row.json` in the same commit: `status`, `statusDate`, `method`
+   (required exactly when the status is `Executed`) and `note`. Valid values are in
+   `scripts/death_row.py`. An entry with a `tdcj` number is matched to the Texas roster by it.
+3. Report the Texas counts and what changed.
+
 ## Rules the build enforces
 
 - Ads are served by Mediavine only (`MEDIAVINE` in `build.py`, loaded first in `<head>`). Mediavine requires
