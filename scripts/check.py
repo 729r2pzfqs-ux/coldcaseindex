@@ -248,6 +248,25 @@ def main():
                 if not info.get(f'serial-killers/{d}/index.html', {}).get('stub'):
                     errors.append(f'orphan serial killer page: serial-killers/{d}/')
 
+    # missing persons section: hub and lists index present and indexable, one page per state with cases
+    for rel in ('missing-persons/index.html', 'missing-persons/lists/index.html'):
+        if rel not in info:
+            errors.append(f'missing page {rel}')
+        elif info[rel]['noindex'] or info[rel]['stub']:
+            errors.append(f'{rel}: should be indexable')
+    us_states = {'Alabama', 'Alaska', 'Arizona', 'Arkansas', 'California', 'Colorado', 'Connecticut', 'Delaware',
+                 'District of Columbia', 'Florida', 'Georgia', 'Hawaii', 'Idaho', 'Illinois', 'Indiana', 'Iowa',
+                 'Kansas', 'Kentucky', 'Louisiana', 'Maine', 'Maryland', 'Massachusetts', 'Michigan', 'Minnesota',
+                 'Mississippi', 'Missouri', 'Montana', 'Nebraska', 'Nevada', 'New Hampshire', 'New Jersey',
+                 'New Mexico', 'New York', 'North Carolina', 'North Dakota', 'Ohio', 'Oklahoma', 'Oregon',
+                 'Pennsylvania', 'Rhode Island', 'South Carolina', 'South Dakota', 'Tennessee', 'Texas', 'Utah',
+                 'Vermont', 'Virginia', 'Washington', 'West Virginia', 'Wisconsin', 'Wyoming'}
+    for st in sorted({c['state'] for c in cases if c.get('type') == 'Missing Person' and not c.get('country')
+                      and c.get('state') in us_states}):
+        rel = f"missing-persons/{re.sub(r'[^a-z0-9]+', '-', st.lower()).strip('-')}/index.html"
+        if rel not in info or info[rel]['stub']:
+            errors.append(f'missing persons: state page missing for {st}')
+
     # freshness pages, feed and change tracking
     months = ['january', 'february', 'march', 'april', 'may', 'june', 'july', 'august',
               'september', 'october', 'november', 'december']

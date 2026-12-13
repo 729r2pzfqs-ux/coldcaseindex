@@ -34,6 +34,9 @@ People who have not been convicted are presumed innocent.
 - Serial killers: https://coldcaseindex.com/serial-killers/ (hub), /serial-killers/{state}/,
   /serial-killers/{name}/ (profiles), /serial-killers/lists/, /serial-killers/timeline/,
   /serial-killers/statistics/
+- Missing persons: https://coldcaseindex.com/missing-persons/ (hub), /missing-persons/{state}/,
+  /missing-persons/lists/ (unsolved, children, missing 40 years or more, wilderness, college students,
+  solved, outside the US)
 - By theme (genetic genealogy, college students, civil rights era, disputed convictions, Doe cases, body never found): https://coldcaseindex.com/themes/
 - By city (cities with several cases): https://coldcaseindex.com/cities/
 - Map of US cases by city, filterable by status, type and decade: https://coldcaseindex.com/map/

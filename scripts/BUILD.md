@@ -41,6 +41,9 @@ whose month and day match the build date) and `month/<name>/` (anniversaries by 
 `serial-killers/` (hub, 51 state pages, one profile per offender, `lists/`, `timeline/`, `statistics/` and two
 answer pages, rendered by `scripts/serial_killers.py`; state pages are `noindex` below 2 profiles in the
 high-volume states and below 3 elsewhere, lists below 5 entries),
+`missing-persons/` (hub, one page per US state with at least one `Missing Person` case, and `lists/`,
+rendered by `scripts/missing_persons.py` from `data/cases.json`; state pages are `noindex` below 3 cases,
+lists below 5 entries; plan in `docs/missing-persons-death-row-plan.md`),
 `site.css`, `sitemap.xml`, `data/cases-index.json`, `data/serial-killers-index.json`.
 Redirect stubs for short URLs: `/<decade>s/` (for example `/1990s/`) to `/decades/<decade>s/`, and
 `/cases/` to the homepage.

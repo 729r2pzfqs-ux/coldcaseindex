@@ -35,6 +35,7 @@ import changelog  # noqa: E402
 import geo  # noqa: E402
 import analysis  # noqa: E402
 import serial_killers  # noqa: E402
+import missing_persons  # noqa: E402
 import books  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -391,7 +392,7 @@ class Pages:
 # ─────────────────────────── page shell ───────────────────────────
 
 NAV = [('#statistics', 'Statistics'), ('states/', 'By State'), ('types/', 'By Type'),
-       ('serial-killers/', 'Serial Killers'), ('decades/', 'By Decade'), ('map/', 'Map'), ('analysis/', 'Analysis'), ('about/', 'About')]
+       ('serial-killers/', 'Serial Killers'), ('missing-persons/', 'Missing Persons'), ('decades/', 'By Decade'), ('map/', 'Map'), ('analysis/', 'Analysis'), ('about/', 'About')]
 
 
 def header_search(prefix):
@@ -452,6 +453,7 @@ def footer(prefix):
         <a href="{prefix}themes/">By theme</a>
         <a href="{prefix}cities/">By city</a>
         <a href="{prefix}serial-killers/">Serial killers</a>
+        <a href="{prefix}missing-persons/">Missing persons</a>
         <a href="{prefix}map/">Case map</a>
         <a href="{prefix}analysis/">Analysis</a>
         <a href="{prefix}updates/">Recent updates</a>
@@ -1007,6 +1009,10 @@ def render_case(c, related, state_links, region_counts):
                        for s, l, _h, tg, _i in THEMES if c['_tags'] & tg)
         if ck in CITY_HUBS:
             dec += f'<a href="{prefix}cities/{CITY_HUBS[ck]}/">All {e(ck[0])} cases</a>'
+        if c['type'] == missing_persons.CASE_TYPE:
+            if region in missing_persons.BY_STATE:
+                dec += f'<a href="{prefix}missing-persons/{rslug}/">Missing persons in {e(region)}</a>'
+            dec += f'<a href="{prefix}missing-persons/lists/">Missing persons lists</a>'
         related_html += f'''
   <section class="section">
     <div class="section-inner">
@@ -1184,6 +1190,11 @@ def render_region(region, cases, all_regions, stats, state_links):
         cities_html += (f'<h2 class="sub-heading">Serial killers</h2><div class="hub-links">'
                         f'<a href="{prefix}serial-killers/{slug}/"><strong>{n_sk}</strong> '
                         f'{"profile" if n_sk == 1 else "profiles"}: {e(serial_killers.state_name(region))}</a></div>')
+    n_mp = len(missing_persons.BY_STATE.get(region, []))
+    if n_mp:
+        cities_html += (f'<h2 class="sub-heading">Missing persons</h2><div class="hub-links">'
+                        f'<a href="{prefix}missing-persons/{slug}/"><strong>{n_mp}</strong> '
+                        f'missing persons {"case" if n_mp == 1 else "cases"} in {e(region)}</a></div>')
     idx = [r for r, _ in all_regions].index(region)
     prev_r = all_regions[idx - 1][0]
     next_r = all_regions[(idx + 1) % len(all_regions)][0]
@@ -2967,6 +2978,8 @@ def main():
     cases = load_cases()
     serial_killers.init(sys.modules[__name__])
     serial_killers.load(cases)
+    missing_persons.init(sys.modules[__name__])
+    missing_persons.load(cases)
     with open(STATS_FILE, encoding='utf-8') as f:
         stats = json.load(f)
     pages = Pages()
@@ -3076,6 +3089,9 @@ def main():
     # serial killer profiles, state pages, lists, timeline, statistics and answer pages
     print(serial_killers.write_all(pages, cases, state_links))
 
+    # missing persons hub, state pages and lists
+    print(missing_persons.write_all(pages))
+
     # type hubs
     by_type = defaultdict(list)
     for c in cases:
@@ -3092,6 +3108,9 @@ def main():
         if t == 'Serial Killer Victims' and serial_killers.PROFILES:
             links = (f'<div class="hub-links"><a href="../../serial-killers/">Serial killer profiles '
                      f'({len(serial_killers.PROFILES)})</a><a href="../../serial-killers/lists/">Serial killer lists</a></div>')
+        if t == missing_persons.CASE_TYPE:
+            links = ('<div class="hub-links"><a href="../../missing-persons/">Missing persons by state</a>'
+                     '<a href="../../missing-persons/lists/">Missing persons lists</a></div>')
         render, indexable = render_hub('types', slugify(label), label, v, sib_t, e(intro), label, links=links)
         pages.write(f'types/{slugify(label)}/index.html', render, indexable)
     pages.write('types/index.html', render_hub_index('types', t_entries, len(cases)), True)
