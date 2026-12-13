@@ -4420,67 +4420,67 @@
 "published": "2026-10-27"
 },
 "death-row/arizona/index.html": {
-"hash": "01d498ed5f61f3f4",
+"hash": "3c3054c600f49c32",
 "modified": "2026-12-13",
 "published": "2026-12-13"
 },
 "death-row/arkansas/index.html": {
-"hash": "af88c2200c1085f9",
+"hash": "741817f7ef458f09",
 "modified": "2026-12-13",
 "published": "2026-12-13"
 },
 "death-row/california/index.html": {
-"hash": "5cf07c6f3c549351",
+"hash": "ef97ab30e8104f5f",
 "modified": "2026-12-13",
 "published": "2026-12-13"
 },
 "death-row/connecticut/index.html": {
-"hash": "0c8006187b932491",
+"hash": "724441209a34e911",
 "modified": "2026-12-13",
 "published": "2026-12-13"
 },
 "death-row/delaware/index.html": {
-"hash": "0eb681222a072042",
+"hash": "94e45d0a28ced8db",
 "modified": "2026-12-13",
 "published": "2026-12-13"
 },
 "death-row/federal/index.html": {
-"hash": "04211454228f8eb1",
+"hash": "f73c63f7288bc955",
 "modified": "2026-12-13",
 "published": "2026-12-13"
 },
 "death-row/florida/index.html": {
-"hash": "4cde8a6422a1d18b",
+"hash": "7320d1de8763e402",
 "modified": "2026-12-13",
 "published": "2026-12-13"
 },
 "death-row/georgia/index.html": {
-"hash": "0dc7a09911ab13be",
+"hash": "86e2a776a957f5e4",
 "modified": "2026-12-13",
 "published": "2026-12-13"
 },
 "death-row/idaho/index.html": {
-"hash": "8135e9e9cc7707d0",
+"hash": "23a19fb27c09c834",
 "modified": "2026-12-13",
 "published": "2026-12-13"
 },
 "death-row/illinois/index.html": {
-"hash": "4556596185bf1ae3",
+"hash": "45c92bfd7ae5b842",
 "modified": "2026-12-13",
 "published": "2026-12-13"
 },
 "death-row/index.html": {
-"hash": "5ea50295ceaeebe8",
+"hash": "fd41fa6cd9eea62d",
 "modified": "2026-12-13",
 "published": "2026-12-13"
 },
 "death-row/indiana/index.html": {
-"hash": "4b14ff78e390a68a",
+"hash": "be6b08e28667f48a",
 "modified": "2026-12-13",
 "published": "2026-12-13"
 },
 "death-row/kentucky/index.html": {
-"hash": "7df44e6bd0ec7241",
+"hash": "947324c4ea06819c",
 "modified": "2026-12-13",
 "published": "2026-12-13"
 },
@@ -4515,72 +4515,82 @@
 "published": "2026-12-13"
 },
 "death-row/louisiana/index.html": {
-"hash": "609a2b60e5ef907a",
+"hash": "13ba321bdfdba81c",
 "modified": "2026-12-13",
 "published": "2026-12-13"
 },
 "death-row/missouri/index.html": {
-"hash": "a355bde99eb86c74",
+"hash": "a146aa96e93fab77",
 "modified": "2026-12-13",
 "published": "2026-12-13"
 },
 "death-row/new-jersey/index.html": {
-"hash": "bf7165d33ae2a05c",
+"hash": "3b8486a702362592",
 "modified": "2026-12-13",
 "published": "2026-12-13"
 },
 "death-row/new-york/index.html": {
-"hash": "9307a9c9086b5ef3",
+"hash": "b84e9665cfbf3b0e",
 "modified": "2026-12-13",
 "published": "2026-12-13"
 },
 "death-row/north-carolina/index.html": {
-"hash": "5703d2f974c20bf4",
+"hash": "c56b259c41682c0a",
 "modified": "2026-12-13",
 "published": "2026-12-13"
 },
 "death-row/ohio/index.html": {
-"hash": "4480c7905f4f4c4e",
+"hash": "89fbd3d9f3e892de",
 "modified": "2026-12-13",
 "published": "2026-12-13"
 },
 "death-row/oklahoma/index.html": {
-"hash": "eb55c1a2005be1df",
+"hash": "5904dba8919e0e72",
 "modified": "2026-12-13",
 "published": "2026-12-13"
 },
 "death-row/pennsylvania/index.html": {
-"hash": "3f26e76e12fa266c",
+"hash": "4a4ba944dd554361",
 "modified": "2026-12-13",
 "published": "2026-12-13"
 },
 "death-row/south-carolina/index.html": {
-"hash": "370992ac547fd055",
+"hash": "ff7909969200ed97",
 "modified": "2026-12-13",
 "published": "2026-12-13"
 },
 "death-row/tennessee/index.html": {
-"hash": "de4f0d1036d37b7f",
+"hash": "67e25980daf0e71f",
+"modified": "2026-12-13",
+"published": "2026-12-13"
+},
+"death-row/texas/executions/index.html": {
+"hash": "afe6d0650c1f7983",
 "modified": "2026-12-13",
 "published": "2026-12-13"
 },
 "death-row/texas/index.html": {
-"hash": "5092ec841a1c8aac",
+"hash": "5729ba37a42d9fca",
+"modified": "2026-12-13",
+"published": "2026-12-13"
+},
+"death-row/texas/inmates/index.html": {
+"hash": "f422ad7962098e22",
 "modified": "2026-12-13",
 "published": "2026-12-13"
 },
 "death-row/utah/index.html": {
-"hash": "b875522fb2c3e3a2",
+"hash": "d3d0d0f2f280253b",
 "modified": "2026-12-13",
 "published": "2026-12-13"
 },
 "death-row/virginia/index.html": {
-"hash": "2206ba25071cb872",
+"hash": "ea2f8cecffb1ba4d",
 "modified": "2026-12-13",
 "published": "2026-12-13"
 },
 "death-row/washington/index.html": {
-"hash": "237ec0a3e3c215c6",
+"hash": "02a8f18d11a29000",
 "modified": "2026-12-13",
 "published": "2026-12-13"
 },

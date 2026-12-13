@@ -7,8 +7,15 @@ per-person pages yet (each name links to its profile or case file), no upcoming-
 entry has a scheduled date), and no header nav link (footer and cross-links only, the header is full).
 Open points: California entries stay "On death row" until the commutations announced in November 2026
 are recorded; the Joseph Edward Duncan death date differs by a day inside the anthony-martinez-1997
-case (March 28 vs 29, 2021), so the entry gives the month only. Phases 2 to 4 still need network
-access to the official sources (section 2.5).
+case (March 28 vs 29, 2021), so the entry gives the month only.
+
+Death row phase 2 (Texas) shipped the same day: `data/death-row-rosters/texas.json` (161 on death
+row, 605 executions since 1982, 4 scheduled dates) is written by `scripts/fetch_texas_death_row.py`
+and rendered on `/death-row/texas/`, `/death-row/texas/inmates/` and `/death-row/texas/executions/`.
+Race and date of birth are not published. The roster is not refreshed automatically yet: run the
+fetch script in the weekly update (the cloud environment now allows tdcj.texas.gov,
+deathpenaltyinfo.org and en.wikipedia.org). Other states (phase 3) need their own fetch script and
+a file in the same shape.
 
 Decided by Juha on 2026-12-13: both topics become sections of coldcaseindex.com, not new sites.
 Search figures are Ahrefs, US, monthly, 13 Dec 2026 (KD = keyword difficulty).

@@ -39,7 +39,9 @@ People who have not been convicted are presumed innocent.
   solved, outside the US)
 - Death row: https://coldcaseindex.com/death-row/ (hub), /death-row/{state}/, /death-row/federal/,
   /death-row/lists/ (executed, on death row now, died on death row, overturned or commuted, women).
-  Covers people sentenced to death for crimes documented on the site; it is not a full state roster.
+  Covers people sentenced to death for crimes documented on the site. Texas also has the full state
+  roster: /death-row/texas/inmates/ and /death-row/texas/executions/ (from Texas Department of
+  Criminal Justice records).
 - By theme (genetic genealogy, college students, civil rights era, disputed convictions, Doe cases, body never found): https://coldcaseindex.com/themes/
 - By city (cities with several cases): https://coldcaseindex.com/cities/
 - Map of US cases by city, filterable by status, type and decade: https://coldcaseindex.com/map/

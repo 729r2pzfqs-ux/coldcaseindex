@@ -122,7 +122,8 @@
   "method": "Lethal injection",
   "note": "Sentenced in Harris County for the capital murder of Claudia Benton.",
   "profile": "angel-resendiz",
-  "cases": []
+  "cases": [],
+  "tdcj": "999356"
  },
  {
   "id": "anthony-sowell",
@@ -334,7 +335,8 @@
   "profile": null,
   "cases": [
    "darlie-routier-1996"
-  ]
+  ],
+  "tdcj": "999220"
  },
  {
   "id": "david-westerfield",
@@ -646,7 +648,8 @@
   "profile": null,
   "cases": [
    "james-byrd"
-  ]
+  ],
+  "tdcj": "999295"
  },
  {
   "id": "joseph-edward-duncan",
@@ -717,7 +720,8 @@
   "method": "Lethal injection",
   "note": "First sentenced to death for three 1966 murders, commuted after Furman v. Georgia; sentenced to death again in 1993 for the murder of Melissa Northrup.",
   "profile": "kenneth-mcduff",
-  "cases": []
+  "cases": [],
+  "tdcj": "999055"
  },
  {
   "id": "larry-eyler",
@@ -773,7 +777,8 @@
   "profile": null,
   "cases": [
    "james-byrd"
-  ]
+  ],
+  "tdcj": "999327"
  },
  {
   "id": "lester-eubanks",
@@ -1170,7 +1175,8 @@
   "method": "Lethal injection",
   "note": "Sentenced to death for the capital murder of Kaylene Harris.",
   "profile": "tommy-lynn-sells",
-  "cases": []
+  "cases": [],
+  "tdcj": "999367"
  },
  {
   "id": "velma-barfield",

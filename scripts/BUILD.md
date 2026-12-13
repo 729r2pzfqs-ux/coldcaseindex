@@ -48,7 +48,11 @@ lists below 5 entries; plan in `docs/missing-persons-death-row-plan.md`),
 `scripts/death_row.py` from `data/death-row.json`; each entry points at a serial killer profile or
 case file and takes its facts from there, so there are no per-person pages; jurisdiction pages are
 `noindex` below 3 entries, lists below 5; a status change is edited in `data/death-row.json` together
-with the profile or case it links to),
+with the profile or case it links to; a state with a file in `data/death-row-rosters/` also gets
+its official roster on the state page plus `inmates/` and `executions/` pages. Texas is refreshed with
+`python3 scripts/fetch_texas_death_row.py`, which needs network access to tdcj.texas.gov and refuses
+to write a broken or shrunken table; an entry's optional `tdcj` number links its roster row to its
+profile or case file),
 `site.css`, `sitemap.xml`, `data/cases-index.json`, `data/serial-killers-index.json`.
 Redirect stubs for short URLs: `/<decade>s/` (for example `/1990s/`) to `/decades/<decade>s/`, and
 `/cases/` to the homepage.

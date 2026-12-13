@@ -56,6 +56,8 @@ ENTRIES = []
 BY_JUR = defaultdict(list)
 BY_CASE = defaultdict(list)
 BY_PROFILE = {}
+ROSTER_DIR = os.path.join(ROOT, 'data', 'death-row-rosters')
+ROSTERS = {}   # state name -> official roster (see scripts/fetch_texas_death_row.py)
 
 MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October',
           'November', 'December']
@@ -146,7 +148,37 @@ def load(cases, profiles):
         if x['profile']:
             BY_PROFILE[x['profile']] = x
     ENTRIES = sorted(entries, key=lambda x: x['name'].split()[-1])
+    load_rosters()
     return ENTRIES
+
+
+def load_rosters():
+    """Official state rosters in data/death-row-rosters/<state-slug>.json, one file per state."""
+    ROSTERS.clear()
+    if not os.path.isdir(ROSTER_DIR):
+        return
+    by_slug = {jur_slug(s): s for s in B.viz.STATE_ABBR}
+    for fn in sorted(os.listdir(ROSTER_DIR)):
+        if not fn.endswith('.json'):
+            continue
+        state = by_slug.get(fn[:-5])
+        if not state:
+            raise ValueError(f'death-row roster: {fn} is not named after a state')
+        with open(os.path.join(ROSTER_DIR, fn), encoding='utf-8') as f:
+            r = json.load(f)
+        for key in ('onRow', 'executed', 'scheduled', 'source', 'updated'):
+            if key not in r:
+                raise ValueError(f'death-row roster: {fn} lacks {key}')
+        if not r['onRow'] or not r['executed']:
+            raise ValueError(f'death-row roster: {fn} is empty')
+        if state not in BY_JUR:
+            raise ValueError(f'death-row roster: {state} has no entry in death-row.json')
+        r['_links'] = {x['tdcj']: x['_path'] for x in BY_JUR[state] if x.get('tdcj')}
+        numbers = {x['tdcj'] for k in ('onRow', 'executed') for x in r[k]}
+        for num in r['_links']:
+            if num not in numbers:
+                raise ValueError(f'death-row roster: {state} number {num} in death-row.json is not on the roster')
+        ROSTERS[state] = r
 
 
 def by_status_date(entries, newest=True):
@@ -347,6 +379,8 @@ def render_hub():
       <h2 class="sub-heading">Lists</h2>
       <div class="states-grid">{list_cards}</div>
 
+      {roster_hub_html()}
+
       {method_html()}
     </div>
   </section>
@@ -369,6 +403,10 @@ def render_jurisdiction(j, entries, case_regions, sk_states):
     federal = j == FEDERAL
     h1 = 'Federal Death Row and Executions' if federal else f'{j} Death Row and Executions'
     title = next(t for t in (f'{h1}: {B.plural(n, "Case")}', h1, f'{j} Death Row | {B.SITE}') if len(t) <= 60)
+    roster = ROSTERS.get(j)
+    if roster:
+        indexable = True
+        title = f'{j} Death Row: {len(roster["onRow"])} Inmates, {len(roster["executed"])} Executions'
     ordered = on_row + executed + died + ended
     names = ', '.join(x['name'] for x in (executed + on_row + died + ended)[:3])
     where = 'in federal court' if federal else f'in {j}'
@@ -377,6 +415,8 @@ def render_jurisdiction(j, entries, case_regions, sk_states):
     desc = first_fit(f'{lead} Includes {names}. Sentence dates, methods and linked case files.',
                      f'{lead} Includes {names}.',
                      f'{lead} Sentence dates, execution dates and methods, with linked case files and sources.')
+    if roster:
+        desc = roster_desc(j, roster)
     parts = []
     if executed:
         last = executed[0]
@@ -390,7 +430,9 @@ def render_jurisdiction(j, entries, case_regions, sk_states):
         parts.append(f'{len(ended)} had the sentence overturned or commuted')
     intro = (f'{B.SITE} documents {B.plural(n, "person", "people")} sentenced to death {where}. '
              + ('; '.join(parts) + '. ' if parts else '')
-             + 'This page covers the cases the index has documented; it is not the official roster.')
+             + ('These are the cases with a full profile or case file here; the complete state roster is '
+                'linked above.' if roster else
+                'This page covers the cases the index has documented; it is not the official roster.'))
     note_html = ''
     if j in JURISDICTION_NOTES:
         text, src, label = JURISDICTION_NOTES[j]
@@ -417,15 +459,18 @@ def render_jurisdiction(j, entries, case_regions, sk_states):
             more += f'<a href="{prefix}states/{slug}/">All {e(j)} cold cases</a>'
         if j in sk_states:
             more += f'<a href="{prefix}serial-killers/{slug}/">{e(j)} serial killers</a>'
+    site_stats = B.stat_row([(n, 'sentenced to death'), (len(executed), 'executed'), (len(on_row), 'on death row now'),
+                             (len(died), 'died on death row'), (len(ended), 'overturned or commuted')])
     body = f'''
   <section class="section">
     <div class="section-inner">
       {crumbs(prefix, [(j, None)])}
       <h1 class="section-heading">{e(h1)}</h1>
-      <p class="section-subtext">{intro}</p>
-      {B.stat_row([(n, 'sentenced to death'), (len(executed), 'executed'), (len(on_row), 'on death row now'), (len(died), 'died on death row'), (len(ended), 'overturned or commuted')])}
+      {'' if roster else f'<p class="section-subtext">{intro}</p>{site_stats}'}
       {note_html}
+      {roster_block(j, roster, prefix) if roster else ''}
       {locator}
+      {f'<h2 class="sub-heading">Cases documented on this site</h2><p class="section-subtext">{intro}</p>{site_stats}' if roster else ''}
       {block('On death row now', 'Under a death sentence today, oldest sentence first.', on_row)}
       {block('Executed', 'Newest first.', executed)}
       {block('Died on death row', '', died)}
@@ -509,6 +554,162 @@ def render_lists_index(lists):
                                body=body, schema=schema)
 
 
+# ─────────────────────────── official state rosters ───────────────────────────
+
+def roster_name(r, x, prefix):
+    path = r['_links'].get(x['tdcj'])
+    return f'<a href="{prefix}{path}">{e(x["name"])}</a>' if path else e(x['name'])
+
+
+def roster_source(r, keys):
+    labels = {'onRow': 'current death row', 'executed': 'executions', 'scheduled': 'scheduled executions'}
+    links = ', '.join(f'<a href="{e(r["source"][k])}" target="_blank" rel="noopener noreferrer nofollow">{labels[k]}</a>'
+                      + (f' (updated {fmt_date(r["updated"][k])})' if r['updated'].get(k) else '') for k in keys)
+    return (f'<p class="section-subtext">Source: Texas Department of Criminal Justice, {links}. '
+            f'Read on {fmt_date(r["fetched"])}. The department\'s pages are the record; this copy can lag behind them.</p>')
+
+
+def roster_desc(j, r):
+    last = r['executed'][0]
+    lead = (f'{j} death row holds {len(r["onRow"])} people and the state has carried out '
+            f'{len(r["executed"])} executions since {r["executed"][-1]["date"][:4]}.')
+    sched = (f' {B.plural(len(r["scheduled"]), "execution is", "executions are")} scheduled.'
+             if r['scheduled'] else '')
+    return first_fit(f'{lead}{sched} Full roster, dates and counties, from state records.',
+                     f'{lead} Full roster, execution dates and counties, from state records.',
+                     f'{lead}{sched}')
+
+
+def scheduled_table(r, prefix):
+    rows = [[roster_name(r, x, prefix), fmt_date(x['date']), e(x['county']), fmt_date(x['received'])]
+            for x in r['scheduled']]
+    return ('<div data-mediavine-no-ads>'
+            + B.data_table(['Name', 'Execution date', 'County', 'On death row since'], rows,
+                           caption='Scheduled executions. Dates are often stayed or withdrawn.') + '</div>')
+
+
+def roster_block(j, r, prefix):
+    last = r['executed'][0]
+    women = sum(1 for x in r['onRow'] if x['gender'] == 'F')
+    sched = (f'<h2 class="sub-heading">Scheduled executions in {e(j)}</h2>{scheduled_table(r, prefix)}'
+             if r['scheduled'] else f'<p class="section-subtext">No executions are scheduled in {e(j)}.</p>')
+    return f'''<p class="section-subtext">{e(j)} holds {len(r['onRow'])} people under a death sentence, {women} of them women. The state has carried out {len(r['executed'])} executions since {fmt_date(r['executed'][-1]['date'])}, the most recent on {fmt_date(last['date'])} ({e(last['name'])}, {e(last['county'])} County).</p>
+      {B.stat_row([(len(r['onRow']), 'on death row'), (len(r['executed']), f'executions since {r["executed"][-1]["date"][:4]}'), (len(r['scheduled']), 'scheduled executions'), (women, 'women on death row')])}
+      <div class="hub-links"><a href="./inmates/">All {len(r['onRow'])} people on {e(j)} death row</a><a href="./executions/">All {len(r['executed'])} {e(j)} executions</a></div>
+      {sched}
+      {roster_source(r, ['onRow', 'executed', 'scheduled'])}'''
+
+
+def roster_hub_html():
+    if not ROSTERS:
+        return ''
+    cards = ''
+    for j, r in sorted(ROSTERS.items()):
+        slug = jur_slug(j)
+        cards += f'''<a href="./{slug}/inmates/" class="state-card">
+          <div class="state-card-header"><span class="state-name">{e(j)} death row</span><span class="state-count-badge">{len(r['onRow'])}</span></div>
+          <div class="state-card-meta">Everyone under a death sentence in {e(j)}, with county and dates.</div>
+        </a><a href="./{slug}/executions/" class="state-card">
+          <div class="state-card-header"><span class="state-name">{e(j)} executions</span><span class="state-count-badge">{len(r['executed'])}</span></div>
+          <div class="state-card-meta">Every execution since {r['executed'][-1]['date'][:4]}, newest first{f", and {B.plural(len(r['scheduled']), 'scheduled date')}" if r['scheduled'] else ''}.</div>
+        </a>'''
+    return f'''<h2 class="sub-heading">Full state rosters</h2>
+      <p class="section-subtext">Complete lists from state corrections records, beyond the cases this index has written up.</p>
+      <div class="states-grid">{cards}</div>'''
+
+
+def render_roster_page(j, r, kind):
+    prefix = '../../../'
+    slug = jur_slug(j)
+    sub = 'inmates' if kind == 'onRow' else 'executions'
+    url = f'{B.BASE_URL}/{SECTION}/{slug}/{sub}/'
+    rows_in = r[kind]
+    n = len(rows_in)
+    by_county = defaultdict(int)
+    for x in rows_in:
+        by_county[x['county']] += 1
+    top = sorted(by_county.items(), key=lambda kv: (-kv[1], kv[0]))
+    county_txt = ', '.join(f'{c} ({k})' for c, k in top[:5])
+    if kind == 'onRow':
+        h1 = f'{j} Death Row Inmates'
+        title = f'{j} Death Row Inmates: All {n} People, by Date'
+        oldest = rows_in[0]
+        women = sum(1 for x in rows_in if x['gender'] == 'F')
+        desc = first_fit(f'All {n} people on {j} death row, with county, date of offense and date received. '
+                         f'The longest-held arrived in {oldest["received"][:4]}. From state records.',
+                         f'All {n} people on {j} death row, with county, date of offense and date received, '
+                         f'from state corrections records.')
+        intro = (f'{n} people are under a death sentence in {e(j)}, {women} of them women. They are listed by the date '
+                 f'they arrived on death row, longest-held first: {e(oldest["name"])} has been there since '
+                 f'{fmt_date(oldest["received"])}. The counties that sent the most are {e(county_txt)}.')
+        stats = [(n, 'on death row'), (women, 'women'), (len(by_county), 'counties'),
+                 (oldest['received'][:4], 'longest-held arrived')]
+        headers = ['Name', 'State number', 'On death row since', 'County', 'Date of offense']
+        rows = [[roster_name(r, x, prefix), e(x['tdcj']), fmt_date(x['received']), e(x['county']),
+                 fmt_date(x['offense'])] for x in rows_in]
+        caption = f'People on {j} death row, longest-held first'
+        extra = ''
+        if r['scheduled']:
+            extra = f'<h2 class="sub-heading">Scheduled executions</h2>{scheduled_table(r, prefix)}'
+        other = f'<a href="../executions/">All {len(r["executed"])} {e(j)} executions</a>'
+        keys = ['onRow', 'scheduled']
+    else:
+        h1 = f'{j} Executions'
+        first, last = rows_in[-1], rows_in[0]
+        title = f'{j} Executions: All {n} Since {first["date"][:4]}, by Date'
+        by_year = defaultdict(int)
+        for x in rows_in:
+            by_year[x['date'][:4]] += 1
+        peak = max(by_year.items(), key=lambda kv: (kv[1], kv[0]))
+        desc = first_fit(f'All {n} executions in {j} since {first["date"][:4]}, newest first: name, date, age and '
+                         f'county. The most recent was on {fmt_date(last["date"])}.',
+                         f'All {n} executions in {j} since {first["date"][:4]}, newest first, with name, date, age '
+                         f'and county of conviction.')
+        intro = (f'{e(j)} has carried out {n} executions since {fmt_date(first["date"])}, when {e(first["name"])} became '
+                 f'the first person in the United States put to death by lethal injection. The most recent was '
+                 f'{e(last["name"])} on {fmt_date(last["date"])}. The busiest year was {peak[0]}, with {peak[1]}. '
+                 f'The counties with the most are {e(county_txt)}.') if j == 'Texas' else (
+                 f'{e(j)} has carried out {n} executions since {fmt_date(first["date"])}. The most recent was '
+                 f'{e(last["name"])} on {fmt_date(last["date"])}. The busiest year was {peak[0]}, with {peak[1]}.')
+        this_year = by_year.get(str(B.TODAY.year), 0)
+        stats = [(n, f'executions since {first["date"][:4]}'), (this_year, f'in {B.TODAY.year}'),
+                 (peak[1], f'in {peak[0]}, the busiest year'), (top[0][1], f'from {top[0][0]} County')]
+        headers = ['Name', 'Number', 'Date', 'Age', 'County']
+        rows = [[roster_name(r, x, prefix), str(x['number']), fmt_date(x['date']), str(x['age']), e(x['county'])]
+                for x in rows_in]
+        caption = f'Executions in {j}, newest first'
+        years = sorted(by_year.items(), reverse=True)
+        extra = ('<h2 class="sub-heading">Executions by year</h2><div class="breakdown-row">'
+                 + ''.join(f'<span class="breakdown-chip"><strong>{k}</strong> {y}</span>' for y, k in years)
+                 + '</div>')
+        other = f'<a href="../inmates/">All {len(r["onRow"])} people on {e(j)} death row</a>'
+        keys = ['executed']
+    assert len(title) <= 60, title
+    linked = sum(1 for x in rows_in if x['tdcj'] in r['_links'])
+    link_note = (f' {B.plural(linked, "name links", "names link")} to a full profile or case file on this site.'
+                 if linked else '')
+    body = f'''
+  <section class="section">
+    <div class="section-inner">
+      {crumbs(prefix, [(j, f'{slug}/'), ('Inmates' if kind == 'onRow' else 'Executions', None)])}
+      <h1 class="section-heading">{e(h1)}</h1>
+      <p class="section-subtext">{intro}{link_note}</p>
+      {B.stat_row(stats)}
+      {extra if kind == 'onRow' else ''}
+      <h2 class="sub-heading">{'Everyone on death row' if kind == 'onRow' else 'Every execution'}</h2>
+      <div data-mediavine-no-ads>{B.data_table(headers, rows, caption=e(caption))}</div>
+      {roster_source(r, keys)}
+      {extra if kind != 'onRow' else ''}
+      <h2 class="sub-heading">More</h2>
+      <div class="hub-links"><a href="../">{e(j)} death row overview</a>{other}{section_links(prefix)}</div>
+    </div>
+  </section>
+'''
+    schema = [crumbs_ld([(j, f'{slug}/'), ('Inmates' if kind == 'onRow' else 'Executions', f'{slug}/{sub}/')]),
+              collection_ld(h1, desc, url)]
+    return lambda p, m: B.page(title=title, desc=desc, canonical=url, prefix=prefix, body=body, schema=schema)
+
+
 def case_links(c, prefix):
     """Links for a case page whose record includes a death sentence."""
     out = ''
@@ -529,6 +730,11 @@ def write_all(pages, cases, sk_states):
         pages.write(f'{SECTION}/{jur_slug(j)}/index.html', render, indexable, '0.7')
         live.add(jur_slug(j))
         n_index += indexable
+        if j in ROSTERS:
+            pages.write(f'{SECTION}/{jur_slug(j)}/inmates/index.html', render_roster_page(j, ROSTERS[j], 'onRow'),
+                        True, '0.8')
+            pages.write(f'{SECTION}/{jur_slug(j)}/executions/index.html',
+                        render_roster_page(j, ROSTERS[j], 'executed'), True, '0.8')
     lists = list_entries()
     live_lists = set()
     for slug, title, h1, intro, _k, _o in LISTS:
@@ -545,4 +751,4 @@ def write_all(pages, cases, sk_states):
                     f.write(B.redirect_stub(target))
                 stubs += 1
     return (f'Death row: {len(ENTRIES)} entries, {len(BY_JUR)} jurisdiction pages ({n_index} indexable), '
-            f'{len(LISTS)} lists, {stubs} redirect stubs')
+            f'{len(LISTS)} lists, {len(ROSTERS)} state rosters, {stubs} redirect stubs')

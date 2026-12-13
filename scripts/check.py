@@ -255,6 +255,16 @@ def main():
         elif info[rel]['noindex'] or info[rel]['stub']:
             errors.append(f'{rel}: should be indexable')
 
+    # official state rosters: both subpages present and indexable for each roster file
+    roster_dir = os.path.join(ROOT, 'data', 'death-row-rosters')
+    for fn in sorted(os.listdir(roster_dir)) if os.path.isdir(roster_dir) else []:
+        for sub in ('', 'inmates/', 'executions/'):
+            rel = f'death-row/{fn[:-5]}/{sub}index.html'
+            if rel not in info:
+                errors.append(f'missing page {rel}')
+            elif info[rel]['noindex'] or info[rel]['stub']:
+                errors.append(f'{rel}: should be indexable')
+
     # missing persons section: hub and lists index present and indexable, one page per state with cases
     for rel in ('missing-persons/index.html', 'missing-persons/lists/index.html'):
         if rel not in info:
