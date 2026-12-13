@@ -248,6 +248,13 @@ def main():
                 if not info.get(f'serial-killers/{d}/index.html', {}).get('stub'):
                     errors.append(f'orphan serial killer page: serial-killers/{d}/')
 
+    # death row section: hub and lists index present and indexable
+    for rel in ('death-row/index.html', 'death-row/lists/index.html'):
+        if rel not in info:
+            errors.append(f'missing page {rel}')
+        elif info[rel]['noindex'] or info[rel]['stub']:
+            errors.append(f'{rel}: should be indexable')
+
     # missing persons section: hub and lists index present and indexable, one page per state with cases
     for rel in ('missing-persons/index.html', 'missing-persons/lists/index.html'):
         if rel not in info:

@@ -36,6 +36,7 @@ import geo  # noqa: E402
 import analysis  # noqa: E402
 import serial_killers  # noqa: E402
 import missing_persons  # noqa: E402
+import death_row  # noqa: E402
 import books  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -454,6 +455,7 @@ def footer(prefix):
         <a href="{prefix}cities/">By city</a>
         <a href="{prefix}serial-killers/">Serial killers</a>
         <a href="{prefix}missing-persons/">Missing persons</a>
+        <a href="{prefix}death-row/">Death row</a>
         <a href="{prefix}map/">Case map</a>
         <a href="{prefix}analysis/">Analysis</a>
         <a href="{prefix}updates/">Recent updates</a>
@@ -1013,6 +1015,7 @@ def render_case(c, related, state_links, region_counts):
             if region in missing_persons.BY_STATE:
                 dec += f'<a href="{prefix}missing-persons/{rslug}/">Missing persons in {e(region)}</a>'
             dec += f'<a href="{prefix}missing-persons/lists/">Missing persons lists</a>'
+        dec += death_row.case_links(c, prefix)
         related_html += f'''
   <section class="section">
     <div class="section-inner">
@@ -1195,6 +1198,11 @@ def render_region(region, cases, all_regions, stats, state_links):
         cities_html += (f'<h2 class="sub-heading">Missing persons</h2><div class="hub-links">'
                         f'<a href="{prefix}missing-persons/{slug}/"><strong>{n_mp}</strong> '
                         f'missing persons {"case" if n_mp == 1 else "cases"} in {e(region)}</a></div>')
+    n_dr = len(death_row.BY_JUR.get(region, []))
+    if n_dr:
+        cities_html += (f'<h2 class="sub-heading">Death row</h2><div class="hub-links">'
+                        f'<a href="{prefix}death-row/{slug}/"><strong>{n_dr}</strong> death '
+                        f'{"sentence" if n_dr == 1 else "sentences"} from {e(region)} on this site</a></div>')
     idx = [r for r, _ in all_regions].index(region)
     prev_r = all_regions[idx - 1][0]
     next_r = all_regions[(idx + 1) % len(all_regions)][0]
@@ -2980,6 +2988,8 @@ def main():
     serial_killers.load(cases)
     missing_persons.init(sys.modules[__name__])
     missing_persons.load(cases)
+    death_row.init(sys.modules[__name__])
+    death_row.load(cases, serial_killers.PROFILES)
     with open(STATS_FILE, encoding='utf-8') as f:
         stats = json.load(f)
     pages = Pages()
@@ -3091,6 +3101,9 @@ def main():
 
     # missing persons hub, state pages and lists
     print(missing_persons.write_all(pages))
+
+    # death row hub, jurisdiction pages and lists
+    print(death_row.write_all(pages, cases, {s for s, v in serial_killers.BY_STATE.items() if v}))
 
     # type hubs
     by_type = defaultdict(list)

@@ -1,6221 +1,6386 @@
 {
 "404.html": {
-"hash": "d535cd94a1d21b53",
+"hash": "17a21788b39baa6d",
 "modified": "2026-12-13",
 "published": "2026-07-06"
 },
 "about/index.html": {
-"hash": "806b4e087e02f7b6",
+"hash": "1ac13ebdb100424b",
 "modified": "2026-12-13",
 "published": "2026-03-04"
 },
 "analysis/cold-case-resolution-methods/index.html": {
-"hash": "0fa6cc0570daa499",
+"hash": "613e90c34216f25f",
 "modified": "2026-12-13",
 "published": "2026-10-27"
 },
 "analysis/how-long-cold-cases-take-to-solve/index.html": {
-"hash": "1e74fe46a39188bf",
+"hash": "e73ac9f54de72da2",
 "modified": "2026-12-13",
 "published": "2026-10-27"
 },
 "analysis/index.html": {
-"hash": "fd0b7cf8468cdc19",
+"hash": "9507246a8e37edd8",
 "modified": "2026-12-13",
 "published": "2026-10-27"
 },
 "cases/16th-street-bombing/index.html": {
-"hash": "eb8b13ca86a56a76",
+"hash": "71f95b532637d5d2",
 "modified": "2026-12-13",
 "published": "2026-03-04"
 },
 "cases/abby-hernandez/index.html": {
-"hash": "9aee75319c398e20",
+"hash": "08e42e7570974de6",
 "modified": "2026-12-13",
 "published": "2026-03-04"
 },
 "cases/adam-walsh/index.html": {
-"hash": "cc679d49e5df2ce3",
+"hash": "524bb2397a41c7bb",
 "modified": "2026-12-13",
 "published": "2026-03-04"
 },
 "cases/adea-shabani-2018/index.html": {
-"hash": "53bd43fc7b73d104",
+"hash": "9ffbc4d555a90ea8",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/ahmaud-arbery-2020/index.html": {
-"hash": "898917e678833525",
+"hash": "5839037da191e78e",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/aileen-wuornos/index.html": {
-"hash": "3e7aa2fd7d77412f",
+"hash": "bf89beed22a56452",
 "modified": "2026-12-13",
 "published": "2026-03-04"
 },
 "cases/alex-batty-france-2023/index.html": {
-"hash": "70bcf0c707d438aa",
+"hash": "719a0de5f9775faa",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/alexander-litvinenko-2006/index.html": {
-"hash": "8faec72a1b3bb567",
+"hash": "82b023e70ec91649",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/alexis-murphy/index.html": {
-"hash": "ac6a5de6f0c167c6",
+"hash": "4d6f612fc1f298d8",
 "modified": "2026-12-13",
 "published": "2026-03-04"
 },
 "cases/alexis-patterson/index.html": {
-"hash": "20a4e6579d44967b",
+"hash": "f3e1e74a65f7e5c2",
 "modified": "2026-12-13",
 "published": "2026-03-04"
 },
 "cases/aliayah-lunsford-2011/index.html": {
-"hash": "b0d678d2e5af36e5",
+"hash": "d5dd3d202ab1e18a",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/alice-crimmins/index.html": {
-"hash": "71c68e6b90114ee9",
+"hash": "496322aa490fdfce",
 "modified": "2026-12-13",
 "published": "2026-03-04"
 },
 "cases/alissa-turney-2001/index.html": {
-"hash": "6578f80e78b64ee9",
+"hash": "dad64f0ddd71a529",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/alonzo-brooks-2004/index.html": {
-"hash": "d09c0932a2938c00",
+"hash": "87f9e494db6b2c31",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/alphabet-murders-1970s/index.html": {
-"hash": "620d0c82b55658ae",
+"hash": "db2182c172894bce",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/amber-dubois/index.html": {
-"hash": "d1c38209da7ebb75",
+"hash": "42211b943ef296a9",
 "modified": "2026-12-13",
 "published": "2026-03-04"
 },
 "cases/amber-hagerman/index.html": {
-"hash": "3f3b147627b00ece",
+"hash": "93ffe8cec1c9b25d",
 "modified": "2026-12-13",
 "published": "2026-03-04"
 },
 "cases/amber-swartz/index.html": {
-"hash": "ffbb35b7ed626e88",
+"hash": "6181c3035cf6a900",
 "modified": "2026-12-13",
 "published": "2026-03-04"
 },
 "cases/amelia-earhart/index.html": {
-"hash": "e4ef426986dc7fd9",
+"hash": "c99b1c6e342fd02f",
 "modified": "2026-12-13",
 "published": "2026-03-04"
 },
 "cases/amy-bechtel/index.html": {
-"hash": "03134c9bd0af3fb0",
+"hash": "8302f51621f8e5ac",
 "modified": "2026-12-13",
 "published": "2026-09-29"
 },
 "cases/amy-lord-2013/index.html": {
-"hash": "2c91fbe6aa7a0823",
+"hash": "d9bbf90032e42990",
 "modified": "2026-12-13",
 "published": "2026-09-29"
 },
 "cases/amy-lynn-bradley-1998/index.html": {
-"hash": "f10242be97ce1566",
+"hash": "4d312e78ad9fad73",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/amy-mihaljevic-1989/index.html": {
-"hash": "a3bfa6cf79dfedd0",
+"hash": "6c8f510c1ac7f01e",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/ana-walshe/index.html": {
-"hash": "4cef7acafb1d36f2",
+"hash": "cd77c00c841dce1e",
 "modified": "2026-12-13",
 "published": "2026-03-04"
 },
 "cases/andre-chikatilo-1992/index.html": {
-"hash": "e6030253d5541bd5",
+"hash": "834d2b81d78a4823",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/andrea-yates-2001/index.html": {
-"hash": "99e554c8f363416b",
+"hash": "b37205634e2f73d9",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/andrew-gosden-2007/index.html": {
-"hash": "e8bb6988bc833969",
+"hash": "c2436d33e25d5ca1",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/angela-hammond-1991/index.html": {
-"hash": "d734178d0ded5e36",
+"hash": "9b4fc8de16a0945d",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/angela-samota/index.html": {
-"hash": "1816624607943b65",
+"hash": "8d5d66937b203364",
 "modified": "2026-12-13",
 "published": "2026-03-04"
 },
 "cases/angie-dodge-1996/index.html": {
-"hash": "f0948f0ad48e355e",
+"hash": "10b0f9be38520cac",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/angie-housman-1993/index.html": {
-"hash": "28206536a0557d07",
+"hash": "069dea0c4e6f7b4e",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/aniah-blanchard-2019/index.html": {
-"hash": "1455f21c494c01d9",
+"hash": "479adc92b1305a2d",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/ann-gotlib-1983/index.html": {
-"hash": "9b170014de52918c",
+"hash": "e38f6787221c8926",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/ann-marie-burr-1961/index.html": {
-"hash": "763da83ef531971b",
+"hash": "e7a33d6e8cdf962d",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/anna-mae-aquash-1975/index.html": {
-"hash": "6162ed05153e610c",
+"hash": "b2f3491f9f62a017",
 "modified": "2026-12-13",
 "published": "2026-09-29"
 },
 "cases/anne-marie-fahey-1996/index.html": {
-"hash": "c4bb7908331ad219",
+"hash": "808ac23d6eb0ce8d",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/annecy-knife-attack-2023/index.html": {
-"hash": "52e7bed84243068b",
+"hash": "2a1156cc4b32d924",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/anthonette-cayedito/index.html": {
-"hash": "bf890ee4b4d3a060",
+"hash": "d794eedf6453e126",
 "modified": "2026-12-13",
 "published": "2026-03-04"
 },
 "cases/anthony-big-jook-mims-2024/index.html": {
-"hash": "24fb1913d32d433c",
+"hash": "53f3ae95080b3ccb",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/anthony-martinez-1997/index.html": {
-"hash": "9fd1253759f72c2c",
+"hash": "00ee0aa47bbbb9c5",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/anthony-sowell/index.html": {
-"hash": "32500467d0bdd65c",
+"hash": "e2494c0829232c02",
 "modified": "2026-12-13",
 "published": "2026-03-04"
 },
 "cases/april-jones-wales-2012/index.html": {
-"hash": "bc98d5cfa73c1654",
+"hash": "faec7d3f2b69b47d",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/april-tinsley-1988/index.html": {
-"hash": "c4711982af7f31fc",
+"hash": "ca7a38bbd8c9101f",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/ariel-castro-victims/index.html": {
-"hash": "1e6451b644e83d08",
+"hash": "2545ec7296cdf74c",
 "modified": "2026-12-13",
 "published": "2026-03-04"
 },
 "cases/arlis-perry-1974/index.html": {
-"hash": "6993eccfc21677ee",
+"hash": "4daeed47a0a328f9",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/asha-degree/index.html": {
-"hash": "6e17afcce22010e5",
+"hash": "4ad95989041545a4",
 "modified": "2026-12-13",
 "published": "2026-03-04"
 },
 "cases/ashley-ellerin-2001/index.html": {
-"hash": "38acb7d6f5e76788",
+"hash": "de628c6f8aaac438",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/ashley-loring-heavyrunner-2017/index.html": {
-"hash": "cf7944875257067e",
+"hash": "8263b84924d0a490",
 "modified": "2026-12-13",
 "published": "2026-07-08"
 },
 "cases/audrii-cunningham-2024/index.html": {
-"hash": "a33e809d6bb97f84",
+"hash": "5852719eaf9aa0fb",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/aundria-bowman-1989/index.html": {
-"hash": "8cc818663d1035b8",
+"hash": "73a4609e680c0d08",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/austin-yogurt-shop-murders-1991/index.html": {
-"hash": "4c12d3c12cedd6f3",
+"hash": "7be11a8048f48917",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/avonte-oquendo/index.html": {
-"hash": "2c497bd2a24c0040",
+"hash": "1ff4a8815cba5d55",
 "modified": "2026-12-13",
 "published": "2026-03-04"
 },
 "cases/baby-hope-1991/index.html": {
-"hash": "45f04e0887676226",
+"hash": "3b65c81ba2c65001",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/barbara-blatnik-1987/index.html": {
-"hash": "6aa2ed995a20b6fb",
+"hash": "319cec0ad4cd0f07",
 "modified": "2026-12-13",
 "published": "2026-09-29"
 },
 "cases/barbara-bolick-2007/index.html": {
-"hash": "3f456bda1b5c621c",
+"hash": "b3a0fe64e742a9c3",
 "modified": "2026-12-13",
 "published": "2026-09-29"
 },
 "cases/barbara-cotton-1981/index.html": {
-"hash": "3a83307612c2f021",
+"hash": "7d58e568506e518a",
 "modified": "2026-12-13",
 "published": "2026-07-08"
 },
 "cases/barbara-gibbons-1973/index.html": {
-"hash": "675b2d681e1d4fbb",
+"hash": "42ba61cc357287d5",
 "modified": "2026-12-13",
 "published": "2026-09-29"
 },
 "cases/barbara-jane-mackle/index.html": {
-"hash": "ef6ef3a6f57ea2a0",
+"hash": "7ae585a7a1b0b727",
 "modified": "2026-12-13",
 "published": "2026-09-29"
 },
 "cases/bear-brook-murders/index.html": {
-"hash": "14b411dc5fd97176",
+"hash": "4149d101608422c3",
 "modified": "2026-12-13",
 "published": "2026-07-08"
 },
 "cases/beaumont-children-1966/index.html": {
-"hash": "1e3552044bd391a9",
+"hash": "bd0dead92be5cd7b",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/bedford-jane-doe-1971/index.html": {
-"hash": "8f314073599b113c",
+"hash": "438d6a75610c33da",
 "modified": "2026-12-13",
 "published": "2026-07-08"
 },
 "cases/belle-in-the-well-1981/index.html": {
-"hash": "db4782f11cd015cc",
+"hash": "ac0439d792bd5a31",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/ben-mcdaniel-2010/index.html": {
-"hash": "0809c6b41d39100f",
+"hash": "5930fc244554ee53",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/ben-needham-1991/index.html": {
-"hash": "95cfc64e79f4b082",
+"hash": "eb95b13f5b105f50",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/beth-doe-1976/index.html": {
-"hash": "557e445f10fea859",
+"hash": "50c61c9533d3e34a",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/betsy-aardsma-1969/index.html": {
-"hash": "170f074c4ea8fd36",
+"hash": "86041384b3013b15",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/betty-broderick/index.html": {
-"hash": "d6af940cdd0cea78",
+"hash": "8091d605eb677ea7",
 "modified": "2026-12-13",
 "published": "2026-03-04"
 },
 "cases/betty-gore-1980/index.html": {
-"hash": "fb1ac916003a6dc0",
+"hash": "7c001442aa136cbc",
 "modified": "2026-12-13",
 "published": "2026-09-29"
 },
 "cases/beverly-lynn-smith-1974/index.html": {
-"hash": "7554c51dbedb4727",
+"hash": "bf6d12b1fb13b8f6",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/beverly-potts/index.html": {
-"hash": "9d1c0dcfd9087934",
+"hash": "855d3cb66b7eecd3",
 "modified": "2026-12-13",
 "published": "2026-03-04"
 },
 "cases/bianca-devins-2019/index.html": {
-"hash": "df849b7f651f2831",
+"hash": "589513d635a5f0bf",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/bianca-lebron-2001/index.html": {
-"hash": "7ce61aab0e508e2b",
+"hash": "fb7f413afd9d48bc",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/bible-john-1968/index.html": {
-"hash": "c4f84414d6837976",
+"hash": "f8bae3f142fcac25",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/biddeford-jane-doe-2009/index.html": {
-"hash": "676a38f0dc1430c6",
+"hash": "67820484e3f36e02",
 "modified": "2026-12-13",
 "published": "2026-07-08"
 },
 "cases/biggie-smalls/index.html": {
-"hash": "c40dc59d2f1d4fbd",
+"hash": "98efddfb3de9ad6e",
 "modified": "2026-12-13",
 "published": "2026-03-04"
 },
 "cases/billie-joe-mullins-1991/index.html": {
-"hash": "f5e91fcd9ee83d4f",
+"hash": "bfaa290fd9dce7de",
 "modified": "2026-12-13",
 "published": "2026-12-09"
 },
 "cases/binnicker-thames-murders-1944/index.html": {
-"hash": "ec5ae510d0d7a0a2",
+"hash": "03d0eb29ddc26b6b",
 "modified": "2026-12-13",
 "published": "2026-09-29"
 },
 "cases/black-dahlia/index.html": {
-"hash": "73c1cbdd37f79b8c",
+"hash": "7e53b23a94df3c21",
 "modified": "2026-12-13",
 "published": "2026-03-04"
 },
 "cases/blair-adams-1996/index.html": {
-"hash": "430c928ac5287006",
+"hash": "a4f7ce2284ddfea2",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/blue-ridge-bank-murders/index.html": {
-"hash": "f9f64aa1082870cd",
+"hash": "785ded0a21b27277",
 "modified": "2026-12-13",
 "published": "2026-03-04"
 },
 "cases/bob-crane/index.html": {
-"hash": "40bb75471e26a99d",
+"hash": "fd649e9e4c9755d4",
 "modified": "2026-12-13",
 "published": "2026-03-04"
 },
 "cases/bobbie-jo-stinnett-2004/index.html": {
-"hash": "92ce1ff8b5af0348",
+"hash": "b9a83e8d411638ae",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/bobby-dunbar-1912/index.html": {
-"hash": "0d66868946460254",
+"hash": "84b3ff9146943ff2",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/bobby-franks-1924/index.html": {
-"hash": "3616df071ffbbfb5",
+"hash": "e6a7eb8aeb86bc56",
 "modified": "2026-12-13",
 "published": "2026-09-29"
 },
 "cases/bobby-greenlease-1953/index.html": {
-"hash": "f8396a964cba71c4",
+"hash": "8b40be79f16addf3",
 "modified": "2026-12-13",
 "published": "2026-09-29"
 },
 "cases/bonnie-garland/index.html": {
-"hash": "58d1ce9338339535",
+"hash": "987017800a7d11d8",
 "modified": "2026-12-13",
 "published": "2026-03-04"
 },
 "cases/bonny-lee-bakley/index.html": {
-"hash": "8e6dfd1a98f0866f",
+"hash": "885f0f09341ea3ea",
 "modified": "2026-12-13",
 "published": "2026-03-04"
 },
 "cases/borden-murders-1892/index.html": {
-"hash": "f9d0161aaca9c8cc",
+"hash": "cd92c3f4d150ec84",
 "modified": "2026-12-13",
 "published": "2026-09-29"
 },
 "cases/boston-strangler/index.html": {
-"hash": "533f0520ce0e56aa",
+"hash": "1668d77213c66483",
 "modified": "2026-12-13",
 "published": "2026-03-04"
 },
 "cases/botham-jean/index.html": {
-"hash": "e31bf20470eb8275",
+"hash": "384a2387dfdcbc65",
 "modified": "2026-12-13",
 "published": "2026-09-29"
 },
 "cases/boy-in-the-box-1957/index.html": {
-"hash": "a0f198153b09dd9d",
+"hash": "0cf0bbca3dbb668b",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/brandon-lawson-2013/index.html": {
-"hash": "70daae486f5c7c34",
+"hash": "b1baf8b4999d7bab",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/brandon-swanson-2008/index.html": {
-"hash": "4e8ae1a26dce1bb8",
+"hash": "881642d5be921cb2",
 "modified": "2026-12-13",
 "published": "2026-07-08"
 },
 "cases/brandy-hall-2006/index.html": {
-"hash": "ee7b09be046350d2",
+"hash": "abb1c306e0bb73d7",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/branson-perry-2001/index.html": {
-"hash": "35f578d27351448d",
+"hash": "fc13dad8e497e5fc",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/breonna-taylor/index.html": {
-"hash": "39d6e5bab89449d4",
+"hash": "7fc3b684048e9bfe",
 "modified": "2026-12-13",
 "published": "2026-03-04"
 },
 "cases/brian-carrick-2002/index.html": {
-"hash": "82c67f7a3411d418",
+"hash": "99d15f66ce110809",
 "modified": "2026-12-13",
 "published": "2026-09-29"
 },
 "cases/brian-shaffer-2006/index.html": {
-"hash": "1ca798e2dfda98bc",
+"hash": "c0246712a79ab076",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/brianna-ghey-2023/index.html": {
-"hash": "21eff01a4005dddb",
+"hash": "021e5fa738dce169",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/brianna-maitland-2004/index.html": {
-"hash": "24302d1a13246fb7",
+"hash": "b5e28f1ca19bd202",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/brittanee-drexel/index.html": {
-"hash": "b1e3eac1c81723c1",
+"hash": "6a6a55c358d398bd",
 "modified": "2026-12-13",
 "published": "2026-09-29"
 },
 "cases/brittany-killgore/index.html": {
-"hash": "9c492f8bb99b1d1e",
+"hash": "e394726f2e4e1aa4",
 "modified": "2026-12-13",
 "published": "2026-03-04"
 },
 "cases/brittany-phillips-2004/index.html": {
-"hash": "08352c8cc71dbbdc",
+"hash": "f13ddb8b1520d59b",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/brittney-wood-2012/index.html": {
-"hash": "d604426c00353e20",
+"hash": "7a04d8192ab969a5",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/bryce-laspisa-2013/index.html": {
-"hash": "ca4b7a4488fbccfb",
+"hash": "1ff2d88ed0ee103f",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/btk-victims/index.html": {
-"hash": "8811270de7c5232f",
+"hash": "bc8b2dfca64bab5c",
 "modified": "2026-12-13",
 "published": "2026-03-04"
 },
 "cases/caleb-harris-2024/index.html": {
-"hash": "a19fd8010b481862",
+"hash": "a1c260804537f4fd",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/camoflauge-jason-johnson-2003/index.html": {
-"hash": "1cae510f392691cb",
+"hash": "1235a18ec40c17b2",
 "modified": "2026-12-13",
 "published": "2026-09-29"
 },
 "cases/cara-knott-1986/index.html": {
-"hash": "146b7e5df336141a",
+"hash": "035e2def223bd52c",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/cari-farver-2012/index.html": {
-"hash": "a0d2096629a7f1bd",
+"hash": "26c027cc0c2635d8",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/carla-walker-1974/index.html": {
-"hash": "4951757e524bf160",
+"hash": "0375b09f46a0de1c",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/carlene-brown-1974/index.html": {
-"hash": "41a7e21613f3e34b",
+"hash": "e97376d09c479e9e",
 "modified": "2026-12-13",
 "published": "2026-07-08"
 },
 "cases/carlie-brucia/index.html": {
-"hash": "1c834f0abe13b2f0",
+"hash": "87542a87e84940de",
 "modified": "2026-12-13",
 "published": "2026-03-04"
 },
 "cases/carol-stuart-1989/index.html": {
-"hash": "3550c8d8d609665e",
+"hash": "960b3795c0a2ce92",
 "modified": "2026-12-13",
 "published": "2026-09-29"
 },
 "cases/carrie-brown/index.html": {
-"hash": "513d6a9673a64909",
+"hash": "8571c82f67bd1587",
 "modified": "2026-12-13",
 "published": "2026-09-29"
 },
 "cases/cassie-jo-stoddart/index.html": {
-"hash": "3410a46ae5ab9cb8",
+"hash": "fc8e679adee57012",
 "modified": "2026-12-13",
 "published": "2026-09-29"
 },
 "cases/cayce-mcdaniel/index.html": {
-"hash": "d1db069890bdcce5",
+"hash": "fa4d0dd132406cc6",
 "modified": "2026-12-13",
 "published": "2026-03-04"
 },
 "cases/caylee-anthony/index.html": {
-"hash": "46f4845239b38788",
+"hash": "5bffda8735cd8a87",
 "modified": "2026-12-13",
 "published": "2026-03-04"
 },
 "cases/cecilia-zhang-2003/index.html": {
-"hash": "586de2c2bcfadbe3",
+"hash": "4c506b62983fd407",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/chad-doerman-2023/index.html": {
-"hash": "e9daf3e4dbe36966",
+"hash": "e7a31e7b5971e8ca",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/chad-isaak-2019/index.html": {
-"hash": "46a55d0a041ed588",
+"hash": "fa321ac910f4e577",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/chandra-levy/index.html": {
-"hash": "8a246604ae4166d6",
+"hash": "212dd73a04888395",
 "modified": "2026-12-13",
 "published": "2026-03-04"
 },
 "cases/chaney-goodman-schwerner/index.html": {
-"hash": "f7789a94fd163ac5",
+"hash": "c96118591a564946",
 "modified": "2026-12-13",
 "published": "2026-03-04"
 },
 "cases/charles-albright-victims-1990/index.html": {
-"hash": "a5455add2b7060d1",
+"hash": "ed1d6070305a7f62",
 "modified": "2026-12-13",
 "published": "2026-09-29"
 },
 "cases/charles-collins-1985/index.html": {
-"hash": "fcb720abdeeebea2",
+"hash": "3cb0999d61908b38",
 "modified": "2026-12-13",
 "published": "2026-12-09"
 },
 "cases/charles-manson-victims/index.html": {
-"hash": "8b57e5502085e238",
+"hash": "54ef7f73d42b5679",
 "modified": "2026-12-13",
 "published": "2026-03-04"
 },
 "cases/charles-morgan-1977/index.html": {
-"hash": "181e6892f3396420",
+"hash": "9e22c44f1b97d154",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/chelsea-king/index.html": {
-"hash": "55774b4611c9a1ff",
+"hash": "71648b0ea46a7d70",
 "modified": "2026-12-13",
 "published": "2026-03-04"
 },
 "cases/cheri-jo-bates/index.html": {
-"hash": "4c61bea21f3e7a54",
+"hash": "a172f38833847d34",
 "modified": "2026-12-13",
 "published": "2026-03-04"
 },
 "cases/cherrie-mahan-1985/index.html": {
-"hash": "22c673dd249a8346",
+"hash": "4e4a1a64ae419a75",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/cheryl-grimmer-1970/index.html": {
-"hash": "1c37a32bd6e58db6",
+"hash": "aa0d32b78686e01a",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/chicago-tylenol-murders/index.html": {
-"hash": "ca92c3ca8a8b7bb2",
+"hash": "56945b217707c973",
 "modified": "2026-12-13",
 "published": "2026-03-04"
 },
 "cases/chris-benoit/index.html": {
-"hash": "5b6a92493d8cce1d",
+"hash": "2c7c2eefc88cb6d1",
 "modified": "2026-12-13",
 "published": "2026-03-04"
 },
 "cases/christine-eastin/index.html": {
-"hash": "8b6b173a3d07a50f",
+"hash": "1ab4619603f732a7",
 "modified": "2026-12-13",
 "published": "2026-03-04"
 },
 "cases/christopher-abeyta-1986/index.html": {
-"hash": "656b2e2c2079fe9d",
+"hash": "86570c502c4fdd70",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/christopher-kerze-1990/index.html": {
-"hash": "07530fba3b0e362d",
+"hash": "ad8d0a9193bc9827",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/christopher-wilder-1984/index.html": {
-"hash": "ae73ded2d5873338",
+"hash": "85fb689cc479f8ba",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/cieha-taylor-2020/index.html": {
-"hash": "76d3e3a050cfcc08",
+"hash": "33c50645de4cc6af",
 "modified": "2026-12-13",
 "published": "2026-09-29"
 },
 "cases/cindy-song-2001/index.html": {
-"hash": "d484c5871c77e97b",
+"hash": "183f84056e4cf5c2",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/circleville-letters-1976/index.html": {
-"hash": "e26f1f9e878d9b20",
+"hash": "16e9a19305aa001d",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/clare-fearon-2026/index.html": {
-"hash": "8af5ca7216634905",
+"hash": "2977307a53ad159e",
 "modified": "2026-12-13",
 "published": "2026-11-16"
 },
 "cases/claremont-serial-murders-1996/index.html": {
-"hash": "24b853f7187984a3",
+"hash": "30174f5efc4c415e",
 "modified": "2026-12-13",
 "published": "2026-09-29"
 },
 "cases/claudia-kirschhoch-2001/index.html": {
-"hash": "0ce4ba6f72e15d84",
+"hash": "62982ac992e3e3af",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/claudia-lawrence-2009/index.html": {
-"hash": "67eb84f9c6e4906b",
+"hash": "aa4d2777cd9e6bc2",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/cleo-smith-rescue-2021/index.html": {
-"hash": "4d4ac62623101d6f",
+"hash": "39c2bf2c8f91ff9f",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/clifford-olson-canada-1981/index.html": {
-"hash": "7358d50ff47ce02a",
+"hash": "d5c68bd9c957d673",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/colonial-pkwy-murders/index.html": {
-"hash": "4817ed1d176639bd",
+"hash": "ad94a1cabd1d59ad",
 "modified": "2026-12-13",
 "published": "2026-03-04"
 },
 "cases/connecticut-river-valley-killer/index.html": {
-"hash": "8ec288b4ab181228",
+"hash": "168793fb64cd71d6",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/connie-ridgeway-2015/index.html": {
-"hash": "7a53d90b524e6eae",
+"hash": "845653a7a8d7e8c2",
 "modified": "2026-12-13",
 "published": "2026-09-29"
 },
 "cases/connor-betts-dayton-2019/index.html": {
-"hash": "c57f10deb05617f3",
+"hash": "d53c54c5b13183de",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/constance-marten-2023/index.html": {
-"hash": "679906ce9bb672bd",
+"hash": "6a01844c418cd43f",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/coral-eugene-watts/index.html": {
-"hash": "6e80c5358c51ad93",
+"hash": "04812c3146bc0e89",
 "modified": "2026-12-13",
 "published": "2026-03-04"
 },
 "cases/corrie-mckeague-2016/index.html": {
-"hash": "e80ee29a0aa30e8e",
+"hash": "75303bf1053b0b65",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/crystal-rogers-2015/index.html": {
-"hash": "e31ad2b6724c8368",
+"hash": "61a92a420f4351ef",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/crystal-tymich/index.html": {
-"hash": "e1c09f395e960c9c",
+"hash": "9e22987cf1f1a469",
 "modified": "2026-12-13",
 "published": "2026-03-04"
 },
 "cases/d-b-cooper/index.html": {
-"hash": "d9d74ca2231b708d",
+"hash": "8673997f78416f92",
 "modified": "2026-12-13",
 "published": "2026-03-04"
 },
 "cases/dag-hammarskjold-1961/index.html": {
-"hash": "35da48264f605901",
+"hash": "a2820544113841e5",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/dagmar-hagelin-1977/index.html": {
-"hash": "ffe8c13afc98e766",
+"hash": "9b596e772799e976",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/dail-dinwiddie-1992/index.html": {
-"hash": "2a6847cf81342b06",
+"hash": "29d85f775e0daab4",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/damon-bluthenthal-2024/index.html": {
-"hash": "cb4f4b4149f6e44b",
+"hash": "3a54f9e12baa083a",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/dana-ireland-1991/index.html": {
-"hash": "1aac87bea948e0b5",
+"hash": "4e8bea8c0afca3ca",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/daniel-barter/index.html": {
-"hash": "27541f79e840f025",
+"hash": "9e93f14e36b63a4a",
 "modified": "2026-12-13",
 "published": "2026-03-04"
 },
 "cases/daniel-brophy-2018/index.html": {
-"hash": "e3348eab612023cf",
+"hash": "16aad7d07055b5f0",
 "modified": "2026-12-13",
 "published": "2026-09-29"
 },
 "cases/daniel-holtzclaw-2015/index.html": {
-"hash": "f13f953c7675c96a",
+"hash": "b025085aab1d8fb5",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/daniel-morcombe-2003/index.html": {
-"hash": "b02d0c7e058fca08",
+"hash": "0888e0052f7e12fb",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/daniel-morgan-1987/index.html": {
-"hash": "c5b29dc5b6911453",
+"hash": "50d50264e7840dd4",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/daniel-pearl/index.html": {
-"hash": "d76169fad9dea2cb",
+"hash": "e4c7e29f588ecd9e",
 "modified": "2026-12-13",
 "published": "2026-03-04"
 },
 "cases/daniel-pelka-2012-uk/index.html": {
-"hash": "4133bc4c87d47c09",
+"hash": "c01a442ae816df4d",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/daniel-robinson-2021/index.html": {
-"hash": "38bac9ad73972b08",
+"hash": "381b5c8a126f2c92",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/danielle-imbo-richard-petrone-2005/index.html": {
-"hash": "f54143f216f2af80",
+"hash": "eb927a9e0de444f0",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/danielle-van-dam/index.html": {
-"hash": "82774e7c93023c95",
+"hash": "84fd6096f5caa341",
 "modified": "2026-12-13",
 "published": "2026-03-04"
 },
 "cases/danny-casolaro/index.html": {
-"hash": "34c645adf5770af9",
+"hash": "a32a775eead0c872",
 "modified": "2026-12-13",
 "published": "2026-03-04"
 },
 "cases/dardeen-family-1987/index.html": {
-"hash": "6581145f74219f6f",
+"hash": "3fc791693d5b013b",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/darlene-gervins-1992/index.html": {
-"hash": "ef4cffa8acdb5e46",
+"hash": "005a4d1cf658ce89",
 "modified": "2026-12-13",
 "published": "2026-12-09"
 },
 "cases/darlie-routier-1996/index.html": {
-"hash": "fd472c4b220dfcaf",
+"hash": "5985a2b418594791",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/dau-mabil-2024/index.html": {
-"hash": "38c143f9ceca7501",
+"hash": "c8917be706083d13",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/david-carrick-met-police-2023/index.html": {
-"hash": "392e83c717112492",
+"hash": "23d9f860ce394c6c",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/david-williams-nj/index.html": {
-"hash": "b65ea028d1bf16ee",
+"hash": "7a1177f68570af78",
 "modified": "2026-12-13",
 "published": "2026-03-04"
 },
 "cases/dean-clouse/index.html": {
-"hash": "ba3b34f966e110d3",
+"hash": "636404d789e17077",
 "modified": "2026-12-13",
 "published": "2026-03-04"
 },
 "cases/dean-corll/index.html": {
-"hash": "b942544bb885b919",
+"hash": "325c69f6069bb72f",
 "modified": "2026-12-13",
 "published": "2026-03-04"
 },
 "cases/deanie-peters-1981/index.html": {
-"hash": "7ecf49af22f29126",
+"hash": "5e4507128af583f6",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/deanna-cremin/index.html": {
-"hash": "8d0466b3d4e856b4",
+"hash": "6f17ba40439e72fb",
 "modified": "2026-12-13",
 "published": "2026-03-04"
 },
 "cases/deborah-poe-1990/index.html": {
-"hash": "1aaedf7162b1bfc3",
+"hash": "f4c0f149b028c0cc",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/debra-baker-1988/index.html": {
-"hash": "5f087120bbd8874d",
+"hash": "53dc36842e319d3c",
 "modified": "2026-12-13",
 "published": "2026-09-29"
 },
 "cases/dee-dee-blancharde-2015/index.html": {
-"hash": "cec587b20dc42aa3",
+"hash": "cbf6ff0c9528cc77",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/delphi-flora-fire-2016/index.html": {
-"hash": "c36a525138f305b1",
+"hash": "da788b93c01de163",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/delphi-murders/index.html": {
-"hash": "24e3be76f61437f7",
+"hash": "5a446713612153f8",
 "modified": "2026-12-13",
 "published": "2026-03-04"
 },
 "cases/delta-dawn-1982/index.html": {
-"hash": "661d31bc5a4fe073",
+"hash": "0e622eb9dc8d701b",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/dena-dean-1998/index.html": {
-"hash": "4f607cb07599a836",
+"hash": "0775da36e7b85409",
 "modified": "2026-12-13",
 "published": "2026-09-29"
 },
 "cases/denise-amber-lee/index.html": {
-"hash": "6a2f0142f15cf9b0",
+"hash": "33d7a165a7f82200",
 "modified": "2026-12-13",
 "published": "2026-09-29"
 },
 "cases/denise-huber-1991/index.html": {
-"hash": "113818c9c25eca2a",
+"hash": "9e5c9467c3f26636",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/dennis-martin-1969/index.html": {
-"hash": "f9020e7eba343cd6",
+"hash": "86c120462debd3c9",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/deorr-kunz-jr-2015/index.html": {
-"hash": "85a426d5bcc91f38",
+"hash": "d7c078d19537c9db",
 "modified": "2026-12-13",
 "published": "2026-07-08"
 },
 "cases/derrick-todd-lee-2003/index.html": {
-"hash": "f554d35133e330ac",
+"hash": "6a9d5d2cea5d14b7",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/devonte-hart-family-2018/index.html": {
-"hash": "3e9b67083a12fdb9",
+"hash": "fa575e4fd1b7c17b",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/diane-augat-1998/index.html": {
-"hash": "5d6211c08395729d",
+"hash": "cb24158056f15473",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/diane-downs-1983/index.html": {
-"hash": "9d7a9b11a0ebe0b0",
+"hash": "1990e4e9e2f4abbd",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/diane-elsroth-1986/index.html": {
-"hash": "473fcef538618ce7",
+"hash": "bc2b322a0846a3db",
 "modified": "2026-12-13",
 "published": "2026-09-29"
 },
 "cases/diane-suzuki/index.html": {
-"hash": "ee11be21faf465f2",
+"hash": "b3838e49d440a34e",
 "modified": "2026-12-13",
 "published": "2026-03-04"
 },
 "cases/disappearance-of-johnny-gosch-1982/index.html": {
-"hash": "39b61d22f4350467",
+"hash": "d8755287e0b7b166",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/disappearance-of-maelys-de-araujo-2017/index.html": {
-"hash": "06e70cdda2a1b933",
+"hash": "80c00afe0eae897f",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/don-lewis-1997/index.html": {
-"hash": "3e11daa133bed3df",
+"hash": "d4d81014454f071e",
 "modified": "2026-12-13",
 "published": "2026-09-29"
 },
 "cases/donna-hall-michael-margaret-1984/index.html": {
-"hash": "be202740244ea144",
+"hash": "1c906f84fc505869",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/donnah-winger-1995/index.html": {
-"hash": "4b4ff078ba758307",
+"hash": "8a10a89cf21b93a7",
 "modified": "2026-12-13",
 "published": "2026-09-29"
 },
 "cases/doodler-murders/index.html": {
-"hash": "c60cf2f78c890e93",
+"hash": "d2cc4fad2e3e27fc",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/dorothea-puente/index.html": {
-"hash": "4b8c13e8d1ac8a53",
+"hash": "822a3ba0236a4619",
 "modified": "2026-12-13",
 "published": "2026-09-29"
 },
 "cases/dorothy-arnold-1910/index.html": {
-"hash": "f50b70d3276127a3",
+"hash": "4620406ae278cac5",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/dorothy-forstein-1949/index.html": {
-"hash": "c3bfa576113da74d",
+"hash": "709a3fe2167050a5",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/dorothy-jane-scott-1980/index.html": {
-"hash": "6b1888d327d1ed8d",
+"hash": "0cfe8e9e8c16f4cf",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/dorothy-kilgallen-1965/index.html": {
-"hash": "57818de1e0106da9",
+"hash": "b675996cae7d56c9",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/dru-sjodin/index.html": {
-"hash": "c6aa7237234e00e5",
+"hash": "208e6a81108ca752",
 "modified": "2026-12-13",
 "published": "2026-09-29"
 },
 "cases/dulce-alavez/index.html": {
-"hash": "df70b938328d9123",
+"hash": "c1ea4aaf738d1b78",
 "modified": "2026-12-13",
 "published": "2026-03-04"
 },
 "cases/duran-bailey-2001/index.html": {
-"hash": "6bf8a38bf1e39ce9",
+"hash": "24832bd49dbe655c",
 "modified": "2026-12-13",
 "published": "2026-09-29"
 },
 "cases/dylan-redwine-2012/index.html": {
-"hash": "68fe7256a3827354",
+"hash": "5bfada6ff472547f",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/east-haven-jane-doe-1975/index.html": {
-"hash": "48c4edbf66801e8a",
+"hash": "83132c7640b9d163",
 "modified": "2026-12-13",
 "published": "2026-07-08"
 },
 "cases/eastbound-strangler-2006/index.html": {
-"hash": "d33cf540c031d8e2",
+"hash": "31a2638268b0ea47",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/ebby-steppach-2015/index.html": {
-"hash": "f039ff69e775703c",
+"hash": "5f62a15d7f432659",
 "modified": "2026-12-13",
 "published": "2026-09-29"
 },
 "cases/eklutna-annie-1980/index.html": {
-"hash": "83310e02427e8bfd",
+"hash": "e731d4f45dc7e70c",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/el-dorado-jane-doe-1991/index.html": {
-"hash": "8a122e8581665926",
+"hash": "bbb5856656d2bcd0",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/elijah-lewis-2021/index.html": {
-"hash": "e2df43ccb10de709",
+"hash": "4c422cbb87ca3fa4",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/elijah-vue-2023/index.html": {
-"hash": "a97097ed33cf9462",
+"hash": "e19d6df6c8ef41e0",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/elisa-lam/index.html": {
-"hash": "e38803504b883380",
+"hash": "37fe4cac71618227",
 "modified": "2026-12-13",
 "published": "2026-03-04"
 },
 "cases/eliza-fletcher-2022/index.html": {
-"hash": "56041c9e98b625c9",
+"hash": "aa22414669fcdab5",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/elizabeth-barraza/index.html": {
-"hash": "62dc497d87ac32a1",
+"hash": "3577e723b0462993",
 "modified": "2026-12-13",
 "published": "2026-03-04"
 },
 "cases/elizabeth-smart/index.html": {
-"hash": "32264fe9eae738f3",
+"hash": "9b7cf25e84d50bba",
 "modified": "2026-12-13",
 "published": "2026-03-04"
 },
 "cases/elsie-paroubek-1911/index.html": {
-"hash": "cf35c6e09ff0c34e",
+"hash": "3d629d4eda7be443",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/emanuela-orlandi-1983/index.html": {
-"hash": "90207e34b4fdb601",
+"hash": "50abdd544442d90e",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/emily-pike-2025/index.html": {
-"hash": "964165c3b57bac1c",
+"hash": "5e0073c18502f2d7",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/emma-fillipoff-2012/index.html": {
-"hash": "83b4c55a404de09a",
+"hash": "00c764b5887a1543",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/emma-walker-2016/index.html": {
-"hash": "59a7f75ab246029d",
+"hash": "5c2068397d988c86",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/emmett-till/index.html": {
-"hash": "1e3c6fffb6bdc599",
+"hash": "60327bd1c374623c",
 "modified": "2026-12-13",
 "published": "2026-03-04"
 },
 "cases/ennis-cosby/index.html": {
-"hash": "70ecb901c155d272",
+"hash": "e66c5ca56fd01b94",
 "modified": "2026-12-13",
 "published": "2026-03-04"
 },
 "cases/eric-garner/index.html": {
-"hash": "86b042ba512def92",
+"hash": "88dcae1a1f76e25e",
 "modified": "2026-12-13",
 "published": "2026-03-04"
 },
 "cases/eric-richins-2022/index.html": {
-"hash": "11b8015957650489",
+"hash": "2d13b1799c9af25d",
 "modified": "2026-12-13",
 "published": "2026-09-29"
 },
 "cases/erica-parsons-2011/index.html": {
-"hash": "c40ac1b3f51c2366",
+"hash": "796ec11e2f2327f3",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/erin-marie-gilbert-1995/index.html": {
-"hash": "d4fa4cda8a8c39c2",
+"hash": "1e68958fca1801ce",
 "modified": "2026-12-13",
 "published": "2026-07-08"
 },
 "cases/etan-patz/index.html": {
-"hash": "f50e48444e0387d1",
+"hash": "2f7217c2502a8f68",
 "modified": "2026-12-13",
 "published": "2026-03-04"
 },
 "cases/eugene-martin-1984/index.html": {
-"hash": "53b3651b8ed315d0",
+"hash": "72f9e8215fc946ce",
 "modified": "2026-12-13",
 "published": "2026-07-08"
 },
 "cases/evelyn-boswell-2019/index.html": {
-"hash": "ab40f04085e48532",
+"hash": "3ef3d20f07af6917",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/evelyn-hartley-1953/index.html": {
-"hash": "8a9a9feb82431cdb",
+"hash": "676ba4da189dcec3",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/faith-hedgepeth/index.html": {
-"hash": "4bf37e334efd1b85",
+"hash": "382d120253f3a70f",
 "modified": "2026-12-13",
 "published": "2026-03-04"
 },
 "cases/florence-okpealuk-2020/index.html": {
-"hash": "dac420a3fcc8cd71",
+"hash": "dbdeab337ecf953e",
 "modified": "2026-12-13",
 "published": "2026-07-08"
 },
 "cases/fort-worth-trio-1974/index.html": {
-"hash": "e51b249c34c5194c",
+"hash": "b395cd329c46afac",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/frank-hilley/index.html": {
-"hash": "243f01082b291319",
+"hash": "d2882f95986ef403",
 "modified": "2026-12-13",
 "published": "2026-09-29"
 },
 "cases/frank-morris-1964/index.html": {
-"hash": "a4e3039302e006fc",
+"hash": "6a7134086c3a13a7",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/frank-olson/index.html": {
-"hash": "2bb92f9739ffa039",
+"hash": "d801826a9df95c05",
 "modified": "2026-12-13",
 "published": "2026-03-04"
 },
 "cases/frank-sinatra-jr/index.html": {
-"hash": "b4f2fc6ba03c9116",
+"hash": "d89a1d1d8cf83de3",
 "modified": "2026-12-13",
 "published": "2026-03-04"
 },
 "cases/frankford-slasher/index.html": {
-"hash": "9e3fc938471c68c1",
+"hash": "cc2fef9baa811efc",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/fred-rose-west-1994/index.html": {
-"hash": "d456411c20f3095e",
+"hash": "0aeeb059bf951b13",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/freddie-gray/index.html": {
-"hash": "528e6ee447db85cc",
+"hash": "7bab8ecdf009dfc6",
 "modified": "2026-12-13",
 "published": "2026-03-04"
 },
 "cases/freeway-phantom-1971/index.html": {
-"hash": "a90b9c3244960b2c",
+"hash": "2b4e06b1a9128c22",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/frenchville-baby-jane-doe-1985/index.html": {
-"hash": "72080e22d57a7608",
+"hash": "39d100ad5006f0ca",
 "modified": "2026-12-13",
 "published": "2026-07-08"
 },
 "cases/fsu-chi-omega-murders/index.html": {
-"hash": "8ca66877e1e95bd8",
+"hash": "206e92238f026b28",
 "modified": "2026-12-13",
 "published": "2026-09-29"
 },
 "cases/gabby-petito/index.html": {
-"hash": "ace419b3cac4c7d3",
+"hash": "6c81807bba07ad78",
 "modified": "2026-12-13",
 "published": "2026-03-04"
 },
 "cases/gabriel-johnson-2009/index.html": {
-"hash": "26119f6f41cc40b4",
+"hash": "4a12bf1de3f4cc34",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/gainesville-ripper/index.html": {
-"hash": "c6dc955fd5d8f1bd",
+"hash": "3cac4e79ecfb6855",
 "modified": "2026-12-13",
 "published": "2026-03-04"
 },
 "cases/gannon-stauch-2020/index.html": {
-"hash": "9c010547259d11b5",
+"hash": "7179309526572d00",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/garrett-phillips/index.html": {
-"hash": "185d7b716cbefa98",
+"hash": "695c08743fad3119",
 "modified": "2026-12-13",
 "published": "2026-03-04"
 },
 "cases/gary-heidnik/index.html": {
-"hash": "c0fb8adb1abeb5fd",
+"hash": "f3bffeac27ba7f7b",
 "modified": "2026-12-13",
 "published": "2026-03-04"
 },
 "cases/george-floyd/index.html": {
-"hash": "b36e7bfa618f6932",
+"hash": "a5e138988f708de6",
 "modified": "2026-12-13",
 "published": "2026-03-04"
 },
 "cases/george-reeves-1959/index.html": {
-"hash": "096fa13f415f58be",
+"hash": "df7b9d1eaacee0b3",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/georgi-markov-1978/index.html": {
-"hash": "03ffa4221ab8b058",
+"hash": "f963d9b079b7f84b",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/gianni-versace/index.html": {
-"hash": "f423627fb36316a2",
+"hash": "fbb85587a21f2572",
 "modified": "2026-12-13",
 "published": "2026-03-04"
 },
 "cases/girly-chew-hossencofft-1999/index.html": {
-"hash": "feeb317a1f47daa8",
+"hash": "2721434d88759e12",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/glenn-powers-1991/index.html": {
-"hash": "e68cd54927544040",
+"hash": "4a57b45029966124",
 "modified": "2026-12-13",
 "published": "2026-11-10"
 },
 "cases/gloria-satterfield-2018/index.html": {
-"hash": "2afe8ec1751c593b",
+"hash": "2cdf002572ee9846",
 "modified": "2026-12-13",
 "published": "2026-09-29"
 },
 "cases/golden-state-killer/index.html": {
-"hash": "d38bbd6cb4c462b3",
+"hash": "534a17931f3ca6fb",
 "modified": "2026-12-13",
 "published": "2026-03-04"
 },
 "cases/grace-millane-2018-nz/index.html": {
-"hash": "b352dfdaf0882001",
+"hash": "5cff060cc962c363",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/granby-jane-doe-1978/index.html": {
-"hash": "efab01767f540aeb",
+"hash": "0127cf818e872e57",
 "modified": "2026-12-13",
 "published": "2026-07-08"
 },
 "cases/grateful-doe-1995/index.html": {
-"hash": "0f2d6c713d7dd554",
+"hash": "88e2c777b7b29ef1",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/green-river-killer/index.html": {
-"hash": "655f1119b159b9ba",
+"hash": "785031d969f95e51",
 "modified": "2026-12-13",
 "published": "2026-03-04"
 },
 "cases/grim-sleeper/index.html": {
-"hash": "78162bad3224996b",
+"hash": "b956a1a4987e976a",
 "modified": "2026-12-13",
 "published": "2026-03-04"
 },
 "cases/grimes-sisters/index.html": {
-"hash": "30526ae8bc545bd4",
+"hash": "8b619fa4153797a5",
 "modified": "2026-12-13",
 "published": "2026-03-04"
 },
 "cases/grissom-family-murders-1989/index.html": {
-"hash": "f8a98cacfe27588b",
+"hash": "3766698c4d35e21b",
 "modified": "2026-12-13",
 "published": "2026-09-29"
 },
 "cases/gypsy-hill-killings-1976/index.html": {
-"hash": "b3d6a198cb066518",
+"hash": "81906d36dd1e4fdd",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/hae-min-lee/index.html": {
-"hash": "7fd8ffae1c05b074",
+"hash": "ad23fff96b976ea8",
 "modified": "2026-12-13",
 "published": "2026-03-04"
 },
 "cases/haleigh-cummings-2009/index.html": {
-"hash": "1f86524c5113198a",
+"hash": "f148b321ddefb687",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/hall-mills-murders-1922/index.html": {
-"hash": "de96fbdd3f652e13",
+"hash": "2458b97e184bf13b",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/halyna-hutchins-2021/index.html": {
-"hash": "d9456721554413df",
+"hash": "a1af6615579559d1",
 "modified": "2026-12-13",
 "published": "2026-09-29"
 },
 "cases/hanna-harris/index.html": {
-"hash": "64dacadc313d5253",
+"hash": "33df65e226d4cb6c",
 "modified": "2026-12-13",
 "published": "2026-09-29"
 },
 "cases/hannah-graham-2014/index.html": {
-"hash": "f9fe6f4d04a83fc5",
+"hash": "31d537aac0b0e604",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/harmony-montgomery-2019/index.html": {
-"hash": "e5f1a95c67ae96e3",
+"hash": "4d926cec4c515321",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/hazel-drew-1908/index.html": {
-"hash": "20ae4b60bf0c3480",
+"hash": "908f5e384f2455fd",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/heather-elvis-2013/index.html": {
-"hash": "32f1a975125ab8f2",
+"hash": "06aba16fc837dd8f",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/heather-teague-1995/index.html": {
-"hash": "148d86bfd9f8b3be",
+"hash": "d0acc284ed5cf654",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/heidi-allen-1994/index.html": {
-"hash": "c18513e21539fb8f",
+"hash": "94548120cc7ca54b",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/helen-brach-1977/index.html": {
-"hash": "e9c38f205048d790",
+"hash": "d519a31e4ba6a0db",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/helle-crafts-1986/index.html": {
-"hash": "5b17ca9138a40523",
+"hash": "7a9726bd0461328c",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/henry-lee-lucas-victims/index.html": {
-"hash": "08bc558e72e90627",
+"hash": "614d051ae0f60252",
 "modified": "2026-12-13",
 "published": "2026-03-04"
 },
 "cases/henry-mccabe-2015/index.html": {
-"hash": "38db20330e6e5065",
+"hash": "e9a9910559f152bd",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/henryk-siwiak/index.html": {
-"hash": "8c3880ff5310e122",
+"hash": "566a12e1994d2927",
 "modified": "2026-12-13",
 "published": "2026-03-04"
 },
 "cases/herman-tarnower-1980/index.html": {
-"hash": "b2513550efbd104e",
+"hash": "02e8e1bb25333f99",
 "modified": "2026-12-13",
 "published": "2026-09-29"
 },
 "cases/hillside-strangler/index.html": {
-"hash": "6e4fe675a784e4b7",
+"hash": "9f61cc35c5ad5978",
 "modified": "2026-12-13",
 "published": "2026-03-04"
 },
 "cases/hinterkaifeck-1922/index.html": {
-"hash": "bad8b6cdf51ef00f",
+"hash": "cf9488ecac89dc8c",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/holly-bobo/index.html": {
-"hash": "d5b91dd1222a30d2",
+"hash": "ba1121689cfe7e27",
 "modified": "2026-12-13",
 "published": "2026-03-04"
 },
 "cases/holly-branagan-1979/index.html": {
-"hash": "2cfddfd584a3040e",
+"hash": "2366861ca881c443",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/holly-maddux-1977/index.html": {
-"hash": "d316fdeeb6b9b0dd",
+"hash": "ffdde866e8435460",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/holly-piirainen/index.html": {
-"hash": "d13538d04c330eaf",
+"hash": "25fdfe6bfd8287be",
 "modified": "2026-12-13",
 "published": "2026-03-04"
 },
 "cases/honolulu-strangler-1985/index.html": {
-"hash": "87ca27fa750b72a8",
+"hash": "5a5045d57b0c8026",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/hudson-family-murders-2008/index.html": {
-"hash": "7ebeb2d0bc47cfa7",
+"hash": "82d57af498d4492a",
 "modified": "2026-12-13",
 "published": "2026-09-29"
 },
 "cases/i-70-killer/index.html": {
-"hash": "c569ee045ada9d82",
+"hash": "604865a9614dd4cb",
 "modified": "2026-12-13",
 "published": "2026-03-04"
 },
 "cases/ilene-misheloff/index.html": {
-"hash": "a77997582209b0dd",
+"hash": "023cd258d0e7429a",
 "modified": "2026-12-13",
 "published": "2026-03-04"
 },
 "cases/ina-jane-doe-1993/index.html": {
-"hash": "ef4993481e0e61c7",
+"hash": "f5f3739a689b34fe",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/ingrid-lyne/index.html": {
-"hash": "e99100acbb9edac1",
+"hash": "26497724d959a8d9",
 "modified": "2026-12-13",
 "published": "2026-09-29"
 },
 "cases/isdal-woman-1970/index.html": {
-"hash": "06e0a003af5081f0",
+"hash": "8224ab5a31a226fe",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/israel-keyes-victims/index.html": {
-"hash": "e5480efce6b487da",
+"hash": "f4549ae62ff837e6",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/ivan-milat-backpacker-1996/index.html": {
-"hash": "77d6ef3b62635562",
+"hash": "2eb370da3fb60582",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/jack-the-ripper-1888/index.html": {
-"hash": "3e7347905bb0499f",
+"hash": "9b30d4d867c31f0c",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/jack-the-stripper-1964/index.html": {
-"hash": "685462f9fde80d6e",
+"hash": "99722c0f408f1289",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/jacob-wetterling/index.html": {
-"hash": "1de6d213b1865dee",
+"hash": "67efdc69a20d3d4f",
 "modified": "2026-12-13",
 "published": "2026-03-04"
 },
 "cases/jacqueline-dunleavy-1968/index.html": {
-"hash": "e46cba1ad4611132",
+"hash": "3a2dadcacce750b9",
 "modified": "2026-12-13",
 "published": "2026-11-24"
 },
 "cases/jacqueline-martarella-1985/index.html": {
-"hash": "12439e996151d1ca",
+"hash": "d0401a15014cad57",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/jahi-turner-2002/index.html": {
-"hash": "5c019a251709ddb6",
+"hash": "f510f62827d425fa",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/jaliek-rainwalker-2007/index.html": {
-"hash": "11aca41252cea45e",
+"hash": "ce34a694a789c34c",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/jam-master-jay-2002/index.html": {
-"hash": "610c2c983ec95f36",
+"hash": "69d4d59ff50fbf7c",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/jamal-khashoggi-2018/index.html": {
-"hash": "2e813731adb8b774",
+"hash": "3004eb3716dbb033",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/james-byrd/index.html": {
-"hash": "834fb44a7b0c7142",
+"hash": "461755f9696b2707",
 "modified": "2026-12-13",
 "published": "2026-03-04"
 },
 "cases/james-kinne-1960/index.html": {
-"hash": "addcfda76ef16be4",
+"hash": "887e61a284090e97",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/jamison-family-2009/index.html": {
-"hash": "39615f6f0497b5f8",
+"hash": "adea7f30023a50ce",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/jane-britton/index.html": {
-"hash": "56c9187110e0b768",
+"hash": "b26e3c39dac2eef5",
 "modified": "2026-12-13",
 "published": "2026-03-04"
 },
 "cases/jane-durrua-1968/index.html": {
-"hash": "a1170270b7c27769",
+"hash": "d65a0138eeabef41",
 "modified": "2026-12-13",
 "published": "2026-09-29"
 },
 "cases/janet-chandler-1979/index.html": {
-"hash": "d0e5cb4652d6468d",
+"hash": "41df2465c9bb6ec6",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/janet-christman/index.html": {
-"hash": "c54a55f9b573584c",
+"hash": "a452b45fd9a056a6",
 "modified": "2026-12-13",
 "published": "2026-03-04"
 },
 "cases/jason-derek-brown-2004/index.html": {
-"hash": "49f5e28e6ef50e9d",
+"hash": "9492baa333da6ed3",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/jason-ellis-2013/index.html": {
-"hash": "f743c858b861cfc8",
+"hash": "7dd3d0e57a19ff64",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/jason-jolkowski-2001/index.html": {
-"hash": "35fbf22df6431e1e",
+"hash": "62ea792d52f7b595",
 "modified": "2026-12-13",
 "published": "2026-07-08"
 },
 "cases/jaycee-dugard-1991/index.html": {
-"hash": "d80b595e7acc3386",
+"hash": "b8a73fbc3586e25a",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/jaylen-fleer-2020/index.html": {
-"hash": "8092505aad239c1c",
+"hash": "d5ed1a5ec504497c",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/jayme-closs-2018/index.html": {
-"hash": "56da2916630c09fc",
+"hash": "1f719a9cafe4633f",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/jeanine-nicarico-1983/index.html": {
-"hash": "78c25a0cb4585e24",
+"hash": "c601ad08c6bb6d8f",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/jeannie-mills/index.html": {
-"hash": "683ec7a8476a7de2",
+"hash": "55146bb4c69c7db3",
 "modified": "2026-12-13",
 "published": "2026-03-04"
 },
 "cases/jeff-davis-8/index.html": {
-"hash": "fa23d9389d8dc43e",
+"hash": "30902d643bd6dc82",
 "modified": "2026-12-13",
 "published": "2026-03-04"
 },
 "cases/jeffrey-dahmer/index.html": {
-"hash": "0ed8b5bf6a39ae72",
+"hash": "122b961ba7bcdcf7",
 "modified": "2026-12-13",
 "published": "2026-03-04"
 },
 "cases/jelani-day-2021/index.html": {
-"hash": "ee7c2b8c6c4cbc1c",
+"hash": "6962ebcae6bdd793",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/jennifer-dulos-2019/index.html": {
-"hash": "3dfea3c00e9260a1",
+"hash": "7b4df9cee822359c",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/jennifer-kesse/index.html": {
-"hash": "2fa9822e0ba7d960",
+"hash": "eeedf1b0727f3bfb",
 "modified": "2026-12-13",
 "published": "2026-03-04"
 },
 "cases/jennifer-laude-2014/index.html": {
-"hash": "01d2ac964f19809a",
+"hash": "95ba84aea4ff4252",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/jennifer-levin/index.html": {
-"hash": "d4e165e35d593f4d",
+"hash": "a6ccacf5782fd4cd",
 "modified": "2026-12-13",
 "published": "2026-03-04"
 },
 "cases/jennifer-pan-2010/index.html": {
-"hash": "02faa7c163d624b9",
+"hash": "b87d72cd6be7876b",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/jennifer-servo-2002/index.html": {
-"hash": "5228b205eda28566",
+"hash": "cd7d4312f0fe2215",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/jenny-lin-1994/index.html": {
-"hash": "a57907c22bdd7be1",
+"hash": "5858785ebbd23cd9",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/jeremy-guillory-1992/index.html": {
-"hash": "3f315b99b58fe96a",
+"hash": "85b4d64d96598920",
 "modified": "2026-12-13",
 "published": "2026-09-29"
 },
 "cases/jermain-charlo-2018/index.html": {
-"hash": "2174937c820ee2c5",
+"hash": "401d305e448d6286",
 "modified": "2026-12-13",
 "published": "2026-07-08"
 },
 "cases/jerry-bishop-1987/index.html": {
-"hash": "6706f70cfc568eed",
+"hash": "cca9b79075b2edc9",
 "modified": "2026-12-13",
 "published": "2026-12-09"
 },
 "cases/jessica-chambers/index.html": {
-"hash": "126a9b09957fab82",
+"hash": "35911935bdc0f5b0",
 "modified": "2026-12-13",
 "published": "2026-03-04"
 },
 "cases/jessica-dishon-1999/index.html": {
-"hash": "ff8a53e62a9961f8",
+"hash": "01018bc365c4cad0",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/jessica-lunsford/index.html": {
-"hash": "38a245e014437653",
+"hash": "d756a1e0b56b0983",
 "modified": "2026-12-13",
 "published": "2026-09-29"
 },
 "cases/jessica-ridgeway/index.html": {
-"hash": "21852189bf31d206",
+"hash": "a1339141ee4f49aa",
 "modified": "2026-12-13",
 "published": "2026-03-04"
 },
 "cases/jessie-davis-2007/index.html": {
-"hash": "4e118864cfb2ba24",
+"hash": "42c366f1cb6e9f68",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/jessie-foster-2006/index.html": {
-"hash": "2c162f20012ef70e",
+"hash": "39a1d252d991f15e",
 "modified": "2026-12-13",
 "published": "2026-07-08"
 },
 "cases/jfk-assassination/index.html": {
-"hash": "7a0ad68f1874844e",
+"hash": "9a066e4eaca2904d",
 "modified": "2026-12-13",
 "published": "2026-03-04"
 },
 "cases/jill-dando-1999/index.html": {
-"hash": "7921d7f603c47df0",
+"hash": "88c8f29052b98b6b",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/jill-lyn-euto/index.html": {
-"hash": "5ca573e1bd7dbc12",
+"hash": "78bb429a43a4fb60",
 "modified": "2026-12-13",
 "published": "2026-03-04"
 },
 "cases/jill-meagher-2012/index.html": {
-"hash": "263d2e739b7be215",
+"hash": "e55516c7c53e020a",
 "modified": "2026-12-13",
 "published": "2026-09-29"
 },
 "cases/jim-johnson-jr-2013/index.html": {
-"hash": "23bce4f72445dbb5",
+"hash": "31aface36d83ad95",
 "modified": "2026-12-13",
 "published": "2026-11-24"
 },
 "cases/jimmie-lee-jackson/index.html": {
-"hash": "0e0ccaee635dce5e",
+"hash": "d4b0a28c0cc22078",
 "modified": "2026-12-13",
 "published": "2026-09-29"
 },
 "cases/jimmy-hoffa/index.html": {
-"hash": "7d9b4726d4e57e50",
+"hash": "7fa790f89d3ea84b",
 "modified": "2026-12-13",
 "published": "2026-03-04"
 },
 "cases/joan-risch-1961/index.html": {
-"hash": "28c6778c3cc92797",
+"hash": "677fdcd57ce501e5",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/joan-webster-1981/index.html": {
-"hash": "e000704f32416d47",
+"hash": "e9b69da780e05796",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/joanna-dennehy-2013/index.html": {
-"hash": "79948ac00eda55b3",
+"hash": "94b12d54c6f297ba",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/jodi-huisentruit/index.html": {
-"hash": "b5ab23ea0b72d726",
+"hash": "6cefd220bd6e3994",
 "modified": "2026-12-13",
 "published": "2026-03-04"
 },
 "cases/joe-andriano-2000/index.html": {
-"hash": "9089f104176de445",
+"hash": "427a5dda7f5e2d10",
 "modified": "2026-12-13",
 "published": "2026-09-29"
 },
 "cases/joel-guy-jr-2016/index.html": {
-"hash": "57ad7b6a078336b9",
+"hash": "ad5b0d52334e1e72",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/joey-lynn-offutt-2007/index.html": {
-"hash": "ae0814f656d4c078",
+"hash": "c86dd8c9e6c18414",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/john-britton-james-barrett-1994/index.html": {
-"hash": "f02ef266201eec33",
+"hash": "f62b917874c9d5ed",
 "modified": "2026-12-13",
 "published": "2026-09-29"
 },
 "cases/john-favara-1980/index.html": {
-"hash": "1989204735f8b22d",
+"hash": "3c2fe77c73e7ccbd",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/john-gilbride/index.html": {
-"hash": "141783ad8e08cb21",
+"hash": "ce0322a304b74708",
 "modified": "2026-12-13",
 "published": "2026-03-04"
 },
 "cases/john-list/index.html": {
-"hash": "79023c51c6949bbc",
+"hash": "0f7b9a3eaae1c47d",
 "modified": "2026-12-13",
 "published": "2026-03-04"
 },
 "cases/john-wayne-gacy/index.html": {
-"hash": "de4ef5cc72f0f70c",
+"hash": "278643ef77b8bcfb",
 "modified": "2026-12-13",
 "published": "2026-03-04"
 },
 "cases/jonbenet-ramsey/index.html": {
-"hash": "ffdd5aa986075414",
+"hash": "885533c89b050a83",
 "modified": "2026-12-13",
 "published": "2026-03-04"
 },
 "cases/jonelle-matthews-1984/index.html": {
-"hash": "760dfe8425b5b805",
+"hash": "7141519045ac8bea",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/jonestown-congressman/index.html": {
-"hash": "b338a631f2709ced",
+"hash": "0bf6ddb15dd211c5",
 "modified": "2026-12-13",
 "published": "2026-03-04"
 },
 "cases/jordan-davis/index.html": {
-"hash": "57f7357037a0b5ca",
+"hash": "dfd9921205aae753",
 "modified": "2026-12-13",
 "published": "2026-03-04"
 },
 "cases/jordan-neely-2023/index.html": {
-"hash": "1b55575e8597e0b7",
+"hash": "3098e46d4556cb61",
 "modified": "2026-12-13",
 "published": "2026-09-29"
 },
 "cases/jorge-torres-jr-2020/index.html": {
-"hash": "8d1e737db8814be5",
+"hash": "8b77698694b94635",
 "modified": "2026-12-13",
 "published": "2026-09-29"
 },
 "cases/josef-fritzl-austria-2008/index.html": {
-"hash": "00e9829050c41e7e",
+"hash": "a9bc39888af61fd3",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/josef-mengele-auschwitz/index.html": {
-"hash": "6ef52a2ec1553891",
+"hash": "7b6ba7cc7110a6e2",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/joshua-guimond-2002/index.html": {
-"hash": "6fe7301a127d2fc6",
+"hash": "2725b3b18c81a97f",
 "modified": "2026-12-13",
 "published": "2026-07-08"
 },
 "cases/juanita-boyd-1981/index.html": {
-"hash": "211064d41da212c1",
+"hash": "0aae69a46ca58d78",
 "modified": "2026-12-13",
 "published": "2026-11-16"
 },
 "cases/juanita-williams/index.html": {
-"hash": "e3f4e879f5a6ba72",
+"hash": "b0a374cb70568cb7",
 "modified": "2026-12-13",
 "published": "2026-09-29"
 },
 "cases/judge-crater/index.html": {
-"hash": "7a206ec4ee610e3e",
+"hash": "91d90ada1f3ced05",
 "modified": "2026-12-13",
 "published": "2026-03-04"
 },
 "cases/judy-chartier/index.html": {
-"hash": "593fcdea2f014570",
+"hash": "46efc6165d8afa8a",
 "modified": "2026-12-13",
 "published": "2026-03-04"
 },
 "cases/judy-smith-1997/index.html": {
-"hash": "c8a9cee5b37e540b",
+"hash": "684d2345d20226a2",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/julie-doe-clermont/index.html": {
-"hash": "ac191fa1b64aa56d",
+"hash": "437b39305b382817",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/jun-lin-2012/index.html": {
-"hash": "e02d02f55c95601e",
+"hash": "dc877f97f11eb444",
 "modified": "2026-12-13",
 "published": "2026-09-29"
 },
 "cases/junko-furuta-1988/index.html": {
-"hash": "f2d5a6a151c31039",
+"hash": "5a0fbc9def9225ac",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/kara-kopetsky-2007/index.html": {
-"hash": "fad984ae50c4f8ab",
+"hash": "2a75e297a4209ad4",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/karen-mitchell-1997/index.html": {
-"hash": "7d214b54a68cbb84",
+"hash": "2281d7444a2d18fa",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/karen-read-2024/index.html": {
-"hash": "399713d1f204adbb",
+"hash": "9804cf2d61f8beb4",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/karen-silkwood-1974/index.html": {
-"hash": "af9b6c2ba7a4207f",
+"hash": "7d08e92efcbfecdb",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/karen-swift-2011/index.html": {
-"hash": "6c72c107ae22cde8",
+"hash": "7ccc09917c8d97d9",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/karina-holmer-1996/index.html": {
-"hash": "c4ddbce06cced87a",
+"hash": "f76fe04463e9167d",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/karla-brown-1978/index.html": {
-"hash": "7b0da1ab99ee5337",
+"hash": "104b109f1f9d855f",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/karlie-guse-2018/index.html": {
-"hash": "f4a181f49a51e834",
+"hash": "f00e954cb99afcc9",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/katelin-akens-2015/index.html": {
-"hash": "5f2a20c6a8bdae3d",
+"hash": "ff391a28df3beb6d",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/katelyn-markham-2011/index.html": {
-"hash": "31b689505668efc9",
+"hash": "bfb52306ce9585a3",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/kathleen-durst/index.html": {
-"hash": "84f701f4f67f8a45",
+"hash": "ceea7dfb6633d6af",
 "modified": "2026-12-13",
 "published": "2026-03-04"
 },
 "cases/kathleen-peterson-2001/index.html": {
-"hash": "931082d7289a68a8",
+"hash": "28facb6792b9c170",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/kathy-whorton-1981/index.html": {
-"hash": "5d19b34c20836e0c",
+"hash": "8c6fcdc4016bad27",
 "modified": "2026-12-13",
 "published": "2026-12-09"
 },
 "cases/katrice-lee-1981/index.html": {
-"hash": "6aa6c96df6f325cb",
+"hash": "cc7f7cdd410cd3c6",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/kayla-berg-2009/index.html": {
-"hash": "79422966052ec747",
+"hash": "f91e9f1450c0926c",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/keddie-cabin-murders/index.html": {
-"hash": "caa11a4f888a44b4",
+"hash": "f8d146e75008542c",
 "modified": "2026-12-13",
 "published": "2026-03-04"
 },
 "cases/keeshae-jacobs-2016/index.html": {
-"hash": "9b0ac6be3d69b912",
+"hash": "39032b1f7a70a2c0",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/kellie-poppleton/index.html": {
-"hash": "441104d9ec7c88ad",
+"hash": "8fbe62425a3e3207",
 "modified": "2026-12-13",
 "published": "2026-03-04"
 },
 "cases/kelsey-berreth-2018/index.html": {
-"hash": "e3e982203df9bcf1",
+"hash": "334903d9257fa0d0",
 "modified": "2026-12-13",
 "published": "2026-09-29"
 },
 "cases/kelsie-schelling-2013/index.html": {
-"hash": "60f614b85b30a9cf",
+"hash": "9a119b91e6089016",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/ken-mcelroy-1981/index.html": {
-"hash": "4baa01d435d4cc10",
+"hash": "2546d30f24085fa6",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/kendrick-johnson-2013/index.html": {
-"hash": "905c584c3eccfc92",
+"hash": "08cd9701a7856b15",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/kenny-veach-2014/index.html": {
-"hash": "7bbe68290abb95ad",
+"hash": "9569181d2c453836",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/kent-heitholt/index.html": {
-"hash": "efeea34b1e319b31",
+"hash": "988bddf606895051",
 "modified": "2026-12-13",
 "published": "2026-03-04"
 },
 "cases/kevin-ives-don-henry-1987/index.html": {
-"hash": "27f0baf730fdbee5",
+"hash": "898504992a54f867",
 "modified": "2026-12-13",
 "published": "2026-07-08"
 },
 "cases/kierra-coles-2018/index.html": {
-"hash": "7c890e1419511e75",
+"hash": "ec9e7d0b3a63d591",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/kimberly-leach/index.html": {
-"hash": "04ed58362c9b6bee",
+"hash": "1e4875917092f59f",
 "modified": "2026-12-13",
 "published": "2026-09-29"
 },
 "cases/kimberly-moreau-1986/index.html": {
-"hash": "dd42e3c3f592d62b",
+"hash": "12517eaf908022d2",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/king-von-shooting-2020/index.html": {
-"hash": "a9e0f9b89a19d19d",
+"hash": "24bf51a215f482ec",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/kiplyn-davis-1995/index.html": {
-"hash": "ec30fd5d08d46857",
+"hash": "c037c21168f9676d",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/kitty-genovese/index.html": {
-"hash": "bdb745dbbdd6e3f8",
+"hash": "656e2bd3a00cdae7",
 "modified": "2026-12-13",
 "published": "2026-03-04"
 },
 "cases/kortne-stouffer-2012/index.html": {
-"hash": "89284c155362ef1c",
+"hash": "148cd8eeb46c827a",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/kristen-modafferi/index.html": {
-"hash": "9ce88399a8387168",
+"hash": "d252186da4c9bbd3",
 "modified": "2026-12-13",
 "published": "2026-03-04"
 },
 "cases/kristin-smart/index.html": {
-"hash": "fe69be70789191db",
+"hash": "049e47d9c9ec4e8a",
 "modified": "2026-12-13",
 "published": "2026-03-04"
 },
 "cases/kurt-newton-1975/index.html": {
-"hash": "9e389f01300daf39",
+"hash": "8bd0eedb256c0ff8",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/kyle-clinkscales-1976/index.html": {
-"hash": "1bc47403a168ed53",
+"hash": "7becf4a7bf351828",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/kyle-fleischmann-2007/index.html": {
-"hash": "d2b7fc98d37f8ce2",
+"hash": "8f0e15f187203366",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/kyong-ok-kim-1990/index.html": {
-"hash": "5932ddfa39539a5b",
+"hash": "5ec8b340ee3dc118",
 "modified": "2026-12-13",
 "published": "2026-11-24"
 },
 "cases/kyron-horman/index.html": {
-"hash": "e6494391f70bab82",
+"hash": "d90768fa19666ef3",
 "modified": "2026-12-13",
 "published": "2026-03-04"
 },
 "cases/lacey-fletcher-2022/index.html": {
-"hash": "5c75772b9cdc96d8",
+"hash": "11c822f695c9b7fe",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/laci-peterson/index.html": {
-"hash": "00af2a199a73dc32",
+"hash": "5ec48d14c92acd1b",
 "modified": "2026-12-13",
 "published": "2026-03-04"
 },
 "cases/lady-of-the-dunes-1974/index.html": {
-"hash": "1ad347956c86bbf4",
+"hash": "e2f49e168b960cc0",
 "modified": "2026-12-13",
 "published": "2026-07-08"
 },
 "cases/laken-riley-2024/index.html": {
-"hash": "ad65be41c4d93c53",
+"hash": "601670bf447786f6",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/laquan-mcdonald/index.html": {
-"hash": "efb04202163a3910",
+"hash": "126dd97773e4c935",
 "modified": "2026-12-13",
 "published": "2026-09-29"
 },
 "cases/lars-mittank-2014/index.html": {
-"hash": "aebde02da3b936aa",
+"hash": "9e738fa84a7551f4",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/latasha-harlins/index.html": {
-"hash": "f931888fb973fb74",
+"hash": "42e651fd48e6cd69",
 "modified": "2026-12-13",
 "published": "2026-03-04"
 },
 "cases/laura-bradbury-1984/index.html": {
-"hash": "d73af37b2e95b902",
+"hash": "7429f1011d4fbe76",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/lauren-agee-2015/index.html": {
-"hash": "7de226a7df4a0806",
+"hash": "74ee83d9de136a23",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/lauren-giddings-2011/index.html": {
-"hash": "6e42e3df30de3cba",
+"hash": "f6a3b0d8ed65c091",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/lauren-smith-fields-2021/index.html": {
-"hash": "623217fa5559c628",
+"hash": "2cc427f410f6e63a",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/lauren-spierer/index.html": {
-"hash": "bba33455099250ea",
+"hash": "33284ec1e00dac3e",
 "modified": "2026-12-13",
 "published": "2026-09-29"
 },
 "cases/lauria-bible-ashley-freeman-1999/index.html": {
-"hash": "68b975f4e8d95b9d",
+"hash": "bc6909c3d54c7b43",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/lavender-doe-2006/index.html": {
-"hash": "5c63043278bcb716",
+"hash": "d6a619a4ae137c30",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/leah-roberts-2000/index.html": {
-"hash": "09c42e2730e039d3",
+"hash": "284a160f04f2052c",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/leeanna-warner-2003/index.html": {
-"hash": "e0854fe4a16b243e",
+"hash": "44c2a61f39d06ab9",
 "modified": "2026-12-13",
 "published": "2026-07-08"
 },
 "cases/leiby-kletzky/index.html": {
-"hash": "822f7fd4e0f1e683",
+"hash": "11851df3dc428467",
 "modified": "2026-12-13",
 "published": "2026-03-04"
 },
 "cases/leichner-nater-1966/index.html": {
-"hash": "a8e2e7101b67892b",
+"hash": "6d9cfc465ccba7a9",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/leigh-matthews-2004/index.html": {
-"hash": "4fc456c9d4e5133a",
+"hash": "fcb7354f473be832",
 "modified": "2026-12-13",
 "published": "2026-09-29"
 },
 "cases/leigh-occhi-1992/index.html": {
-"hash": "ef4f2a9ee624e2cc",
+"hash": "b0b1e184f52e6956",
 "modified": "2026-12-13",
 "published": "2026-07-08"
 },
 "cases/lena-chapin-2006/index.html": {
-"hash": "e050d5d0a2443f74",
+"hash": "43762d1e0442737d",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/letby-trial-2023/index.html": {
-"hash": "de750914fb4afdb1",
+"hash": "67616c28cf5586ea",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/levi-frady-1997/index.html": {
-"hash": "e3f09a9f938596c3",
+"hash": "462c34914aae8494",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/liam-fee-scotland-2014/index.html": {
-"hash": "aa0ba385c09d2eaf",
+"hash": "69e66df102561f70",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/lina-sardar-khil-2021/index.html": {
-"hash": "706025b30d125452",
+"hash": "a4170adfe234932f",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/linda-gary-haas-2010/index.html": {
-"hash": "ac318a89501399da",
+"hash": "03322a5eb2d1efc7",
 "modified": "2026-12-13",
 "published": "2026-09-29"
 },
 "cases/linda-lee-mack-1982/index.html": {
-"hash": "ce0c3a50e72576ec",
+"hash": "99808a3ef70d8fe6",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/lindbergh-baby/index.html": {
-"hash": "4ac6e7878af0c68b",
+"hash": "dcd91a0db679155e",
 "modified": "2026-12-13",
 "published": "2026-03-04"
 },
 "cases/lindsey-baum-2009/index.html": {
-"hash": "0cd2a1406a2b0169",
+"hash": "cfd79ef6fb6a2e6b",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/lisa-au-1982/index.html": {
-"hash": "ca29d7d8ed00862c",
+"hash": "742ade4622dec4d1",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/lisa-bianco/index.html": {
-"hash": "4444c26fff64baa4",
+"hash": "cdcdfa48987d9fdf",
 "modified": "2026-12-13",
 "published": "2026-03-04"
 },
 "cases/lisa-irwin/index.html": {
-"hash": "e486a6852bd0f6c6",
+"hash": "1b364d58781f0fe7",
 "modified": "2026-12-13",
 "published": "2026-03-04"
 },
 "cases/lisa-staes-1976/index.html": {
-"hash": "d200b75d11314d6d",
+"hash": "c7db09aa4047f945",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/lisa-stebic-2007/index.html": {
-"hash": "10258c763a47a582",
+"hash": "e1406d76c85d0926",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/lisa-steinberg/index.html": {
-"hash": "e13989e48995cec5",
+"hash": "e84edce381da62a6",
 "modified": "2026-12-13",
 "published": "2026-03-04"
 },
 "cases/lisa-ziegert-1992/index.html": {
-"hash": "8c89d76dd93197d8",
+"hash": "3abbfe6b4cdee41d",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/lisanne-froon-kris-kremers-2014/index.html": {
-"hash": "5c76b9d4ff903ff7",
+"hash": "ae0306144db4eb8c",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/lisk-murders-1996/index.html": {
-"hash": "5c399a86f87d1909",
+"hash": "4d6475db00710ebf",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/lita-mcclinton-1987/index.html": {
-"hash": "880ed452c7a6c20e",
+"hash": "536141c8f3d32ec6",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/little-miss-lake-panasoffkee/index.html": {
-"hash": "e7902c2916f0db31",
+"hash": "11f9cb80133834ae",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/little-miss-nobody-1960/index.html": {
-"hash": "0616dc1368b96cf7",
+"hash": "a647ef00a90a6132",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/long-island-serial-killer/index.html": {
-"hash": "fb1454ca93cbc47c",
+"hash": "d314ea51a6968eba",
 "modified": "2026-12-13",
 "published": "2026-03-04"
 },
 "cases/lord-lucan-1974/index.html": {
-"hash": "3c9b1cf85b60846b",
+"hash": "fbd6c8ec77e451b1",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/lori-erica-ruff-2010/index.html": {
-"hash": "eb42b0c6462503a5",
+"hash": "f853046dab570ed2",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/lori-hacking-2004/index.html": {
-"hash": "5aff9e5360da01b9",
+"hash": "babcd4e00b603099",
 "modified": "2026-12-13",
 "published": "2026-09-29"
 },
 "cases/lottie-jo-gunn-1985/index.html": {
-"hash": "cbeffeaf6e2f0a6c",
+"hash": "36c70c7ab8282f49",
 "modified": "2026-12-13",
 "published": "2026-11-16"
 },
 "cases/lyle-and-erik-menendez-parents/index.html": {
-"hash": "b6016d947b08fc53",
+"hash": "d9c91061ec17cd63",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/lyle-stevik-2001/index.html": {
-"hash": "d58068dcb6d1ad26",
+"hash": "05395960dbf047d8",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/lynette-dawson-1982/index.html": {
-"hash": "ced37d83f1b7df9c",
+"hash": "7d1e25afdfebd485",
 "modified": "2026-12-13",
 "published": "2026-09-29"
 },
 "cases/lyric-cook-elizabeth-collins-2012/index.html": {
-"hash": "9ccddafdf12697c9",
+"hash": "b9bb5192d3d4b8c2",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/macin-smith-2015/index.html": {
-"hash": "020d7c776526a1f5",
+"hash": "e68b12c296b27217",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/maddi-kingsbury-2023/index.html": {
-"hash": "fea4e015f1ae6cfc",
+"hash": "a7f7355a547cedd7",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/maddie-clifton-1998/index.html": {
-"hash": "237745f91728ccfc",
+"hash": "262c97b245a6c05c",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/madeleine-mccann-2007/index.html": {
-"hash": "24f8af07b0746835",
+"hash": "e4fb90f783b7f2c0",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/madeline-soto-2024/index.html": {
-"hash": "76899e18717d6b79",
+"hash": "02a9c1bc52434dbb",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/maggie-paul-murdaugh-2021/index.html": {
-"hash": "a3932eef7a1da3de",
+"hash": "508331a67f542009",
 "modified": "2026-12-13",
 "published": "2026-09-29"
 },
 "cases/maleah-davis-2019/index.html": {
-"hash": "176349dc3f4b4852",
+"hash": "4e0c9de23b46c96d",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/mallory-beach-2019/index.html": {
-"hash": "427ba15e0f14d2b7",
+"hash": "a7f6683c84d509a5",
 "modified": "2026-12-13",
 "published": "2026-09-29"
 },
 "cases/marc-allen-1986/index.html": {
-"hash": "a081ab3a1d6717e2",
+"hash": "5b9b588a5aa23efc",
 "modified": "2026-12-13",
 "published": "2026-07-08"
 },
 "cases/marc-dutroux-belgium-1996/index.html": {
-"hash": "445f353fd7250dab",
+"hash": "8e6bf3c67ad39beb",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/marcia-king/index.html": {
-"hash": "62747fb10b8a5019",
+"hash": "55ce48dd83c36b39",
 "modified": "2026-12-13",
 "published": "2026-03-04"
 },
 "cases/margaret-fox/index.html": {
-"hash": "f89061a5cc9459dc",
+"hash": "78134122e38624b4",
 "modified": "2026-12-13",
 "published": "2026-03-04"
 },
 "cases/margaret-kilcoyne-1980/index.html": {
-"hash": "6afb8264a53267eb",
+"hash": "7ad79c09ff470504",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/marilyn-sheppard-1954/index.html": {
-"hash": "0c2d5ffc4ec42617",
+"hash": "0fb7b46aa868967b",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/marion-barter-1997/index.html": {
-"hash": "13dc985c2dfef1d3",
+"hash": "8ecb7f3ed69aec28",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/mark-himebaugh/index.html": {
-"hash": "5e772db3ff86bd12",
+"hash": "83c8e058ad77a53b",
 "modified": "2026-12-13",
 "published": "2026-03-04"
 },
 "cases/mark-hofmann-bombings-1985/index.html": {
-"hash": "6a07a8549f195c45",
+"hash": "49ba0a0658415209",
 "modified": "2026-12-13",
 "published": "2026-09-29"
 },
 "cases/mark-kilroy-1989/index.html": {
-"hash": "f15bb0b998b7d4c4",
+"hash": "e01bb39bec6aae1e",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/markus-boyd-1994/index.html": {
-"hash": "e7d10d0c293b8ee9",
+"hash": "e9899d8745f0a786",
 "modified": "2026-12-13",
 "published": "2026-09-29"
 },
 "cases/martha-moxley-1975/index.html": {
-"hash": "e98214f677d30a9f",
+"hash": "96a70b62db85cb8c",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/mary-agnes-moroney-1930/index.html": {
-"hash": "f0f23b1d9261db7d",
+"hash": "f7d1bfe0bbfb6315",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/mary-badaracco-1984/index.html": {
-"hash": "1889b15c9c5d9182",
+"hash": "9715adcaf8b894ee",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/mary-boyle-1977/index.html": {
-"hash": "1bdc679ecb58a944",
+"hash": "82238235f6249f17",
 "modified": "2026-12-13",
 "published": "2026-09-29"
 },
 "cases/mary-day-1981/index.html": {
-"hash": "1fc0491d361624cb",
+"hash": "28b77b78beac0ea1",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/mary-ellen-deener-1965/index.html": {
-"hash": "8d8b2ae641c29c27",
+"hash": "ffa43eb7f7d1a527",
 "modified": "2026-12-13",
 "published": "2026-09-29"
 },
 "cases/mary-jo-kopechne/index.html": {
-"hash": "b0da6b84d175736c",
+"hash": "f95d97c5e35d2729",
 "modified": "2026-12-13",
 "published": "2026-03-04"
 },
 "cases/mary-morris-2000/index.html": {
-"hash": "f604d81409ee6f99",
+"hash": "ca0844b422c1effa",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/mary-pinchot-meyer-1964/index.html": {
-"hash": "9c80c643f39dd4cd",
+"hash": "be8e9b6baea8ed88",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/mary-shotwell-little-1965/index.html": {
-"hash": "3353af6ad6e9e863",
+"hash": "291087929c375861",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/mary-silvani-1982/index.html": {
-"hash": "21d280b5d2b03f42",
+"hash": "7f3f15448a8763d3",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/maura-murray/index.html": {
-"hash": "9520030b71674154",
+"hash": "268988f8cc7d7f72",
 "modified": "2026-12-13",
 "published": "2026-03-04"
 },
 "cases/medgar-evers/index.html": {
-"hash": "2936a7c810044abb",
+"hash": "2267bd4d8dc978d5",
 "modified": "2026-12-13",
 "published": "2026-03-04"
 },
 "cases/megan-kanka-1994/index.html": {
-"hash": "a7ee1af794b1b1a6",
+"hash": "01ed80ebf00aabf6",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/melissa-brannen-1989/index.html": {
-"hash": "ea40bc1458f36421",
+"hash": "590e17ae194ca25a",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/melissa-jenkins/index.html": {
-"hash": "23f02fba6f1ab50c",
+"hash": "7a0dece32c233393",
 "modified": "2026-12-13",
 "published": "2026-09-29"
 },
 "cases/melissa-witt/index.html": {
-"hash": "9fef8a2dd5aaa429",
+"hash": "c3d33450b83f2ee2",
 "modified": "2026-12-13",
 "published": "2026-03-04"
 },
 "cases/meredith-kercher-2007/index.html": {
-"hash": "e20d0345de9d7401",
+"hash": "a1ee2f51f625c9d6",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/mia-zapata-1993/index.html": {
-"hash": "fb59e94e89e238d7",
+"hash": "85d68d18bc92a322",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/michael-alex-smith-1994/index.html": {
-"hash": "7a88faa9bffd0419",
+"hash": "59a1e8ad8031fae3",
 "modified": "2026-12-13",
 "published": "2026-09-29"
 },
 "cases/michael-brown/index.html": {
-"hash": "76351a6e3d8fca53",
+"hash": "06130156a711ddab",
 "modified": "2026-12-13",
 "published": "2026-03-04"
 },
 "cases/michael-dunahee-1991/index.html": {
-"hash": "0d0fe446d882df12",
+"hash": "c637fcade52288ff",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/michael-rockefeller-1961/index.html": {
-"hash": "255b2998b9d90553",
+"hash": "0ec1cb9a412e20b2",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/michael-vaughan-2021/index.html": {
-"hash": "3a44a1dbf78aee9d",
+"hash": "34989a7aff2c8084",
 "modified": "2026-12-13",
 "published": "2026-07-08"
 },
 "cases/michele-harris-2001/index.html": {
-"hash": "7c555625a20b736a",
+"hash": "ea98d15001f97e5b",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/michella-welch-1986/index.html": {
-"hash": "f3e316828913eca5",
+"hash": "696c79e132e33acf",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/michelle-martinko-1979/index.html": {
-"hash": "329f61b47f6d428d",
+"hash": "add81b925927de9f",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/michelle-moore-bosko-1997/index.html": {
-"hash": "d1614ecd85f4fcfd",
+"hash": "e175b9dac3fa6bc8",
 "modified": "2026-12-13",
 "published": "2026-09-29"
 },
 "cases/mickey-thompson-1988/index.html": {
-"hash": "294d687dae854f3d",
+"hash": "7008d008640d5b02",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/mikelle-biggs-1999/index.html": {
-"hash": "d12606f57a7e29e7",
+"hash": "04f91e003ba25ed5",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/missoula-jane-doe-1985/index.html": {
-"hash": "c3e12e3176e8f263",
+"hash": "7dc6004f134fac05",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/missy-bevers/index.html": {
-"hash": "ba4cb24afde9d190",
+"hash": "0d62ff0884fb3a3c",
 "modified": "2026-12-13",
 "published": "2026-03-04"
 },
 "cases/mitchell-buster-garcia-1988/index.html": {
-"hash": "dfc5651e0ef8d300",
+"hash": "d90834871a80296e",
 "modified": "2026-12-13",
 "published": "2026-12-09"
 },
 "cases/mitrice-richardson-2009/index.html": {
-"hash": "4f2918c9107b59f8",
+"hash": "ce56ea774e9664c1",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/miya-marcano/index.html": {
-"hash": "8a97d49e6cdcd792",
+"hash": "d284315804b581b2",
 "modified": "2026-12-13",
 "published": "2026-03-04"
 },
 "cases/mollie-tibbetts-2018/index.html": {
-"hash": "ef679ed533bedc10",
+"hash": "938c86e513d6feb6",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/molly-bish/index.html": {
-"hash": "de60bf1e440814af",
+"hash": "48203a7c706133e4",
 "modified": "2026-12-13",
 "published": "2026-03-04"
 },
 "cases/monster-of-florence-1968/index.html": {
-"hash": "569307e36aa4eb6e",
+"hash": "caefe794c26129d4",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/moors-murders-1966/index.html": {
-"hash": "313a6601f298f6be",
+"hash": "ce229e4535880488",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/morgan-harrington-2009/index.html": {
-"hash": "a2067f1f173414e7",
+"hash": "daea63c4851e3bda",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/morgan-nick-1995/index.html": {
-"hash": "dd7d1e81c0977d90",
+"hash": "41d42b138e09ddb1",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/moscow-murders/index.html": {
-"hash": "da344e8503fe0086",
+"hash": "965cdbddd7421e25",
 "modified": "2026-12-13",
 "published": "2026-03-04"
 },
 "cases/mr-cruel-1988/index.html": {
-"hash": "ca58b11c51acb901",
+"hash": "f99819cb0ea6e02f",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/murder-of-darlene-hulse-1984/index.html": {
-"hash": "b8e8d2cc58699da3",
+"hash": "1b0d714d847afaca",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/myra-lewis-2014/index.html": {
-"hash": "e56d05a9c97e414a",
+"hash": "7086b7aab27d1c08",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/myrna-opsahl-1975/index.html": {
-"hash": "116a484036d318a8",
+"hash": "bd5291a78d55f9b8",
 "modified": "2026-12-13",
 "published": "2026-09-29"
 },
 "cases/natalee-holloway/index.html": {
-"hash": "af5624a1550985c3",
+"hash": "0227badbfdb3885a",
 "modified": "2026-12-13",
 "published": "2026-03-04"
 },
 "cases/natalia-grace-barnett-2019/index.html": {
-"hash": "bd435542959460d1",
+"hash": "d026a4feb772e48a",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/natalie-mcnally-2022/index.html": {
-"hash": "949e60e2ccd7442a",
+"hash": "b00d29f80f54a613",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/natalie-wood-1981/index.html": {
-"hash": "f2a52f327e99fbfa",
+"hash": "c2c93ce211493a77",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/natascha-kampusch-1998/index.html": {
-"hash": "13f4c7ff11ef83b5",
+"hash": "21a3eead27089dd8",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/nell-cropsey-1901/index.html": {
-"hash": "5084df1f1996ca0f",
+"hash": "e991ec43b36a1599",
 "modified": "2026-12-13",
 "published": "2026-09-29"
 },
 "cases/new-bedford-highway-killer/index.html": {
-"hash": "30331b6dd8eec796",
+"hash": "ea079320203f0593",
 "modified": "2026-12-13",
 "published": "2026-07-08"
 },
 "cases/new-britain-jane-doe-1991/index.html": {
-"hash": "4b6d6c7567974980",
+"hash": "bdfd3d704770f662",
 "modified": "2026-12-13",
 "published": "2026-07-08"
 },
 "cases/new-orleans-ax-man/index.html": {
-"hash": "22ea535245ef4f2e",
+"hash": "41bcb321503e0bc8",
 "modified": "2026-12-13",
 "published": "2026-03-04"
 },
 "cases/nicole-morin-1985/index.html": {
-"hash": "e525836de1e4de50",
+"hash": "36f8e05225f87318",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/night-stalker/index.html": {
-"hash": "792c35750637e732",
+"hash": "ce424b7c83b646ba",
 "modified": "2026-12-13",
 "published": "2026-03-04"
 },
 "cases/nikki-kuhnhausen-2019/index.html": {
-"hash": "5f72a801d280910b",
+"hash": "1a44f7d6cbbfd955",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/nina-reiser/index.html": {
-"hash": "7ab6219c9ba5261e",
+"hash": "c864d8859e544782",
 "modified": "2026-12-13",
 "published": "2026-03-04"
 },
 "cases/nique-leili-2011/index.html": {
-"hash": "bd045ce5801d4b2b",
+"hash": "2ec537c9d0055396",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/niqui-mccown-2001/index.html": {
-"hash": "5d3eee3f9832400a",
+"hash": "1a31409037599f43",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/northfield-baby-boy-doe-1982/index.html": {
-"hash": "79d8d0215affbe2f",
+"hash": "d32e5622cc850fb8",
 "modified": "2026-12-13",
 "published": "2026-07-08"
 },
 "cases/oakey-al-kite-2004/index.html": {
-"hash": "bd78950ef23b001b",
+"hash": "5e932d050067c086",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/oakland-county-child-killer/index.html": {
-"hash": "c368b5acf156aad6",
+"hash": "36d8f93ea7aae3a4",
 "modified": "2026-12-13",
 "published": "2026-03-04"
 },
 "cases/okc-bombing/index.html": {
-"hash": "773c0da1d97740ba",
+"hash": "91405b665e2732a0",
 "modified": "2026-12-13",
 "published": "2026-03-04"
 },
 "cases/oklahoma-girl-scout-murders-1977/index.html": {
-"hash": "50f4fbbcd98de487",
+"hash": "3ef3d96a648e2fc4",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/olof-palme-1986/index.html": {
-"hash": "255c9434fdf205c1",
+"hash": "9bc674deb397a4ca",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/opelika-jane-doe-2012/index.html": {
-"hash": "7ed528fd19ecc1f2",
+"hash": "1a8a75350b1215b9",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/orange-socks-1979/index.html": {
-"hash": "caaab4cda0fdab60",
+"hash": "e54933bbdd6200d2",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/orsolya-gaal-2022/index.html": {
-"hash": "7e9d5d04ff0b94b6",
+"hash": "9416a1a0320fbaee",
 "modified": "2026-12-13",
 "published": "2026-09-29"
 },
 "cases/oscar-grant/index.html": {
-"hash": "3b62e2663c50d01c",
+"hash": "594b6e3a3549d49b",
 "modified": "2026-12-13",
 "published": "2026-03-04"
 },
 "cases/otero-family-murders-1974/index.html": {
-"hash": "c40d2263726ea794",
+"hash": "db4fb4fc0aa18d4f",
 "modified": "2026-12-13",
 "published": "2026-09-29"
 },
 "cases/otto-warmbier-2017/index.html": {
-"hash": "08438c2f499279a5",
+"hash": "2d6a01b34cf5b999",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/paige-johnson-2010/index.html": {
-"hash": "842d992ca8711243",
+"hash": "aab89333eeb9dc4b",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/paige-renkoski/index.html": {
-"hash": "a7526f28f80ce7c3",
+"hash": "c073eff983c070f4",
 "modified": "2026-12-13",
 "published": "2026-09-29"
 },
 "cases/pamela-butler-2009/index.html": {
-"hash": "09128e194fc82267",
+"hash": "7daa6c1a221c7512",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/pamela-smart-1990/index.html": {
-"hash": "6f70bf4d2ee18498",
+"hash": "51efc414ac055dd4",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/parkland-shooting-2018/index.html": {
-"hash": "40cdba1cc5523f2e",
+"hash": "8a85ff8ba7188f01",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/patrice-endres-2004/index.html": {
-"hash": "82582abc0ef59076",
+"hash": "9712cfa5d95fc97d",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/patricia-adkins-2001/index.html": {
-"hash": "49343e39571c1b7d",
+"hash": "faa516b4f286e16e",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/patricia-meehan-1989/index.html": {
-"hash": "108bee9c23afd0fc",
+"hash": "f9e9ce76fc89fa38",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/patrick-warren-sr-2020/index.html": {
-"hash": "0f0f773cc7b5bbe1",
+"hash": "62e5a8aee7934a08",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/patty-hearst-sla/index.html": {
-"hash": "3e74d6e3c68c5517",
+"hash": "a1863031010233f4",
 "modified": "2026-12-13",
 "published": "2026-03-04"
 },
 "cases/paul-bern/index.html": {
-"hash": "ca30f9cfef730081",
+"hash": "1b07d0a323488f5b",
 "modified": "2026-12-13",
 "published": "2026-03-04"
 },
 "cases/paul-bernardo-karla-homolka/index.html": {
-"hash": "c2fe9cc60c51c76d",
+"hash": "d39a74e58f76aed2",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/paula-jean-welden-1946/index.html": {
-"hash": "5b47fac82dd7a83b",
+"hash": "de5bc2265a1fda5d",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/peaches-doe-1997/index.html": {
-"hash": "142a7f75cd205cd1",
+"hash": "e42bbefa89cdc8d1",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/pedro-lopez-monster-andes/index.html": {
-"hash": "f6c61a9c648c62b3",
+"hash": "2e104f73f698a6c3",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/peggy-hettrick/index.html": {
-"hash": "599e29a6cb4772a2",
+"hash": "4c77003d98da5a39",
 "modified": "2026-12-13",
 "published": "2026-09-29"
 },
 "cases/penney-serra-1973/index.html": {
-"hash": "df64618a4e66a08e",
+"hash": "71ec51a9cfc67e70",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/percy-fawcett-1925/index.html": {
-"hash": "a7cd6145e0f55636",
+"hash": "c273ab42e17e7702",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/peter-boy-kema/index.html": {
-"hash": "56964c67023f05ec",
+"hash": "0a78eee2620cf1a7",
 "modified": "2026-12-13",
 "published": "2026-03-04"
 },
 "cases/peter-falconio-2001/index.html": {
-"hash": "02ab05b5f0887de7",
+"hash": "2b346da7fc031df8",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/peter-joan-porco-2004/index.html": {
-"hash": "ee5e12c7be7e448c",
+"hash": "e1a6536ff21047a8",
 "modified": "2026-12-13",
 "published": "2026-09-29"
 },
 "cases/peter-nygard-2020/index.html": {
-"hash": "435b0de5b2d8db04",
+"hash": "7a71101d44c3df6c",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/peter-sutcliffe-yorkshire-2020/index.html": {
-"hash": "f2e7ebe36d023791",
+"hash": "750715a9eacb8154",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/peter-tobin-uk-2006/index.html": {
-"hash": "6c83fc237aa43685",
+"hash": "363c0088213b4cf1",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/philando-castile/index.html": {
-"hash": "e97c903047dd336c",
+"hash": "cdc8c6fd31f1d7a8",
 "modified": "2026-12-13",
 "published": "2026-03-04"
 },
 "cases/philip-testa/index.html": {
-"hash": "8defe627bc811f67",
+"hash": "83f5872c0a759df8",
 "modified": "2026-12-13",
 "published": "2026-03-04"
 },
 "cases/phoenix-coldon-2011/index.html": {
-"hash": "89969c8fb6e5c9e9",
+"hash": "3a59bed143eea6ab",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/polly-klaas/index.html": {
-"hash": "fe8fffac9cb9054e",
+"hash": "cb8c18e55cc3ecf8",
 "modified": "2026-12-13",
 "published": "2026-03-04"
 },
 "cases/pop-smoke-2020/index.html": {
-"hash": "ef6f61c354fac5fe",
+"hash": "8bd77288736bca55",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/princess-doe-1982/index.html": {
-"hash": "34fde003ddf0c09a",
+"hash": "f617e330eda16c9e",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/r-kelly-conviction-2022/index.html": {
-"hash": "627a7ce6dabd70d1",
+"hash": "d3362005a1675b6c",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/rachel-cooke/index.html": {
-"hash": "7892884c52d2e9ae",
+"hash": "5dcc603de057ffa9",
 "modified": "2026-12-13",
 "published": "2026-03-04"
 },
 "cases/rachel-cyriacks-2013/index.html": {
-"hash": "3f398a7874789cca",
+"hash": "b00191ded5a54e0d",
 "modified": "2026-12-13",
 "published": "2026-07-08"
 },
 "cases/rachel-lillian-entwistle-2006/index.html": {
-"hash": "66fbddf232bdf746",
+"hash": "3d65b0dd72b2812b",
 "modified": "2026-12-13",
 "published": "2026-09-29"
 },
 "cases/rachel-morin-2023/index.html": {
-"hash": "fd29750f7c9458b2",
+"hash": "42649e83e6eb8d50",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/racine-county-jane-doe-1999/index.html": {
-"hash": "e203c03fd9965d0e",
+"hash": "515e121853960b80",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/rainbow-murders-1980/index.html": {
-"hash": "2608aa4ab9864a89",
+"hash": "60e7006ab0e9a3d2",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/randy-leach-1988/index.html": {
-"hash": "aee2454d498f6cde",
+"hash": "2632a9dff036a4d0",
 "modified": "2026-12-13",
 "published": "2026-07-08"
 },
 "cases/ray-gricar-2005/index.html": {
-"hash": "930fef86a030c00a",
+"hash": "d9439235af39903f",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/rebecca-zahau-2011/index.html": {
-"hash": "772b38d4441c779c",
+"hash": "9988761020b8c63d",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/recy-taylor/index.html": {
-"hash": "ad82ecf63d4b0b49",
+"hash": "287c10623b5a73d9",
 "modified": "2026-12-13",
 "published": "2026-03-04"
 },
 "cases/reet-jurvetson-1969/index.html": {
-"hash": "6f46fcaad6cb5d2c",
+"hash": "c1d67a4dea72487f",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/reeva-steenkamp-2013/index.html": {
-"hash": "72c59c52686fad8e",
+"hash": "4b1f23c9fef79c6a",
 "modified": "2026-12-13",
 "published": "2026-09-29"
 },
 "cases/relisha-rudd-2014/index.html": {
-"hash": "5101730e033cadec",
+"hash": "200a323b51962a75",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/rey-rivera-2006/index.html": {
-"hash": "2d9e10a58776ec14",
+"hash": "d335516303fa7104",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/rica-rish-1979/index.html": {
-"hash": "5d118a2b2137d1df",
+"hash": "47a369caaeae27d2",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/richard-glossip-oklahoma/index.html": {
-"hash": "a67709ad0ac539d0",
+"hash": "65771f519aa6328c",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/richard-speck/index.html": {
-"hash": "ef9ff94247b19a31",
+"hash": "252edf8a7083ba32",
 "modified": "2026-12-13",
 "published": "2026-03-04"
 },
 "cases/richey-edwards-1995/index.html": {
-"hash": "04ae12ef4e129e8d",
+"hash": "ddb056b0be4b6fd4",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/rico-harris-2014/index.html": {
-"hash": "f89d1e7006742b9e",
+"hash": "1616d46a0780c106",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/rilya-wilson-2000/index.html": {
-"hash": "85114ed25b3fcfcb",
+"hash": "63d1345d4a0b2a14",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/river-north-mass-shooting-2025/index.html": {
-"hash": "0666263d8a148794",
+"hash": "7fc787f830550372",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/robert-ben-rhoades-victims/index.html": {
-"hash": "d8e83f4d779e258a",
+"hash": "de34b022e8fb2ddb",
 "modified": "2026-12-13",
 "published": "2026-09-29"
 },
 "cases/robert-durst-murders/index.html": {
-"hash": "140cb2fd059cef7c",
+"hash": "a767f395ad4d88e1",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/robert-fisher-2001/index.html": {
-"hash": "654618bab3405f32",
+"hash": "887d7a82feb243bc",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/robert-hansen-victims/index.html": {
-"hash": "84c35a92065d0b83",
+"hash": "1df6e68f24e4bc1c",
 "modified": "2026-12-13",
 "published": "2026-03-04"
 },
 "cases/robert-kennedy/index.html": {
-"hash": "04b50336cfc0b42a",
+"hash": "1f7ebb8a1d800938",
 "modified": "2026-12-13",
 "published": "2026-03-04"
 },
 "cases/robert-pickton-victims/index.html": {
-"hash": "d5bc8316ecd8fd05",
+"hash": "eb2edd104948bf78",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/robert-wone-2006/index.html": {
-"hash": "6c2a8dccf278a15d",
+"hash": "f0775b551f0e0b66",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/robert-yates-victims/index.html": {
-"hash": "370bf5a96f20b067",
+"hash": "273b0d6886742384",
 "modified": "2026-12-13",
 "published": "2026-03-04"
 },
 "cases/roger-kibbe-victims/index.html": {
-"hash": "d930f890d9a26be1",
+"hash": "c6ab48243a4f1e3c",
 "modified": "2026-12-13",
 "published": "2026-03-04"
 },
 "cases/ron-goldman-nicole-simpson/index.html": {
-"hash": "c3a62919ac751bb3",
+"hash": "587c01227b03565c",
 "modified": "2026-12-13",
 "published": "2026-03-04"
 },
 "cases/roy-tsatoke-2024/index.html": {
-"hash": "87fd42ba939a6ad0",
+"hash": "27e1f8fd5a0d8a1e",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/ruby-franke-2023/index.html": {
-"hash": "2bbc772dcb99567d",
+"hash": "42b2e2b7e0ed5c89",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/ruby-garcia-2024/index.html": {
-"hash": "f8f851c3bd43a5e7",
+"hash": "a8844d8134973ff4",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/rui-pedro-1998/index.html": {
-"hash": "34610b1e4c6709a5",
+"hash": "31f1af4859efcfc7",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/russell-williams-2010/index.html": {
-"hash": "9fb1e5f77230d86f",
+"hash": "2c136a0185f9224e",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/sabrina-aisenberg-1997/index.html": {
-"hash": "83ed3524e186ba4c",
+"hash": "6a55cc283157c23d",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/samantha-clarke-2010/index.html": {
-"hash": "a05116d394cc5c5d",
+"hash": "95954a2624bcdedf",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/samantha-runnion/index.html": {
-"hash": "a477aa7ca32adb51",
+"hash": "38d83ac6c0effc9b",
 "modified": "2026-12-13",
 "published": "2026-09-29"
 },
 "cases/sandra-birchmore-2021/index.html": {
-"hash": "a7667a7c9cd7585e",
+"hash": "bffd957180a54c05",
 "modified": "2026-12-13",
 "published": "2026-10-17"
 },
 "cases/sandra-bland/index.html": {
-"hash": "906fa93276d26dad",
+"hash": "30ed6c29f0b0e0c8",
 "modified": "2026-12-13",
 "published": "2026-03-04"
 },
 "cases/sandra-cantu-2009/index.html": {
-"hash": "c35fcef6d5886e73",
+"hash": "e6710724621923ca",
 "modified": "2026-12-13",
 "published": "2026-09-29"
 },
 "cases/sandy-hook-shooting-2012/index.html": {
-"hash": "009172d0d5115dd2",
+"hash": "d60656bcd46e76a5",
 "modified": "2026-12-13",
 "published": "2026-09-29"
 },
 "cases/santa-rosa-hitchhiker-murders/index.html": {
-"hash": "dba9676bfece0ad0",
+"hash": "413febd4c9612b96",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/sara-ann-trusty/index.html": {
-"hash": "6f9cf7779afeedf7",
+"hash": "9bea43e5a0f2c05a",
 "modified": "2026-12-13",
 "published": "2026-03-04"
 },
 "cases/sara-anne-wood-1993/index.html": {
-"hash": "9d7b46e659258763",
+"hash": "2689991d7daa4804",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/sarah-and-jacob-hoggle-2014/index.html": {
-"hash": "82e3ab20a92c0a66",
+"hash": "4886548cd88199ce",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/sarah-everard-2021/index.html": {
-"hash": "9a622d2890dd5550",
+"hash": "9f86f336cc0e2f9e",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/sarah-fox-2004/index.html": {
-"hash": "3348d29beed7de63",
+"hash": "5b86ac0fe10dadb9",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/sarah-pryor-1985/index.html": {
-"hash": "36e54ace8549cd21",
+"hash": "bf526b87b0deec9f",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/sarah-stern-2016/index.html": {
-"hash": "5ca02c85fbab96c4",
+"hash": "2a38de272afe772a",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/sarah-yarborough-1991/index.html": {
-"hash": "a2fb821a79e9b467",
+"hash": "e6a5340cec8c92f0",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/savanna-lafontaine/index.html": {
-"hash": "424e0830d5bd1854",
+"hash": "26355691d94eab94",
 "modified": "2026-12-13",
 "published": "2026-03-04"
 },
 "cases/savannah-spurlock-2019/index.html": {
-"hash": "a2b9bdd6ef6388d0",
+"hash": "c14af85343b52646",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/scott-johnson-1988/index.html": {
-"hash": "a3efa370dd8a25d3",
+"hash": "13f5aac291cf5763",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/sebastian-rogers-2024/index.html": {
-"hash": "f2433915468a7239",
+"hash": "b6e7e2704cc38645",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/sebastian-russo/index.html": {
-"hash": "948f9d82bf419edb",
+"hash": "796ce62c9cef3c7b",
 "modified": "2026-12-13",
 "published": "2026-03-04"
 },
 "cases/serenity-dennard-2019/index.html": {
-"hash": "ff359750571aaede",
+"hash": "77e240cc814d9b8e",
 "modified": "2026-12-13",
 "published": "2026-07-08"
 },
 "cases/sergei-skripal-2018/index.html": {
-"hash": "af36d3cea78bfc78",
+"hash": "56dab58a67eb44e8",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/servant-girl-annihilator-1885/index.html": {
-"hash": "5dce97dabf3949e0",
+"hash": "27e15935b9318817",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/shannan-gilbert-2010/index.html": {
-"hash": "7083cf32e71f64e8",
+"hash": "dabeaa9b1ca90e53",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/shannon-melendi-1994/index.html": {
-"hash": "deb2cac63340fc86",
+"hash": "3289c821c7de1778",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/shanquella-robinson-2022/index.html": {
-"hash": "ea80acd8f0dd201b",
+"hash": "30826ea29765920b",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/shari-smith/index.html": {
-"hash": "82f12341d590f692",
+"hash": "ab072edcf36cafb8",
 "modified": "2026-12-13",
 "published": "2026-03-04"
 },
 "cases/shawn-hornbeck/index.html": {
-"hash": "7d513503d92ebc81",
+"hash": "a7a41f6b25c2399f",
 "modified": "2026-12-13",
 "published": "2026-03-04"
 },
 "cases/shele-covlin-2009/index.html": {
-"hash": "d7d378bbbcdd451c",
+"hash": "a5bb917879b00ff9",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/shenandoah-murders/index.html": {
-"hash": "c4c3b8498176e669",
+"hash": "833d2fc31e3a57f8",
 "modified": "2026-12-13",
 "published": "2026-03-04"
 },
 "cases/sheree-warren-1985/index.html": {
-"hash": "79860f5ded53837a",
+"hash": "bc8b2ad0ca13bd94",
 "modified": "2026-12-13",
 "published": "2026-07-08"
 },
 "cases/sherin-mathews-2017/index.html": {
-"hash": "2e4da414da599182",
+"hash": "14a9dbcfa89dfb36",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/sherri-rasmussen-1986/index.html": {
-"hash": "31d81f2ce99b330e",
+"hash": "7d91c1a11d664b86",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/shooting-of-nipsey-hussle/index.html": {
-"hash": "e5925bc700a5da8a",
+"hash": "7075b63e673e57d9",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/sierah-joughin-2016/index.html": {
-"hash": "21a528a68dc5fe3e",
+"hash": "1f356baadcb12bb5",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/sister-cathy-cesnik-1969/index.html": {
-"hash": "d00f3dc21c18a961",
+"hash": "7dc827cbd5155202",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/skelton-brothers-2010/index.html": {
-"hash": "9ddde0fbf77fcc1d",
+"hash": "ceb89d7b354035d6",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/sky-metalwala-2011/index.html": {
-"hash": "6d523c2110c365d3",
+"hash": "ead94c31ea75953a",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/sneha-philip-2001/index.html": {
-"hash": "137d9b618d4c3ad1",
+"hash": "2ef311919e3032fd",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/sodder-children-1945/index.html": {
-"hash": "28a54b305b54f69c",
+"hash": "238769acddae64a2",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/sofia-juarez-2003/index.html": {
-"hash": "a91638e0b4525ac7",
+"hash": "d9ff16f56f35d012",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/sofia-marrone-1978/index.html": {
-"hash": "d55587278c58b96a",
+"hash": "bfd2f418703ca16f",
 "modified": "2026-12-13",
 "published": "2026-11-16"
 },
 "cases/soham-murders-2002/index.html": {
-"hash": "630481c287fde8fa",
+"hash": "796a75410736be49",
 "modified": "2026-12-13",
 "published": "2026-09-29"
 },
 "cases/somerton-man-1948/index.html": {
-"hash": "773e316c8caec063",
+"hash": "3f2b8cf8cc0169ca",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/son-of-sam-victims/index.html": {
-"hash": "38d689da3f563201",
+"hash": "df060f2715cfb27c",
 "modified": "2026-12-13",
 "published": "2026-03-04"
 },
 "cases/sophie-sergie-1993/index.html": {
-"hash": "78c8e13552d69ba6",
+"hash": "7b2e187f3a8c4dcd",
 "modified": "2026-12-13",
 "published": "2026-09-29"
 },
 "cases/springfield-three/index.html": {
-"hash": "2f6ec5d86e2cc031",
+"hash": "669ad73004c628fd",
 "modified": "2026-12-13",
 "published": "2026-03-04"
 },
 "cases/sreeja-koya-2026/index.html": {
-"hash": "7239bbf6ef1b7a00",
+"hash": "16d0fcee6a181cbd",
 "modified": "2026-12-13",
 "published": "2026-11-10"
 },
 "cases/st-louis-jane-doe-1983/index.html": {
-"hash": "b77d91f12a032f30",
+"hash": "c8a8cc1bc8f928be",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/stacy-peterson-2007/index.html": {
-"hash": "1b31e4b249184255",
+"hash": "0e55e2f968c035a0",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/stanford-white/index.html": {
-"hash": "7c7f3fa871585b8b",
+"hash": "24f054569cf6d385",
 "modified": "2026-12-13",
 "published": "2026-03-04"
 },
 "cases/starr-faithfull/index.html": {
-"hash": "b134a147d02550a3",
+"hash": "4a69aaa5095db532",
 "modified": "2026-12-13",
 "published": "2026-03-04"
 },
 "cases/stephanie-crane-1993/index.html": {
-"hash": "8e0b7eefd67e1b61",
+"hash": "b3fb8e3cd707cdcf",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/stephen-port-uk-2015/index.html": {
-"hash": "ca0d018b0ac7202c",
+"hash": "9206bd89f8903ad6",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/stephen-smith-2015/index.html": {
-"hash": "cea8f2d872bfa3f6",
+"hash": "b7cdc98ddb101a86",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/steven-damman-1955/index.html": {
-"hash": "30eb20965aa5f448",
+"hash": "71fe4c3edef994e4",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/steven-koecher-2009/index.html": {
-"hash": "544573076d90c0ed",
+"hash": "adedf949e08e56e1",
 "modified": "2026-12-13",
 "published": "2026-07-08"
 },
 "cases/summer-wells-2021/index.html": {
-"hash": "d0ad0c11a117373e",
+"hash": "b65d8b6b156353bc",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/sumter-county-does/index.html": {
-"hash": "9e7165d5abf1cb68",
+"hash": "a5a0a1e9cdc6fcd8",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/susan-negersmith-1990/index.html": {
-"hash": "7fd96c7afe4920f7",
+"hash": "c15a38306c88cd44",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/susan-powell/index.html": {
-"hash": "be462f12a0685abc",
+"hash": "9f95be7c5f07a22c",
 "modified": "2026-12-13",
 "published": "2026-03-04"
 },
 "cases/susan-reinert/index.html": {
-"hash": "cf267fd94960a09a",
+"hash": "59db5cd8615a3467",
 "modified": "2026-12-13",
 "published": "2026-03-04"
 },
 "cases/susan-walsh-1996/index.html": {
-"hash": "32c2c55c885efe8b",
+"hash": "f6ecad925af3586b",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/suzanne-bombardier-1980/index.html": {
-"hash": "07c2999f6860a5ae",
+"hash": "fbca3464c71b492d",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/suzanne-degnan/index.html": {
-"hash": "cf2ff487d0d0f638",
+"hash": "6a3a0f2d44e184a8",
 "modified": "2026-12-13",
 "published": "2026-03-04"
 },
 "cases/suzanne-jovin-1998/index.html": {
-"hash": "1187291c30ded0d1",
+"hash": "4b46439dc70c34cd",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/suzanne-lyall-1998/index.html": {
-"hash": "d0e1d348ef92bbcf",
+"hash": "0870ee91f5a781e1",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/suzanne-morphew/index.html": {
-"hash": "c787c220241035d7",
+"hash": "bb8bce714882041d",
 "modified": "2026-12-13",
 "published": "2026-03-04"
 },
 "cases/suzanne-sevakis-1990/index.html": {
-"hash": "ed151c2dd4e39f42",
+"hash": "2c63b055dac86007",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/suzy-lamplugh-1986/index.html": {
-"hash": "0024ee56a2531705",
+"hash": "8daa41cc6522c4eb",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/tabitha-tuders-2003/index.html": {
-"hash": "45a036cafc298235",
+"hash": "8de235c00a7a38fd",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/tamara-greene/index.html": {
-"hash": "4e4d3e5ec0be9985",
+"hash": "00b0abdea97927c6",
 "modified": "2026-12-13",
 "published": "2026-03-04"
 },
 "cases/tamir-rice/index.html": {
-"hash": "44b2c48febf14629",
+"hash": "f5c61d8cdf16b296",
 "modified": "2026-12-13",
 "published": "2026-03-04"
 },
 "cases/tamla-horsford-2018/index.html": {
-"hash": "977aed89a06b2d86",
+"hash": "32f3d7f3f91d05e4",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/tammy-belanger-1984/index.html": {
-"hash": "4bc27c3718047739",
+"hash": "b7bf1e15ea0494c1",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/tammy-daybell-2019/index.html": {
-"hash": "e3944b82467e9c25",
+"hash": "a1d11eb18a30bd5b",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/tammy-lynn-leppert-1983/index.html": {
-"hash": "6c46543aa7d5c2b6",
+"hash": "92669191d3928899",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/tammy-mahoney/index.html": {
-"hash": "71c0da922192f5b0",
+"hash": "fb3a1780a349f524",
 "modified": "2026-12-13",
 "published": "2026-03-04"
 },
 "cases/tammy-terrell-nv/index.html": {
-"hash": "c1d28a2f529f2952",
+"hash": "53b83bca5fd2028e",
 "modified": "2026-12-13",
 "published": "2026-03-04"
 },
 "cases/tammy-zywicki-1992/index.html": {
-"hash": "126983f3d13e1921",
+"hash": "53e61184c6fc0c46",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/tara-baker-2001/index.html": {
-"hash": "ca1d67f2e0032425",
+"hash": "ee1c25701535c682",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/tara-calico/index.html": {
-"hash": "dc8eaa386552631f",
+"hash": "fc0b66a562a8aedc",
 "modified": "2026-12-13",
 "published": "2026-03-04"
 },
 "cases/tara-grinstead-2005/index.html": {
-"hash": "20996cb65ba4fd74",
+"hash": "44e8b848efcb716a",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/taylor-casey-2024/index.html": {
-"hash": "323b03f628d79d42",
+"hash": "a42dc843ebc25a16",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/ted-bundy-victims/index.html": {
-"hash": "cbf3c7da9c69a2ca",
+"hash": "404ec62a723884fb",
 "modified": "2026-12-13",
 "published": "2026-03-04"
 },
 "cases/ted-bundy-washington/index.html": {
-"hash": "ffaf7bc80a0160c1",
+"hash": "ee807686ce34eba5",
 "modified": "2026-12-13",
 "published": "2026-03-04"
 },
 "cases/teekah-lewis-1999/index.html": {
-"hash": "3e8b8b9eafae3d51",
+"hash": "33213e4bea06d553",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/tent-girl-1968/index.html": {
-"hash": "cf70d586469f9163",
+"hash": "a04ae58505ebc4fa",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/teresa-halbach/index.html": {
-"hash": "bfb353b9bff95f14",
+"hash": "b9f2dabc983bb87a",
 "modified": "2026-12-13",
 "published": "2026-09-29"
 },
 "cases/teresa-sievers-2015/index.html": {
-"hash": "d38b7aa807f50d13",
+"hash": "bfca5eea03d69f61",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/terrance-williams-felipe-santos-2003/index.html": {
-"hash": "ad82530e10d73486",
+"hash": "38842752452dcbd8",
 "modified": "2026-12-13",
 "published": "2026-09-29"
 },
 "cases/terri-lynn-hollis-1972/index.html": {
-"hash": "fde6ea9400e0429b",
+"hash": "6f1c92bdbd5af66e",
 "modified": "2026-12-13",
 "published": "2026-09-29"
 },
 "cases/texas-killing-fields/index.html": {
-"hash": "02ddd8b624896d67",
+"hash": "b779401f646eba3b",
 "modified": "2026-12-13",
 "published": "2026-03-04"
 },
 "cases/the-texarkana-moonlight/index.html": {
-"hash": "f4d1a8fe6b7497e6",
+"hash": "4590cf40ca146b2b",
 "modified": "2026-12-13",
 "published": "2026-03-04"
 },
 "cases/thelma-todd/index.html": {
-"hash": "677c7a95719b96c9",
+"hash": "c05a4423e39527de",
 "modified": "2026-12-13",
 "published": "2026-03-04"
 },
 "cases/theresa-corley-1978/index.html": {
-"hash": "929739a80b32b5e1",
+"hash": "6163b8218224c805",
 "modified": "2026-12-13",
 "published": "2026-10-17"
 },
 "cases/thomas-wales/index.html": {
-"hash": "f62d914bb56969bd",
+"hash": "3bc14740cd0a0a80",
 "modified": "2026-12-13",
 "published": "2026-03-04"
 },
 "cases/tiffany-sessions-1989/index.html": {
-"hash": "9ccbbff19528ffab",
+"hash": "b199d32c20ab48f5",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/tiffany-valiante-2015/index.html": {
-"hash": "fbf0a401d791c4d1",
+"hash": "72a06989d45abffc",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/tiffany-whitton-2013/index.html": {
-"hash": "77bc387d65e28a29",
+"hash": "4a310fee6d1a644f",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/timmothy-pitzen-2011/index.html": {
-"hash": "7a6301a26c5004c4",
+"hash": "4f6a357fcac38edb",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/timothy-wiltsey-1991/index.html": {
-"hash": "a963e29640bcbaa8",
+"hash": "683b1015b4494ef8",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/tina-smith-2010/index.html": {
-"hash": "5a881bd8a00fb601",
+"hash": "436641c12314b115",
 "modified": "2026-12-13",
 "published": "2026-09-29"
 },
 "cases/todd-kohlhepp/index.html": {
-"hash": "5e44d8aa1bb3f40d",
+"hash": "0c26b45a40bfd680",
 "modified": "2026-12-13",
 "published": "2026-03-04"
 },
 "cases/toni-gordon-sheila-cummings-1987/index.html": {
-"hash": "d294572cf9848051",
+"hash": "f04cbf527fff9bb7",
 "modified": "2026-12-13",
 "published": "2026-11-10"
 },
 "cases/torso-murders/index.html": {
-"hash": "82110e73d3119977",
+"hash": "82e49d7dc2a77f0d",
 "modified": "2026-12-13",
 "published": "2026-03-04"
 },
 "cases/trenny-gibson-1976/index.html": {
-"hash": "cb80f464cfb0edc3",
+"hash": "97739e957a2f1935",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/trenton-duckett-2006/index.html": {
-"hash": "cc0c77471263d7ee",
+"hash": "018ef5cc79a60b22",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/trevaline-evans-1990/index.html": {
-"hash": "879e668fa3a68b21",
+"hash": "c4f164afb7729d6b",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/tristan-brubach-1998/index.html": {
-"hash": "1202443027592c9c",
+"hash": "eadd74189b14cf39",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/trudy-appleby-1996/index.html": {
-"hash": "5f5383c4c02971bc",
+"hash": "26b6074ec8039feb",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/tsutomu-miyazaki-japan-1989/index.html": {
-"hash": "ddc87f59c5b3a5a9",
+"hash": "1a58e342c4ebbdeb",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/tupac-shakur/index.html": {
-"hash": "c153c0d615724e8d",
+"hash": "017d3b1da6309374",
 "modified": "2026-12-13",
 "published": "2026-03-04"
 },
 "cases/tylee-ryan-jj-vallow-2019/index.html": {
-"hash": "ea215faf64e670ed",
+"hash": "a9896bc8ed557355",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/tyler-charlee-worley-2016/index.html": {
-"hash": "f507fd3f822784af",
+"hash": "776f3cbc5d2b3dbb",
 "modified": "2026-12-13",
 "published": "2026-09-29"
 },
 "cases/tyler-hadley-2011/index.html": {
-"hash": "1faf64d21eaeec4b",
+"hash": "13f4526bc2ebbddf",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/tyre-nichols-2023/index.html": {
-"hash": "d006045d022ed1ae",
+"hash": "7ec30a549d390e68",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/valentine-sally-1982/index.html": {
-"hash": "aee7f53b587cde18",
+"hash": "45614b25185ad71d",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/valerie-mack/index.html": {
-"hash": "2eaf1f3c3051a6fb",
+"hash": "918a433363b8c8fd",
 "modified": "2026-12-13",
 "published": "2026-09-29"
 },
 "cases/valerie-percy/index.html": {
-"hash": "13580ae1e468d35b",
+"hash": "e820fde92a699a4e",
 "modified": "2026-12-13",
 "published": "2026-03-04"
 },
 "cases/vanessa-guillen-2020/index.html": {
-"hash": "0d9d8693a927c47e",
+"hash": "dec71aa76eb69506",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/vaneta-hoyt-1994/index.html": {
-"hash": "899a48c9855b86f8",
+"hash": "a86e0cbe52d1222f",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/vernon-county-jane-doe/index.html": {
-"hash": "0cc21637f572a460",
+"hash": "cf273474c6d09828",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/vicki-lynne-hoskinson/index.html": {
-"hash": "f9287172f86e6cf5",
+"hash": "db74e41864a32b31",
 "modified": "2026-12-13",
 "published": "2026-03-04"
 },
 "cases/victim-of-dating-game-killer-cornelia/index.html": {
-"hash": "48f26c519488bcfe",
+"hash": "a098655fb0268726",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/victim-of-dating-game-killer/index.html": {
-"hash": "a71bc0525873a5e4",
+"hash": "c8b1697f80687a18",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/victor-shoemaker-1994/index.html": {
-"hash": "4ff02d893380abd3",
+"hash": "1ddcb027be8625be",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/villisca-axe-murders/index.html": {
-"hash": "68b584496b8452b5",
+"hash": "9fc608f285033937",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/virginia-christian/index.html": {
-"hash": "6a8796ad43935a37",
+"hash": "8c760bc721b24699",
 "modified": "2026-12-13",
 "published": "2026-03-04"
 },
 "cases/virginia-rappe/index.html": {
-"hash": "da2503dc1c152bae",
+"hash": "17531d6f66647d07",
 "modified": "2026-12-13",
 "published": "2026-03-04"
 },
 "cases/wah-mee-massacre/index.html": {
-"hash": "afc67b76b9a83498",
+"hash": "d20041b535006b15",
 "modified": "2026-12-13",
 "published": "2026-03-04"
 },
 "cases/walker-county-jane-doe/index.html": {
-"hash": "cb5677a23bb9304a",
+"hash": "878853714a6aeee2",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/walter-scott/index.html": {
-"hash": "ecfeb18a346b74c6",
+"hash": "ef0e7c394ea74dec",
 "modified": "2026-12-13",
 "published": "2026-03-04"
 },
 "cases/wanda-beach-murders-1965/index.html": {
-"hash": "e6c22a44a7903ac1",
+"hash": "3ea446cd4eaf65b0",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/watts-family-murders-2018/index.html": {
-"hash": "9b43e13f62247029",
+"hash": "bf539d99d2f682c3",
 "modified": "2026-12-13",
 "published": "2026-09-29"
 },
 "cases/wayne-nance-montana-1986/index.html": {
-"hash": "c6572e9cd46843b5",
+"hash": "6311961fe14478db",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/wayne-williams-victims/index.html": {
-"hash": "9b05ae7da542ab8e",
+"hash": "61bf61bc0c9fed23",
 "modified": "2026-12-13",
 "published": "2026-03-04"
 },
 "cases/wendy-jerome-1984/index.html": {
-"hash": "47d0a0f7ac83257e",
+"hash": "f943a37494e6b486",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/west-memphis-three/index.html": {
-"hash": "f031644f863e4401",
+"hash": "ca6d10df031f3dde",
 "modified": "2026-12-13",
 "published": "2026-03-04"
 },
 "cases/west-mesa-murders-2009/index.html": {
-"hash": "d468150638ca6bb7",
+"hash": "fd68f40e38bbcf8e",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/wharlest-jackson-1967/index.html": {
-"hash": "ce30c6d96ea63b47",
+"hash": "41ff84681f80bdbd",
 "modified": "2026-12-13",
 "published": "2026-07-08"
 },
 "cases/whitey-bulger-2018/index.html": {
-"hash": "8c0128d10a82e6b6",
+"hash": "34ba86074127eaef",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/william-bradford-bishop-1976/index.html": {
-"hash": "ba9e289074ba8a4f",
+"hash": "5732da94855fbe9d",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/william-desmond-taylor/index.html": {
-"hash": "3da63af2db70936d",
+"hash": "7b415995b5dbd1c0",
 "modified": "2026-12-13",
 "published": "2026-03-04"
 },
 "cases/william-jones-nj/index.html": {
-"hash": "d4ec9953ed079d1d",
+"hash": "2adce856ef0483bc",
 "modified": "2026-12-13",
 "published": "2026-03-04"
 },
 "cases/william-tyrrell-2014/index.html": {
-"hash": "41279a2de983b563",
+"hash": "614a4551920183a7",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/woodlawn-jane-doe/index.html": {
-"hash": "f271a41800747c20",
+"hash": "4a565dd7ae7fb90c",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/wvu-coed-murders-1970/index.html": {
-"hash": "771be92e3fcd1b1d",
+"hash": "c31497d2b8d9612f",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/xxxtenacion-2018/index.html": {
-"hash": "d0656563c7c5b412",
+"hash": "42e721fcd76feb7b",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/yaser-said-victims-2008/index.html": {
-"hash": "c21dff0e6a3ef19c",
+"hash": "5a4954b37f8cf8a4",
 "modified": "2026-12-13",
 "published": "2026-09-29"
 },
 "cases/yeardley-love/index.html": {
-"hash": "a69302d664701dc6",
+"hash": "acf92bad5e6dcf4a",
 "modified": "2026-12-13",
 "published": "2026-03-04"
 },
 "cases/yingying-zhang-2017/index.html": {
-"hash": "1b1b827c888447fd",
+"hash": "8a86834110e94542",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/yosemite-murders/index.html": {
-"hash": "35a7a034530d053d",
+"hash": "0c3c3b17e14eb90c",
 "modified": "2026-12-13",
 "published": "2026-03-04"
 },
 "cases/yoshea-jarmon-2007/index.html": {
-"hash": "36db71e3546525c1",
+"hash": "8fd4dd3861bee5a6",
 "modified": "2026-12-13",
 "published": "2026-11-10"
 },
 "cases/young-dolph-2021/index.html": {
-"hash": "56b8d9484e583b55",
+"hash": "d96e21ec04868a53",
 "modified": "2026-12-13",
 "published": "2026-09-29"
 },
 "cases/yuba-county-five-1978/index.html": {
-"hash": "1b0245c0f90034f6",
+"hash": "b0f2c827530f2ad7",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/zebb-quinn-2000/index.html": {
-"hash": "c09f2bc337641f40",
+"hash": "e9bfe792f37d02e7",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/zelig-williams-2024/index.html": {
-"hash": "dae75d9e6708a75a",
+"hash": "2c0b7fbeefa9b3c5",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "cases/zodiac-1968-benicia/index.html": {
-"hash": "81de31231e1b8da8",
+"hash": "c4b2a6898b1067c5",
 "modified": "2026-12-13",
 "published": "2026-03-04"
 },
 "cases/zodiac-killer/index.html": {
-"hash": "de99c19dbf405982",
+"hash": "8f095e289a5f9b1a",
 "modified": "2026-12-13",
 "published": "2026-03-04"
 },
 "cases/zodiac-lake-berryessa/index.html": {
-"hash": "af822fc3748ca340",
+"hash": "e8d4f8f41672d84f",
 "modified": "2026-12-13",
 "published": "2026-03-04"
 },
 "cases/zodiac-paul-stine/index.html": {
-"hash": "0f6399785f8c5de2",
+"hash": "b4968a5c053487a2",
 "modified": "2026-12-13",
 "published": "2026-03-04"
 },
 "cities/adelaide-australia/index.html": {
-"hash": "63f4a5b001cc9739",
+"hash": "04ede6c5364b8cb4",
 "modified": "2026-12-13",
 "published": "2026-10-27"
 },
 "cities/albuquerque-nm/index.html": {
-"hash": "6bc135cc979fd0b2",
+"hash": "42b86fa2d4f8115f",
 "modified": "2026-12-13",
 "published": "2026-10-27"
 },
 "cities/anchorage-ak/index.html": {
-"hash": "5363c3a9ec046335",
+"hash": "5386f3b869a557be",
 "modified": "2026-12-13",
 "published": "2026-10-27"
 },
 "cities/athens-ga/index.html": {
-"hash": "5003c0d016b9f4c3",
+"hash": "356bef49ac16f2b9",
 "modified": "2026-12-13",
 "published": "2026-10-27"
 },
 "cities/atlanta-ga/index.html": {
-"hash": "f2d297ddb36800d0",
+"hash": "791d8fb0093a4623",
 "modified": "2026-12-13",
 "published": "2026-10-27"
 },
 "cities/austin-tx/index.html": {
-"hash": "4ccd68b7d30aa78e",
+"hash": "651b69f0900f742a",
 "modified": "2026-12-13",
 "published": "2026-10-27"
 },
 "cities/baltimore-md/index.html": {
-"hash": "ec9384a8fed57e99",
+"hash": "c10fe5b0d011987a",
 "modified": "2026-12-13",
 "published": "2026-10-27"
 },
 "cities/bardstown-ky/index.html": {
-"hash": "a9edbc442c729baa",
+"hash": "3d647827caec82a5",
 "modified": "2026-12-13",
 "published": "2026-10-27"
 },
 "cities/bay-village-oh/index.html": {
-"hash": "f7270d61edd65d4d",
+"hash": "3758c1ba699b47a9",
 "modified": "2026-12-13",
 "published": "2026-10-27"
 },
 "cities/berkeley-ca/index.html": {
-"hash": "26376a36d9a895c1",
+"hash": "64c8fa9f417e05ad",
 "modified": "2026-12-13",
 "published": "2026-10-27"
 },
 "cities/beverly-hills-ca/index.html": {
-"hash": "242ecd67cc2ba68c",
+"hash": "97bb62e1e71e8e6a",
 "modified": "2026-12-13",
 "published": "2026-10-27"
 },
 "cities/boston-ma/index.html": {
-"hash": "988fd2d08ef71f8e",
+"hash": "f04a87a26d4c03ec",
 "modified": "2026-12-13",
 "published": "2026-10-27"
 },
 "cities/bridgeport-ct/index.html": {
-"hash": "1f4c49975903fadc",
+"hash": "1dd703ba0a72efd6",
 "modified": "2026-12-13",
 "published": "2026-10-27"
 },
 "cities/brooklyn-ny/index.html": {
-"hash": "45108abe4e544bac",
+"hash": "be530c627c3dfee1",
 "modified": "2026-12-13",
 "published": "2026-10-27"
 },
 "cities/canton-ma/index.html": {
-"hash": "da7f401b0c7d0d25",
+"hash": "899391a2889f0048",
 "modified": "2026-12-13",
 "published": "2026-10-27"
 },
 "cities/charlottesville-va/index.html": {
-"hash": "a792e1d4a43bae64",
+"hash": "ef5974f9da1ad7dd",
 "modified": "2026-12-13",
 "published": "2026-10-27"
 },
 "cities/chicago-il/index.html": {
-"hash": "7d847c2458220ea9",
+"hash": "22d24b44afaa9ae0",
 "modified": "2026-12-13",
 "published": "2026-10-27"
 },
 "cities/cleveland-oh/index.html": {
-"hash": "02a125de8da1bd4d",
+"hash": "7a74c9cbc5bb47b0",
 "modified": "2026-12-13",
 "published": "2026-10-27"
 },
 "cities/colorado-springs-co/index.html": {
-"hash": "0dff7d6c15f74d50",
+"hash": "db515996ac0a9147",
 "modified": "2026-12-13",
 "published": "2026-10-27"
 },
 "cities/columbia-mo/index.html": {
-"hash": "1a89d0a40a9c2152",
+"hash": "1207ed71b2b2fd2e",
 "modified": "2026-12-13",
 "published": "2026-10-27"
 },
 "cities/columbia-sc/index.html": {
-"hash": "52b0633706aac4ed",
+"hash": "8e2613ccc163e41d",
 "modified": "2026-12-13",
 "published": "2026-10-27"
 },
 "cities/columbus-oh/index.html": {
-"hash": "0703bc75b0d3ac87",
+"hash": "62f35d30352637e2",
 "modified": "2026-12-13",
 "published": "2026-12-09"
 },
 "cities/cumming-ga/index.html": {
-"hash": "7ce7c2f218392ad8",
+"hash": "f0605c4d7bea06f7",
 "modified": "2026-12-13",
 "published": "2026-10-27"
 },
 "cities/dallas-tx/index.html": {
-"hash": "3b92c1249d45b216",
+"hash": "db9deb29c5ca5407",
 "modified": "2026-12-13",
 "published": "2026-10-27"
 },
 "cities/des-moines-ia/index.html": {
-"hash": "55edc899a1af2c9a",
+"hash": "e513881da99f641f",
 "modified": "2026-12-13",
 "published": "2026-10-27"
 },
 "cities/fort-worth-tx/index.html": {
-"hash": "6193180d193ba7c3",
+"hash": "37bdc18932e0caf6",
 "modified": "2026-12-13",
 "published": "2026-10-27"
 },
 "cities/fulham-united-kingdom/index.html": {
-"hash": "f99a1aa7ab04c899",
+"hash": "5d60545b3708b1f5",
 "modified": "2026-12-13",
 "published": "2026-10-27"
 },
 "cities/gainesville-fl/index.html": {
-"hash": "1a6a52b3cd73e1cf",
+"hash": "2e32d43bd95257da",
 "modified": "2026-12-13",
 "published": "2026-10-27"
 },
 "cities/georgetown-tx/index.html": {
-"hash": "6d746d337dd9751e",
+"hash": "a17d27394e212598",
 "modified": "2026-12-13",
 "published": "2026-10-27"
 },
 "cities/glasgow-united-kingdom/index.html": {
-"hash": "d95b2bf2aaaee9b6",
+"hash": "36b4d3640e477401",
 "modified": "2026-12-13",
 "published": "2026-10-27"
 },
 "cities/grand-rapids-mi/index.html": {
-"hash": "5faf5cb196a23ae0",
+"hash": "3980de468235ae15",
 "modified": "2026-12-13",
 "published": "2026-10-27"
 },
 "cities/great-smoky-mountains-national-park-tn/index.html": {
-"hash": "c72ca4ed071936a4",
+"hash": "7e8c45ee2491ed52",
 "modified": "2026-12-13",
 "published": "2026-10-27"
 },
 "cities/henderson-nv/index.html": {
-"hash": "d6ce586fc6e4dc87",
+"hash": "461643b916f72798",
 "modified": "2026-12-13",
 "published": "2026-10-27"
 },
 "cities/honolulu-hi/index.html": {
-"hash": "a72704fe991155e0",
+"hash": "26c78e7d87c4e6ba",
 "modified": "2026-12-13",
 "published": "2026-10-27"
 },
 "cities/houston-tx/index.html": {
-"hash": "6f3bfccfcc4075a0",
+"hash": "e0e08be4f5b22aba",
 "modified": "2026-12-13",
 "published": "2026-10-27"
 },
 "cities/ina-il/index.html": {
-"hash": "ec762e7661e414ca",
+"hash": "def6629190069929",
 "modified": "2026-12-13",
 "published": "2026-10-27"
 },
 "cities/index.html": {
-"hash": "ad6cfb3f012a4bad",
+"hash": "6950dfc96822ed18",
 "modified": "2026-12-13",
 "published": "2026-10-27"
 },
 "cities/islandton-sc/index.html": {
-"hash": "154f6fddd4946379",
+"hash": "82d8276d3e1c0031",
 "modified": "2026-12-13",
 "published": "2026-10-27"
 },
 "cities/jackson-ms/index.html": {
-"hash": "a962db7794f37d14",
+"hash": "2e78c060ab61cd0e",
 "modified": "2026-12-13",
 "published": "2026-10-27"
 },
 "cities/jacksonville-fl/index.html": {
-"hash": "b758051204fbc364",
+"hash": "4877b9efbfb8f419",
 "modified": "2026-12-13",
 "published": "2026-10-27"
 },
 "cities/kansas-city-mo/index.html": {
-"hash": "c919dca7c501a4a3",
+"hash": "13ea02d5baa321cc",
 "modified": "2026-12-13",
 "published": "2026-10-27"
 },
 "cities/killeen-tx/index.html": {
-"hash": "1bd42fb909da26c0",
+"hash": "6cb8a8abb03bf3f6",
 "modified": "2026-12-13",
 "published": "2026-10-27"
 },
 "cities/knoxville-tn/index.html": {
-"hash": "402573df8f67f1f0",
+"hash": "998c3afd0c728a45",
 "modified": "2026-12-13",
 "published": "2026-10-27"
 },
 "cities/las-vegas-nv/index.html": {
-"hash": "5eec36e3e38ca498",
+"hash": "857adfaa18c62be7",
 "modified": "2026-12-13",
 "published": "2026-10-27"
 },
 "cities/london-united-kingdom/index.html": {
-"hash": "6f1fba65ff1668cb",
+"hash": "7f5d066a6680de8b",
 "modified": "2026-12-13",
 "published": "2026-10-27"
 },
 "cities/los-angeles-ca/index.html": {
-"hash": "8a9f7b25b06057e2",
+"hash": "907006b2e9cc7076",
 "modified": "2026-12-13",
 "published": "2026-10-27"
 },
 "cities/louisville-ky/index.html": {
-"hash": "a3ec29dd27857abf",
+"hash": "8120d0d24c2ca9fb",
 "modified": "2026-12-13",
 "published": "2026-10-27"
 },
 "cities/melbourne-australia/index.html": {
-"hash": "d8cfe6aabf66a925",
+"hash": "30a930a185bed1f2",
 "modified": "2026-12-13",
 "published": "2026-10-27"
 },
 "cities/memphis-tn/index.html": {
-"hash": "5b2c7acfca7c0636",
+"hash": "37d7e4691cee068b",
 "modified": "2026-12-13",
 "published": "2026-10-27"
 },
 "cities/mesa-az/index.html": {
-"hash": "20a09a737c4dab2a",
+"hash": "7db9750b6f7a3b4d",
 "modified": "2026-12-13",
 "published": "2026-10-27"
 },
 "cities/milwaukee-wi/index.html": {
-"hash": "60807190a92cbac1",
+"hash": "0886584e3a1c92c0",
 "modified": "2026-12-13",
 "published": "2026-10-27"
 },
 "cities/missoula-mt/index.html": {
-"hash": "a238c48312a1ffb1",
+"hash": "74dd38692af9e132",
 "modified": "2026-12-13",
 "published": "2026-10-27"
 },
 "cities/nashville-tn/index.html": {
-"hash": "8428153478bfd2b2",
+"hash": "05b96014094958ac",
 "modified": "2026-12-13",
 "published": "2026-11-10"
 },
 "cities/new-haven-ct/index.html": {
-"hash": "837defb88ed9f14a",
+"hash": "ced89bb96ce6c02a",
 "modified": "2026-12-13",
 "published": "2026-10-27"
 },
 "cities/new-york-city-ny/index.html": {
-"hash": "2a3b6f52fed379ae",
+"hash": "fd03414a3fe3e395",
 "modified": "2026-12-13",
 "published": "2026-10-27"
 },
 "cities/newtown-ct/index.html": {
-"hash": "f094b1e71a8523ab",
+"hash": "80fe781ed545af3f",
 "modified": "2026-12-13",
 "published": "2026-10-27"
 },
 "cities/oakland-ca/index.html": {
-"hash": "3f9c647729954248",
+"hash": "e9c587ae12a73941",
 "modified": "2026-12-13",
 "published": "2026-10-27"
 },
 "cities/oklahoma-city-ok/index.html": {
-"hash": "adc37b7b1d9aa1f3",
+"hash": "d62e9223f113c9f6",
 "modified": "2026-12-13",
 "published": "2026-10-27"
 },
 "cities/omaha-ne/index.html": {
-"hash": "b5560b03659e0fd4",
+"hash": "ec3eaa7cb11aff51",
 "modified": "2026-12-13",
 "published": "2026-10-27"
 },
 "cities/orlando-fl/index.html": {
-"hash": "2f678473fa916aa2",
+"hash": "bf81ead561aaee2a",
 "modified": "2026-12-13",
 "published": "2026-10-27"
 },
 "cities/philadelphia-pa/index.html": {
-"hash": "689b83153cad3b55",
+"hash": "344f5270af8c8c4c",
 "modified": "2026-12-13",
 "published": "2026-10-27"
 },
 "cities/phoenix-az/index.html": {
-"hash": "fe8dd95cce26ca65",
+"hash": "03cef983107347af",
 "modified": "2026-12-13",
 "published": "2026-10-27"
 },
 "cities/portland-or/index.html": {
-"hash": "8e3d8c85ee6718a4",
+"hash": "1c25d0d47c76e26d",
 "modified": "2026-12-13",
 "published": "2026-10-27"
 },
 "cities/queens-ny/index.html": {
-"hash": "efcbb5f3d2c46904",
+"hash": "3c5a61a197d4a356",
 "modified": "2026-12-13",
 "published": "2026-10-27"
 },
 "cities/rochester-ny/index.html": {
-"hash": "d6387856c2242609",
+"hash": "140107039a9c9f05",
 "modified": "2026-12-13",
 "published": "2026-10-27"
 },
 "cities/sacramento-ca/index.html": {
-"hash": "e30870d24158d801",
+"hash": "7233f65929de6193",
 "modified": "2026-12-13",
 "published": "2026-10-27"
 },
 "cities/salt-lake-city-ut/index.html": {
-"hash": "c9a132db0e9b38ab",
+"hash": "a2e185427a38b0ab",
 "modified": "2026-12-13",
 "published": "2026-10-27"
 },
 "cities/san-diego-ca/index.html": {
-"hash": "f88f22f5bc17379c",
+"hash": "cd6316203e277e0b",
 "modified": "2026-12-13",
 "published": "2026-10-27"
 },
 "cities/san-francisco-ca/index.html": {
-"hash": "b6afd4565ba0352f",
+"hash": "21840a7c2905e2b1",
 "modified": "2026-12-13",
 "published": "2026-10-27"
 },
 "cities/scottsdale-az/index.html": {
-"hash": "6862aceb3ab9fb5d",
+"hash": "5cda4a42ff6c84d2",
 "modified": "2026-12-13",
 "published": "2026-10-27"
 },
 "cities/seattle-wa/index.html": {
-"hash": "32a3565030f0a658",
+"hash": "1dbec5bb14aeb600",
 "modified": "2026-12-13",
 "published": "2026-10-27"
 },
 "cities/skidmore-mo/index.html": {
-"hash": "e523f3578b0717a6",
+"hash": "8a39e5e8b354ed05",
 "modified": "2026-12-13",
 "published": "2026-10-27"
 },
 "cities/springfield-mo/index.html": {
-"hash": "51947ec385b307ef",
+"hash": "bbc6854b7e80891d",
 "modified": "2026-12-13",
 "published": "2026-10-27"
 },
 "cities/st-louis-mo/index.html": {
-"hash": "e94418479c7fe6e2",
+"hash": "afb78e264ca6b405",
 "modified": "2026-12-13",
 "published": "2026-10-27"
 },
 "cities/sydney-australia/index.html": {
-"hash": "d774243c7ba9764f",
+"hash": "97c99aa80006b64d",
 "modified": "2026-12-13",
 "published": "2026-10-27"
 },
 "cities/tacoma-wa/index.html": {
-"hash": "eea8245fccf752b0",
+"hash": "0a6620287d9d96de",
 "modified": "2026-12-13",
 "published": "2026-10-27"
 },
 "cities/toronto-canada/index.html": {
-"hash": "cc49de771fccb148",
+"hash": "2e9d2475597d8146",
 "modified": "2026-12-13",
 "published": "2026-10-27"
 },
 "cities/tucson-az/index.html": {
-"hash": "bbeb8a4e09e321fc",
+"hash": "2ad4f7f151108095",
 "modified": "2026-12-13",
 "published": "2026-10-27"
 },
 "cities/tulsa-ok/index.html": {
-"hash": "ec4db6f1eecc9a68",
+"hash": "639b4334765550c2",
 "modified": "2026-12-13",
 "published": "2026-10-27"
 },
 "cities/victoria-canada/index.html": {
-"hash": "eee3418d96b5c1ff",
+"hash": "b8a8f4f047e27e5e",
 "modified": "2026-12-13",
 "published": "2026-10-27"
 },
 "cities/washington-dc/index.html": {
-"hash": "7c0b8f3ff12ba2ee",
+"hash": "0e1283c73616e6f8",
 "modified": "2026-12-13",
 "published": "2026-10-27"
 },
 "cities/wichita-ks/index.html": {
-"hash": "ac65f43a427a1b39",
+"hash": "271f271c31ec02fc",
 "modified": "2026-12-13",
 "published": "2026-10-27"
 },
+"death-row/arizona/index.html": {
+"hash": "01d498ed5f61f3f4",
+"modified": "2026-12-13",
+"published": "2026-12-13"
+},
+"death-row/arkansas/index.html": {
+"hash": "af88c2200c1085f9",
+"modified": "2026-12-13",
+"published": "2026-12-13"
+},
+"death-row/california/index.html": {
+"hash": "5cf07c6f3c549351",
+"modified": "2026-12-13",
+"published": "2026-12-13"
+},
+"death-row/connecticut/index.html": {
+"hash": "0c8006187b932491",
+"modified": "2026-12-13",
+"published": "2026-12-13"
+},
+"death-row/delaware/index.html": {
+"hash": "0eb681222a072042",
+"modified": "2026-12-13",
+"published": "2026-12-13"
+},
+"death-row/federal/index.html": {
+"hash": "04211454228f8eb1",
+"modified": "2026-12-13",
+"published": "2026-12-13"
+},
+"death-row/florida/index.html": {
+"hash": "4cde8a6422a1d18b",
+"modified": "2026-12-13",
+"published": "2026-12-13"
+},
+"death-row/georgia/index.html": {
+"hash": "0dc7a09911ab13be",
+"modified": "2026-12-13",
+"published": "2026-12-13"
+},
+"death-row/idaho/index.html": {
+"hash": "8135e9e9cc7707d0",
+"modified": "2026-12-13",
+"published": "2026-12-13"
+},
+"death-row/illinois/index.html": {
+"hash": "4556596185bf1ae3",
+"modified": "2026-12-13",
+"published": "2026-12-13"
+},
+"death-row/index.html": {
+"hash": "5ea50295ceaeebe8",
+"modified": "2026-12-13",
+"published": "2026-12-13"
+},
+"death-row/indiana/index.html": {
+"hash": "4b14ff78e390a68a",
+"modified": "2026-12-13",
+"published": "2026-12-13"
+},
+"death-row/kentucky/index.html": {
+"hash": "7df44e6bd0ec7241",
+"modified": "2026-12-13",
+"published": "2026-12-13"
+},
+"death-row/lists/died-on-death-row/index.html": {
+"hash": "a72c1020fb771f75",
+"modified": "2026-12-13",
+"published": "2026-12-13"
+},
+"death-row/lists/executed/index.html": {
+"hash": "dbf2a87543a7c1bb",
+"modified": "2026-12-13",
+"published": "2026-12-13"
+},
+"death-row/lists/index.html": {
+"hash": "23d717d576484100",
+"modified": "2026-12-13",
+"published": "2026-12-13"
+},
+"death-row/lists/on-death-row/index.html": {
+"hash": "1d10cf91a58a0e37",
+"modified": "2026-12-13",
+"published": "2026-12-13"
+},
+"death-row/lists/overturned-or-commuted/index.html": {
+"hash": "db490da3a9ec00f3",
+"modified": "2026-12-13",
+"published": "2026-12-13"
+},
+"death-row/lists/women/index.html": {
+"hash": "3a786a1059ef1757",
+"modified": "2026-12-13",
+"published": "2026-12-13"
+},
+"death-row/louisiana/index.html": {
+"hash": "609a2b60e5ef907a",
+"modified": "2026-12-13",
+"published": "2026-12-13"
+},
+"death-row/missouri/index.html": {
+"hash": "a355bde99eb86c74",
+"modified": "2026-12-13",
+"published": "2026-12-13"
+},
+"death-row/new-jersey/index.html": {
+"hash": "bf7165d33ae2a05c",
+"modified": "2026-12-13",
+"published": "2026-12-13"
+},
+"death-row/new-york/index.html": {
+"hash": "9307a9c9086b5ef3",
+"modified": "2026-12-13",
+"published": "2026-12-13"
+},
+"death-row/north-carolina/index.html": {
+"hash": "5703d2f974c20bf4",
+"modified": "2026-12-13",
+"published": "2026-12-13"
+},
+"death-row/ohio/index.html": {
+"hash": "4480c7905f4f4c4e",
+"modified": "2026-12-13",
+"published": "2026-12-13"
+},
+"death-row/oklahoma/index.html": {
+"hash": "eb55c1a2005be1df",
+"modified": "2026-12-13",
+"published": "2026-12-13"
+},
+"death-row/pennsylvania/index.html": {
+"hash": "3f26e76e12fa266c",
+"modified": "2026-12-13",
+"published": "2026-12-13"
+},
+"death-row/south-carolina/index.html": {
+"hash": "370992ac547fd055",
+"modified": "2026-12-13",
+"published": "2026-12-13"
+},
+"death-row/tennessee/index.html": {
+"hash": "de4f0d1036d37b7f",
+"modified": "2026-12-13",
+"published": "2026-12-13"
+},
+"death-row/texas/index.html": {
+"hash": "5092ec841a1c8aac",
+"modified": "2026-12-13",
+"published": "2026-12-13"
+},
+"death-row/utah/index.html": {
+"hash": "b875522fb2c3e3a2",
+"modified": "2026-12-13",
+"published": "2026-12-13"
+},
+"death-row/virginia/index.html": {
+"hash": "2206ba25071cb872",
+"modified": "2026-12-13",
+"published": "2026-12-13"
+},
+"death-row/washington/index.html": {
+"hash": "237ec0a3e3c215c6",
+"modified": "2026-12-13",
+"published": "2026-12-13"
+},
 "decades/1880s/index.html": {
-"hash": "f242f2cf377665f6",
+"hash": "ed7f239731583ce8",
 "modified": "2026-12-13",
 "published": "2026-09-29"
 },
 "decades/1890s/index.html": {
-"hash": "3a431bff76029d18",
+"hash": "10e3c47b77beece7",
 "modified": "2026-12-13",
 "published": "2026-09-29"
 },
 "decades/1900s/index.html": {
-"hash": "bf8cf855e54241d4",
+"hash": "94870cc7fe3e9672",
 "modified": "2026-12-13",
 "published": "2026-09-29"
 },
 "decades/1910s/index.html": {
-"hash": "1517bc05538e78ac",
+"hash": "3810b6a382339dba",
 "modified": "2026-12-13",
 "published": "2026-09-29"
 },
 "decades/1920s/index.html": {
-"hash": "5e253761f2cf0584",
+"hash": "9afbe065e8905bcf",
 "modified": "2026-12-13",
 "published": "2026-09-29"
 },
 "decades/1930s/index.html": {
-"hash": "738b81fe3e4c8c8d",
+"hash": "6f5df3ea667bf736",
 "modified": "2026-12-13",
 "published": "2026-09-29"
 },
 "decades/1940s/index.html": {
-"hash": "ee42dccaab76f13b",
+"hash": "3a9e51cb2197d091",
 "modified": "2026-12-13",
 "published": "2026-09-29"
 },
 "decades/1950s/index.html": {
-"hash": "6e7c55fa2fdbf4b4",
+"hash": "ce44a3097b8f8b16",
 "modified": "2026-12-13",
 "published": "2026-09-29"
 },
 "decades/1960s/index.html": {
-"hash": "aba03dda209a43d7",
+"hash": "8929d074a60c116d",
 "modified": "2026-12-13",
 "published": "2026-09-29"
 },
 "decades/1970s/index.html": {
-"hash": "67365e92099b4c97",
+"hash": "41bfb0421a05f0cc",
 "modified": "2026-12-13",
 "published": "2026-09-29"
 },
 "decades/1980s/index.html": {
-"hash": "5e3f5b9a1b2731e4",
+"hash": "63581d15c6b9af4d",
 "modified": "2026-12-13",
 "published": "2026-09-29"
 },
 "decades/1990s/index.html": {
-"hash": "556715bc367188fb",
+"hash": "a1cb7962cc86cb67",
 "modified": "2026-12-13",
 "published": "2026-09-29"
 },
 "decades/2000s/index.html": {
-"hash": "ee9ed3386ccaf10e",
+"hash": "dccfccc18f8f286b",
 "modified": "2026-12-13",
 "published": "2026-09-29"
 },
 "decades/2010s/index.html": {
-"hash": "651e71342a30c6dd",
+"hash": "31938835f16893c7",
 "modified": "2026-12-13",
 "published": "2026-09-29"
 },
 "decades/2020s/index.html": {
-"hash": "875583ab3e820e67",
+"hash": "26fdd758b019c998",
 "modified": "2026-12-13",
 "published": "2026-09-29"
 },
 "decades/index.html": {
-"hash": "67b44fe67a9a5de1",
+"hash": "37af79ab084b1c1a",
 "modified": "2026-12-13",
 "published": "2026-09-29"
 },
 "index.html": {
-"hash": "850b06787c32dfe6",
+"hash": "b6824c48f0a04b70",
 "modified": "2026-12-13",
 "published": "2026-03-04"
 },
 "map/index.html": {
-"hash": "d7c798a129896b17",
+"hash": "52ce55ae231742be",
 "modified": "2026-12-13",
 "published": "2026-10-27"
 },
 "missing-persons/alabama/index.html": {
-"hash": "a89f98dfe0e0046c",
+"hash": "dfdeef665ddb9513",
 "modified": "2026-12-13",
 "published": "2026-12-13"
 },
 "missing-persons/alaska/index.html": {
-"hash": "8f51942c328d65ab",
+"hash": "67309ba31536688e",
 "modified": "2026-12-13",
 "published": "2026-12-13"
 },
 "missing-persons/arizona/index.html": {
-"hash": "62786101c2940f82",
+"hash": "accc0c3e5e47f2ef",
 "modified": "2026-12-13",
 "published": "2026-12-13"
 },
 "missing-persons/california/index.html": {
-"hash": "d7758ff3c4746e2c",
+"hash": "94f532d2ff7ae1fb",
 "modified": "2026-12-13",
 "published": "2026-12-13"
 },
 "missing-persons/connecticut/index.html": {
-"hash": "cca7fd5b6dc5be5c",
+"hash": "8a4871c193e712d3",
 "modified": "2026-12-13",
 "published": "2026-12-13"
 },
 "missing-persons/district-of-columbia/index.html": {
-"hash": "90e0bfed6f46b7d5",
+"hash": "2d62f6ba74247b2a",
 "modified": "2026-12-13",
 "published": "2026-12-13"
 },
 "missing-persons/florida/index.html": {
-"hash": "52d945aafeac196a",
+"hash": "6417a7f032971de7",
 "modified": "2026-12-13",
 "published": "2026-12-13"
 },
 "missing-persons/georgia/index.html": {
-"hash": "989cac2d7ba50193",
+"hash": "129ebb4967b7ede7",
 "modified": "2026-12-13",
 "published": "2026-12-13"
 },
 "missing-persons/hawaii/index.html": {
-"hash": "f2ae8ac017e21370",
+"hash": "b3ee006294106f3d",
 "modified": "2026-12-13",
 "published": "2026-12-13"
 },
 "missing-persons/idaho/index.html": {
-"hash": "561ddaf8f523378e",
+"hash": "4ea7edf45f306b9f",
 "modified": "2026-12-13",
 "published": "2026-12-13"
 },
 "missing-persons/illinois/index.html": {
-"hash": "2f3d9af3a7ce47c1",
+"hash": "6f246afd0f6b55aa",
 "modified": "2026-12-13",
 "published": "2026-12-13"
 },
 "missing-persons/index.html": {
-"hash": "bcaa5452a62f9b75",
+"hash": "901985862c9bdf19",
 "modified": "2026-12-13",
 "published": "2026-12-13"
 },
 "missing-persons/indiana/index.html": {
-"hash": "3488cfc4d5d01578",
+"hash": "d6402d6c243390c2",
 "modified": "2026-12-13",
 "published": "2026-12-13"
 },
 "missing-persons/iowa/index.html": {
-"hash": "6387649cc3b5227e",
+"hash": "e8ff7b1db5e3b3c6",
 "modified": "2026-12-13",
 "published": "2026-12-13"
 },
 "missing-persons/kansas/index.html": {
-"hash": "86634d10cbdb18ad",
+"hash": "0c244cb942d1fa0b",
 "modified": "2026-12-13",
 "published": "2026-12-13"
 },
 "missing-persons/kentucky/index.html": {
-"hash": "6a88b528d7573edb",
+"hash": "a0f1855bb181d880",
 "modified": "2026-12-13",
 "published": "2026-12-13"
 },
 "missing-persons/lists/children/index.html": {
-"hash": "28dc0d23d3e22bd1",
+"hash": "a26f055d9d371536",
 "modified": "2026-12-13",
 "published": "2026-12-13"
 },
 "missing-persons/lists/college-students/index.html": {
-"hash": "60c062eff145f065",
+"hash": "635a687afc7cabf3",
 "modified": "2026-12-13",
 "published": "2026-12-13"
 },
 "missing-persons/lists/index.html": {
-"hash": "cadced36ca18bddc",
+"hash": "53e5301fdd2c5925",
 "modified": "2026-12-13",
 "published": "2026-12-13"
 },
 "missing-persons/lists/longest-missing/index.html": {
-"hash": "6ac6a5e6ac213676",
+"hash": "291cd38240fced72",
 "modified": "2026-12-13",
 "published": "2026-12-13"
 },
 "missing-persons/lists/outside-the-us/index.html": {
-"hash": "0e41ee50e47e65d7",
+"hash": "7d7b90fb2724a03f",
 "modified": "2026-12-13",
 "published": "2026-12-13"
 },
 "missing-persons/lists/solved/index.html": {
-"hash": "73663c8b3368fe17",
+"hash": "706623c6dffa35dd",
 "modified": "2026-12-13",
 "published": "2026-12-13"
 },
 "missing-persons/lists/unsolved/index.html": {
-"hash": "04be265b0364dca6",
+"hash": "b4de76a101fcab05",
 "modified": "2026-12-13",
 "published": "2026-12-13"
 },
 "missing-persons/lists/wilderness/index.html": {
-"hash": "62eac1eb1f7e89d8",
+"hash": "19c2da31d28efa4b",
 "modified": "2026-12-13",
 "published": "2026-12-13"
 },
 "missing-persons/maine/index.html": {
-"hash": "80e2b4ef4b137603",
+"hash": "b47a11351bda9fdb",
 "modified": "2026-12-13",
 "published": "2026-12-13"
 },
 "missing-persons/maryland/index.html": {
-"hash": "552e60667b7cf69a",
+"hash": "51d7243069679fdd",
 "modified": "2026-12-13",
 "published": "2026-12-13"
 },
 "missing-persons/massachusetts/index.html": {
-"hash": "9b44040fa83c2045",
+"hash": "c753bf84ef25f602",
 "modified": "2026-12-13",
 "published": "2026-12-13"
 },
 "missing-persons/michigan/index.html": {
-"hash": "33f531de21487497",
+"hash": "2f840dbeddce97a0",
 "modified": "2026-12-13",
 "published": "2026-12-13"
 },
 "missing-persons/minnesota/index.html": {
-"hash": "88421b5862deab17",
+"hash": "18c65f88b9ce6bfc",
 "modified": "2026-12-13",
 "published": "2026-12-13"
 },
 "missing-persons/mississippi/index.html": {
-"hash": "d148902a78c031eb",
+"hash": "51f7671934bb2d76",
 "modified": "2026-12-13",
 "published": "2026-12-13"
 },
 "missing-persons/missouri/index.html": {
-"hash": "8c234a680085e719",
+"hash": "1f253a08b9701316",
 "modified": "2026-12-13",
 "published": "2026-12-13"
 },
 "missing-persons/montana/index.html": {
-"hash": "e97ee9e6517c5c09",
+"hash": "084355868b47a0e7",
 "modified": "2026-12-13",
 "published": "2026-12-13"
 },
 "missing-persons/nebraska/index.html": {
-"hash": "05cfc40817892c53",
+"hash": "f31c442205de709f",
 "modified": "2026-12-13",
 "published": "2026-12-13"
 },
 "missing-persons/nevada/index.html": {
-"hash": "416d409546b3842f",
+"hash": "8d2cd0820bab24c6",
 "modified": "2026-12-13",
 "published": "2026-12-13"
 },
 "missing-persons/new-hampshire/index.html": {
-"hash": "827d34d04f0aad4f",
+"hash": "1285b82ef391c61a",
 "modified": "2026-12-13",
 "published": "2026-12-13"
 },
 "missing-persons/new-jersey/index.html": {
-"hash": "e366d7a53c85b6f7",
+"hash": "094bc9e05ce5b927",
 "modified": "2026-12-13",
 "published": "2026-12-13"
 },
 "missing-persons/new-mexico/index.html": {
-"hash": "e60cb0fde51b7729",
+"hash": "3c1fe8e7ebdb8310",
 "modified": "2026-12-13",
 "published": "2026-12-13"
 },
 "missing-persons/new-york/index.html": {
-"hash": "5ce51d3984d06585",
+"hash": "044bec9635049b49",
 "modified": "2026-12-13",
 "published": "2026-12-13"
 },
 "missing-persons/north-carolina/index.html": {
-"hash": "b39c6f5ab0f003e7",
+"hash": "aa87aba957dc229e",
 "modified": "2026-12-13",
 "published": "2026-12-13"
 },
 "missing-persons/north-dakota/index.html": {
-"hash": "83c6d4a795ee2b32",
+"hash": "4ab8a015cb46854e",
 "modified": "2026-12-13",
 "published": "2026-12-13"
 },
 "missing-persons/ohio/index.html": {
-"hash": "3d2d139a6cd57a3e",
+"hash": "a64b0a7d81658819",
 "modified": "2026-12-13",
 "published": "2026-12-13"
 },
 "missing-persons/oregon/index.html": {
-"hash": "3b513b33f5e95b10",
+"hash": "b2a0c5c2b42c3113",
 "modified": "2026-12-13",
 "published": "2026-12-13"
 },
 "missing-persons/pennsylvania/index.html": {
-"hash": "a51f91fcbff4032b",
+"hash": "d8ad5ac34fae6fa1",
 "modified": "2026-12-13",
 "published": "2026-12-13"
 },
 "missing-persons/south-carolina/index.html": {
-"hash": "8889a54dcd034a03",
+"hash": "a5f529f07e93f576",
 "modified": "2026-12-13",
 "published": "2026-12-13"
 },
 "missing-persons/south-dakota/index.html": {
-"hash": "77d59270383ded36",
+"hash": "25a1983b02f36a36",
 "modified": "2026-12-13",
 "published": "2026-12-13"
 },
 "missing-persons/tennessee/index.html": {
-"hash": "f9aa2c75c8b321f5",
+"hash": "36c186f8255e49b3",
 "modified": "2026-12-13",
 "published": "2026-12-13"
 },
 "missing-persons/texas/index.html": {
-"hash": "a2d8c5ce7d67b5f4",
+"hash": "da24d2c0c400ce60",
 "modified": "2026-12-13",
 "published": "2026-12-13"
 },
 "missing-persons/utah/index.html": {
-"hash": "5acc1bf06243ac8f",
+"hash": "a58160a009e271d9",
 "modified": "2026-12-13",
 "published": "2026-12-13"
 },
 "missing-persons/vermont/index.html": {
-"hash": "a9fea49b9b232234",
+"hash": "f2541f20f64b02d3",
 "modified": "2026-12-13",
 "published": "2026-12-13"
 },
 "missing-persons/virginia/index.html": {
-"hash": "8305e3f6459fa8d0",
+"hash": "56b1d86cd27f3c21",
 "modified": "2026-12-13",
 "published": "2026-12-13"
 },
 "missing-persons/washington/index.html": {
-"hash": "716ed6d5115b2f37",
+"hash": "18fa4eb906bb0fa6",
 "modified": "2026-12-13",
 "published": "2026-12-13"
 },
 "missing-persons/west-virginia/index.html": {
-"hash": "01200ebb81bd6bfa",
+"hash": "2153588b3db2346d",
 "modified": "2026-12-13",
 "published": "2026-12-13"
 },
 "missing-persons/wisconsin/index.html": {
-"hash": "41aa939e38091365",
+"hash": "4500c0dd20394f0c",
 "modified": "2026-12-13",
 "published": "2026-12-13"
 },
 "missing-persons/wyoming/index.html": {
-"hash": "404d2fa2e1d0ba49",
+"hash": "776041a368c3a704",
 "modified": "2026-12-13",
 "published": "2026-12-13"
 },
 "month/april/index.html": {
-"hash": "6ab6f5567de863bf",
+"hash": "c190e97711ea0582",
 "modified": "2026-12-13",
 "published": "2026-10-27"
 },
 "month/august/index.html": {
-"hash": "8c29f758d5a9cc88",
+"hash": "de06fee50aeeac09",
 "modified": "2026-12-13",
 "published": "2026-10-27"
 },
 "month/december/index.html": {
-"hash": "192cfceb561cc943",
+"hash": "862d6f4651fe5c93",
 "modified": "2026-12-13",
 "published": "2026-10-27"
 },
 "month/february/index.html": {
-"hash": "9fa1294c2b1a9e30",
+"hash": "db5196a5e981bca1",
 "modified": "2026-12-13",
 "published": "2026-10-27"
 },
 "month/index.html": {
-"hash": "2901d8cefa638af5",
+"hash": "2cb5f81a559cedac",
 "modified": "2026-12-13",
 "published": "2026-10-27"
 },
 "month/january/index.html": {
-"hash": "e1ad46b01a3e5b55",
+"hash": "91ddb06b9403ad72",
 "modified": "2026-12-13",
 "published": "2026-10-27"
 },
 "month/july/index.html": {
-"hash": "1e64e0e2f415fb8f",
+"hash": "8ce688d77da899b8",
 "modified": "2026-12-13",
 "published": "2026-10-27"
 },
 "month/june/index.html": {
-"hash": "b8cd29c73e71c86c",
+"hash": "c6c07e11ffb48a44",
 "modified": "2026-12-13",
 "published": "2026-10-27"
 },
 "month/march/index.html": {
-"hash": "ba59d7ba72aa760a",
+"hash": "cc0840a9a76a7ffa",
 "modified": "2026-12-13",
 "published": "2026-10-27"
 },
 "month/may/index.html": {
-"hash": "8c88b60c793bb32d",
+"hash": "4dba551776d52415",
 "modified": "2026-12-13",
 "published": "2026-10-27"
 },
 "month/november/index.html": {
-"hash": "21e930ea1b54425e",
+"hash": "933dd3a510130a9d",
 "modified": "2026-12-13",
 "published": "2026-10-27"
 },
 "month/october/index.html": {
-"hash": "d8377fee7310f419",
+"hash": "ad347e5bded9f780",
 "modified": "2026-12-13",
 "published": "2026-10-27"
 },
 "month/september/index.html": {
-"hash": "2a9e25a57f3084cf",
+"hash": "1fe7515add302944",
 "modified": "2026-12-13",
 "published": "2026-10-27"
 },
 "privacy/index.html": {
-"hash": "c4553a9c6ec59837",
+"hash": "4328657416e7a32a",
 "modified": "2026-12-13",
 "published": "2026-07-06"
 },
 "serial-killers/aileen-wuornos/index.html": {
-"hash": "ed9c4688ac77b12e",
+"hash": "ccbd7bc246a1dffa",
 "modified": "2026-12-13",
 "published": "2026-10-29"
 },
 "serial-killers/alabama/index.html": {
-"hash": "bee779edc640fa98",
+"hash": "50d7c96406aeac76",
 "modified": "2026-12-13",
 "published": "2026-10-28"
 },
 "serial-killers/alan-wade-wilmer/index.html": {
-"hash": "fc2854b9a4a7ebd6",
+"hash": "82bc6c3b1c3ac68d",
 "modified": "2026-12-13",
 "published": "2026-10-29"
 },
 "serial-killers/alaska/index.html": {
-"hash": "e4d25c9e070fa4f1",
+"hash": "540114823975dbc9",
 "modified": "2026-12-13",
 "published": "2026-10-28"
 },
 "serial-killers/albert-desalvo/index.html": {
-"hash": "09d9d59a94b859c1",
+"hash": "a1abe80e6978b4c6",
 "modified": "2026-12-13",
 "published": "2026-10-29"
 },
 "serial-killers/albert-fish/index.html": {
-"hash": "dba928fb9b965d39",
+"hash": "41d3defc86586214",
 "modified": "2026-12-13",
 "published": "2026-10-28"
 },
 "serial-killers/alfredo-prieto/index.html": {
-"hash": "7a5bec8286c26fa2",
+"hash": "1d4ee1fefaeb705a",
 "modified": "2026-12-13",
 "published": "2026-10-29"
 },
 "serial-killers/amy-archer-gilligan/index.html": {
-"hash": "a2e70ad73b584cc0",
+"hash": "2af33cca20a525b6",
 "modified": "2026-12-13",
 "published": "2026-10-29"
 },
 "serial-killers/angel-resendiz/index.html": {
-"hash": "0afd5689dc232293",
+"hash": "7163bd9056fda6c6",
 "modified": "2026-12-13",
 "published": "2026-10-28"
 },
 "serial-killers/anthony-sowell/index.html": {
-"hash": "86c740be1aa2ab4b",
+"hash": "3faef48d58a582fb",
 "modified": "2026-12-13",
 "published": "2026-10-28"
 },
 "serial-killers/arizona/index.html": {
-"hash": "59cb974ca6875c00",
+"hash": "1ed0c1d84c2279c5",
 "modified": "2026-12-13",
 "published": "2026-10-28"
 },
 "serial-killers/arkansas/index.html": {
-"hash": "57782276cac604ae",
+"hash": "1489fa2f517699ce",
 "modified": "2026-12-13",
 "published": "2026-10-28"
 },
 "serial-killers/arthur-gary-bishop/index.html": {
-"hash": "a351b2c5a217c14f",
+"hash": "512913675f9c7e90",
 "modified": "2026-12-13",
 "published": "2026-10-29"
 },
 "serial-killers/arthur-shawcross/index.html": {
-"hash": "272b35d7c1c8818a",
+"hash": "8243755109597b27",
 "modified": "2026-12-13",
 "published": "2026-10-29"
 },
 "serial-killers/axeman-of-new-orleans/index.html": {
-"hash": "718e1b798a2e9d04",
+"hash": "aed69d7d372e5d1f",
 "modified": "2026-12-13",
 "published": "2026-10-29"
 },
 "serial-killers/belle-gunness/index.html": {
-"hash": "33f7cf9489348b7f",
+"hash": "cf3a1f8b843da2c5",
 "modified": "2026-12-13",
 "published": "2026-10-29"
 },
 "serial-killers/bobby-joe-long/index.html": {
-"hash": "07bf75f29b060fa2",
+"hash": "bd7c6cbce23c87c4",
 "modified": "2026-12-13",
 "published": "2026-10-28"
 },
 "serial-killers/california/index.html": {
-"hash": "8478b5b7efe59a77",
+"hash": "5cd34dcaec4ab6a1",
 "modified": "2026-12-13",
 "published": "2026-10-28"
 },
 "serial-killers/carl-panzram/index.html": {
-"hash": "2c72ffb08a9b33c5",
+"hash": "b955326b786be749",
 "modified": "2026-12-13",
 "published": "2026-10-28"
 },
 "serial-killers/carlton-gary/index.html": {
-"hash": "a8d51fcdf67308fa",
+"hash": "920b88c853f175b0",
 "modified": "2026-12-13",
 "published": "2026-10-29"
 },
 "serial-killers/charles-cullen/index.html": {
-"hash": "f57cd27d597d61b7",
+"hash": "1f2b314ee16c457d",
 "modified": "2026-12-13",
 "published": "2026-10-28"
 },
 "serial-killers/charles-ng/index.html": {
-"hash": "01c7f7040b26b6d6",
+"hash": "00fd8d5ce689ea63",
 "modified": "2026-12-13",
 "published": "2026-10-29"
 },
 "serial-killers/christopher-wilder/index.html": {
-"hash": "bef56f67a1e4e5ab",
+"hash": "8b9afb4b5a7d7185",
 "modified": "2026-12-13",
 "published": "2026-10-28"
 },
 "serial-killers/cleveland-torso-murderer/index.html": {
-"hash": "619c19ef86f6ca02",
+"hash": "4b425b28471c8f10",
 "modified": "2026-12-13",
 "published": "2026-10-29"
 },
 "serial-killers/colorado/index.html": {
-"hash": "80fe2b4057264aad",
+"hash": "a823cf007e686407",
 "modified": "2026-12-13",
 "published": "2026-10-28"
 },
 "serial-killers/connecticut-river-valley-killer/index.html": {
-"hash": "091f9fe61e87029d",
+"hash": "e39dc0460c5bed98",
 "modified": "2026-12-13",
 "published": "2026-10-29"
 },
 "serial-killers/connecticut/index.html": {
-"hash": "1c5bb38a4a8014cf",
+"hash": "9c36de6b561c896d",
 "modified": "2026-12-13",
 "published": "2026-10-28"
 },
 "serial-killers/coral-eugene-watts/index.html": {
-"hash": "ed3648c12ccdd68c",
+"hash": "b5fd0938f395e32c",
 "modified": "2026-12-13",
 "published": "2026-10-28"
 },
 "serial-killers/danny-rolling/index.html": {
-"hash": "7dfb51234e987e48",
+"hash": "e51cce2fce93e726",
 "modified": "2026-12-13",
 "published": "2026-10-28"
 },
 "serial-killers/david-berkowitz/index.html": {
-"hash": "166fd80300a7637f",
+"hash": "3d6844627fd256c2",
 "modified": "2026-12-13",
 "published": "2026-10-29"
 },
 "serial-killers/dean-corll/index.html": {
-"hash": "7ac558af8fe9a853",
+"hash": "3489895dc57e4e91",
 "modified": "2026-12-13",
 "published": "2026-10-28"
 },
 "serial-killers/delaware/index.html": {
-"hash": "e20658b471dd3d87",
+"hash": "a427ca8b9371c7f8",
 "modified": "2026-12-13",
 "published": "2026-10-28"
 },
 "serial-killers/dennis-rader/index.html": {
-"hash": "987931f1bbd8000d",
+"hash": "1e11d396c13219d4",
 "modified": "2026-12-13",
 "published": "2026-10-29"
 },
 "serial-killers/derrick-todd-lee/index.html": {
-"hash": "a6957cc134be1310",
+"hash": "aa98cc2f877f4baf",
 "modified": "2026-12-13",
 "published": "2026-10-29"
 },
 "serial-killers/district-of-columbia/index.html": {
-"hash": "5ba395efd0067a5f",
+"hash": "8fe1ac6cef0902a5",
 "modified": "2026-12-13",
 "published": "2026-10-28"
 },
 "serial-killers/donald-gaskins/index.html": {
-"hash": "6a446eb44d0e95c1",
+"hash": "140e70bad7e893a2",
 "modified": "2026-12-13",
 "published": "2026-10-29"
 },
 "serial-killers/donald-harvey/index.html": {
-"hash": "f49f4792ee7e5129",
+"hash": "9279b68dabbf5e6a",
 "modified": "2026-12-13",
 "published": "2026-10-28"
 },
 "serial-killers/dorothea-puente/index.html": {
-"hash": "3c982f7fd2673740",
+"hash": "e762bfc9dcb5ed0c",
 "modified": "2026-12-13",
 "published": "2026-10-29"
 },
 "serial-killers/eastbound-strangler/index.html": {
-"hash": "ea6856573bee3911",
+"hash": "032f87c3eb82d6b3",
 "modified": "2026-12-13",
 "published": "2026-10-29"
 },
 "serial-killers/edmund-kemper/index.html": {
-"hash": "f86a27ed3a730005",
+"hash": "3075249a554f94df",
 "modified": "2026-12-13",
 "published": "2026-10-28"
 },
 "serial-killers/edward-wayne-edwards/index.html": {
-"hash": "43302bbf8b8c1160",
+"hash": "f48b9c304f967e19",
 "modified": "2026-12-13",
 "published": "2026-10-29"
 },
 "serial-killers/florida/index.html": {
-"hash": "b821f559fbae224a",
+"hash": "6a3f4133107f073f",
 "modified": "2026-12-13",
 "published": "2026-10-28"
 },
 "serial-killers/freeway-phantom/index.html": {
-"hash": "a25393dbf998718e",
+"hash": "be5096bd0459be21",
 "modified": "2026-12-13",
 "published": "2026-10-29"
 },
 "serial-killers/gary-heidnik/index.html": {
-"hash": "6c137813cf596568",
+"hash": "f0d6cc0e08681592",
 "modified": "2026-12-13",
 "published": "2026-10-28"
 },
 "serial-killers/gary-michael-hilton/index.html": {
-"hash": "e336b2e9ec7180d5",
+"hash": "a9e4967cc8f033a5",
 "modified": "2026-12-13",
 "published": "2026-10-29"
 },
 "serial-killers/gary-ridgway/index.html": {
-"hash": "e3d165e6ded6d1f1",
+"hash": "7d55861508d9de42",
 "modified": "2026-12-13",
 "published": "2026-10-28"
 },
 "serial-killers/gary-schaefer/index.html": {
-"hash": "6eb4a7bbfb4928f1",
+"hash": "022171f6faee252e",
 "modified": "2026-12-13",
 "published": "2026-10-29"
 },
 "serial-killers/genene-jones/index.html": {
-"hash": "944f9d978d5c3a52",
+"hash": "9e22c7841dc2b565",
 "modified": "2026-12-13",
 "published": "2026-10-29"
 },
 "serial-killers/georgia/index.html": {
-"hash": "b99e1e0ccbb158b6",
+"hash": "b417c41f11f74f01",
 "modified": "2026-12-13",
 "published": "2026-10-28"
 },
 "serial-killers/gerald-stano/index.html": {
-"hash": "4aca8f24b40c9744",
+"hash": "53af64ac0e205d3d",
 "modified": "2026-12-13",
 "published": "2026-10-29"
 },
 "serial-killers/h-h-holmes/index.html": {
-"hash": "699834f1d0bfa158",
+"hash": "1fc1800a5705a78f",
 "modified": "2026-12-13",
 "published": "2026-10-28"
 },
 "serial-killers/hawaii/index.html": {
-"hash": "6880575c6be1f7f9",
+"hash": "295dbc5dc4404956",
 "modified": "2026-12-13",
 "published": "2026-10-28"
 },
 "serial-killers/henry-lee-lucas/index.html": {
-"hash": "4420a476fef2b127",
+"hash": "bc088d08d496c2af",
 "modified": "2026-12-13",
 "published": "2026-10-28"
 },
 "serial-killers/henry-louis-wallace/index.html": {
-"hash": "bb147845ecd39803",
+"hash": "11183e84ca4b01cb",
 "modified": "2026-12-13",
 "published": "2026-10-29"
 },
 "serial-killers/herb-baumeister/index.html": {
-"hash": "f10176080f775c01",
+"hash": "f76ab75dc3a17cbe",
 "modified": "2026-12-13",
 "published": "2026-10-28"
 },
 "serial-killers/herbert-mullin/index.html": {
-"hash": "abe7aaa7838a98bd",
+"hash": "bf02fce7c2cb3f94",
 "modified": "2026-12-13",
 "published": "2026-10-29"
 },
 "serial-killers/honolulu-strangler/index.html": {
-"hash": "2b2ad11af57b3cf3",
+"hash": "ff31e1000f5edbb7",
 "modified": "2026-12-13",
 "published": "2026-10-29"
 },
 "serial-killers/how-many-are-active-in-the-us/index.html": {
-"hash": "703d9dbe233647ef",
+"hash": "1b0d67c30232c2de",
 "modified": "2026-12-13",
 "published": "2026-10-28"
 },
 "serial-killers/i-70-killer/index.html": {
-"hash": "d7c2f43fb39a95ae",
+"hash": "3070c165934e59dc",
 "modified": "2026-12-13",
 "published": "2026-10-29"
 },
 "serial-killers/idaho/index.html": {
-"hash": "3f14895cd038bf71",
+"hash": "2a1269377d7643f0",
 "modified": "2026-12-13",
 "published": "2026-10-28"
 },
 "serial-killers/illinois/index.html": {
-"hash": "3108341af7acd997",
+"hash": "523ffa0f7d555702",
 "modified": "2026-12-13",
 "published": "2026-10-28"
 },
 "serial-killers/index.html": {
-"hash": "9a4a27d09249ac9b",
+"hash": "ebd98329041e13c3",
 "modified": "2026-12-13",
 "published": "2026-10-28"
 },
 "serial-killers/indiana/index.html": {
-"hash": "e32ded8e1635f2ce",
+"hash": "dc3fdbb7c0002b3b",
 "modified": "2026-12-13",
 "published": "2026-10-28"
 },
 "serial-killers/iowa/index.html": {
-"hash": "ed3f19540b2877cc",
+"hash": "f666d2ed996db606",
 "modified": "2026-12-13",
 "published": "2026-10-28"
 },
 "serial-killers/israel-keyes/index.html": {
-"hash": "a4cb59294898d6f2",
+"hash": "b809cf7f98804c33",
 "modified": "2026-12-13",
 "published": "2026-10-28"
 },
 "serial-killers/jane-toppan/index.html": {
-"hash": "fd3377e3ab39bffa",
+"hash": "8b8349ce69ab8bca",
 "modified": "2026-12-13",
 "published": "2026-10-29"
 },
 "serial-killers/jeffrey-dahmer/index.html": {
-"hash": "ba0f14cdffa1e6a4",
+"hash": "0057b8496f992caa",
 "modified": "2026-12-13",
 "published": "2026-10-28"
 },
 "serial-killers/jerry-brudos/index.html": {
-"hash": "93c50c31d28519b5",
+"hash": "4a66ad531a7b8c8f",
 "modified": "2026-12-13",
 "published": "2026-10-28"
 },
 "serial-killers/joel-rifkin/index.html": {
-"hash": "aa4811e740a712f5",
+"hash": "d45049a4429fea72",
 "modified": "2026-12-13",
 "published": "2026-10-28"
 },
 "serial-killers/john-wayne-gacy/index.html": {
-"hash": "7a91d5c446510388",
+"hash": "6bc49eb256d438be",
 "modified": "2026-12-13",
 "published": "2026-10-28"
 },
 "serial-killers/joseph-deangelo/index.html": {
-"hash": "3b6bc6e9348482c2",
+"hash": "98b1d915b60e130f",
 "modified": "2026-12-13",
 "published": "2026-10-28"
 },
 "serial-killers/joseph-paul-franklin/index.html": {
-"hash": "6272c6e63d42db7b",
+"hash": "39dc32ce6c96ab5f",
 "modified": "2026-12-13",
 "published": "2026-10-29"
 },
 "serial-killers/joshua-wade/index.html": {
-"hash": "fb7bdf9f890d174e",
+"hash": "a961ff644430dbde",
 "modified": "2026-12-13",
 "published": "2026-10-29"
 },
 "serial-killers/juan-corona/index.html": {
-"hash": "2f91486cee6e3705",
+"hash": "57ddd2b9db3faf2b",
 "modified": "2026-12-13",
 "published": "2026-10-29"
 },
 "serial-killers/judy-buenoano/index.html": {
-"hash": "18630695443b34ab",
+"hash": "e0fd30f86282da6d",
 "modified": "2026-12-13",
 "published": "2026-10-29"
 },
 "serial-killers/kansas/index.html": {
-"hash": "295b8de6a4bad257",
+"hash": "e92a5bdf21ea2bce",
 "modified": "2026-12-13",
 "published": "2026-10-28"
 },
 "serial-killers/keith-jesperson/index.html": {
-"hash": "be609f9c9619944d",
+"hash": "24815b68ce4a9ec3",
 "modified": "2026-12-13",
 "published": "2026-10-29"
 },
 "serial-killers/kenneth-bianchi/index.html": {
-"hash": "f18df8702666d3c1",
+"hash": "c38a979b8bfab016",
 "modified": "2026-12-13",
 "published": "2026-10-28"
 },
 "serial-killers/kenneth-mcduff/index.html": {
-"hash": "baf79ea4dc49dc59",
+"hash": "64ca82f6d60329ec",
 "modified": "2026-12-13",
 "published": "2026-10-28"
 },
 "serial-killers/kentucky/index.html": {
-"hash": "775b21f1d4c48bb7",
+"hash": "02a57c9712d00294",
 "modified": "2026-12-13",
 "published": "2026-10-28"
 },
 "serial-killers/khalil-wheeler-weaver/index.html": {
-"hash": "3ce722f992ac0ec3",
+"hash": "dae3b7684131d19c",
 "modified": "2026-12-13",
 "published": "2026-10-29"
 },
 "serial-killers/kristen-gilbert/index.html": {
-"hash": "b0792e3a1f0af11b",
+"hash": "3a153f00e8297ab9",
 "modified": "2026-12-13",
 "published": "2026-10-29"
 },
 "serial-killers/larry-eyler/index.html": {
-"hash": "cf3182aa68bfe03f",
+"hash": "437c28a0c8e3d726",
 "modified": "2026-12-13",
 "published": "2026-10-28"
 },
 "serial-killers/lawrence-bittaker/index.html": {
-"hash": "6f0fdaf71ec588d6",
+"hash": "2e1ca7ca3951e9fa",
 "modified": "2026-12-13",
 "published": "2026-10-28"
 },
 "serial-killers/lists/died-in-prison/index.html": {
-"hash": "a4483fc74ac290d5",
+"hash": "d39334608796cc9a",
 "modified": "2026-12-13",
 "published": "2026-10-28"
 },
 "serial-killers/lists/executed/index.html": {
-"hash": "d61736c438f6f71d",
+"hash": "ed3d2f20fba4058e",
 "modified": "2026-12-13",
 "published": "2026-10-28"
 },
 "serial-killers/lists/famous/index.html": {
-"hash": "2e19475f383b75da",
+"hash": "10adad803cc3de61",
 "modified": "2026-12-13",
 "published": "2026-10-28"
 },
 "serial-killers/lists/female/index.html": {
-"hash": "cf48e0276d443a62",
+"hash": "9c25c5bf6aa91f9d",
 "modified": "2026-12-13",
 "published": "2026-10-28"
 },
 "serial-killers/lists/index.html": {
-"hash": "b124a51088cdc45c",
+"hash": "14c04acb8f1ca8e6",
 "modified": "2026-12-13",
 "published": "2026-10-28"
 },
 "serial-killers/lists/most-victims/index.html": {
-"hash": "3513863f1fd38ac0",
+"hash": "cf8c04cfd2983b9c",
 "modified": "2026-12-13",
 "published": "2026-10-28"
 },
 "serial-killers/lists/never-caught/index.html": {
-"hash": "c58d61d136a6c5b1",
+"hash": "e1b6b6b5c5c22928",
 "modified": "2026-12-13",
 "published": "2026-10-28"
 },
 "serial-killers/lists/still-alive/index.html": {
-"hash": "f5b5fd7fb5f5a9f9",
+"hash": "01715d50d461a473",
 "modified": "2026-12-13",
 "published": "2026-10-28"
 },
 "serial-killers/lonnie-franklin/index.html": {
-"hash": "ced30d869ba724be",
+"hash": "66acbcc883bf7ca7",
 "modified": "2026-12-13",
 "published": "2026-10-28"
 },
 "serial-killers/lorenzo-gilyard/index.html": {
-"hash": "730763a634e53049",
+"hash": "b02dd35a5257ae34",
 "modified": "2026-12-13",
 "published": "2026-10-29"
 },
 "serial-killers/louisiana/index.html": {
-"hash": "196cdbe6a621280a",
+"hash": "226e21160768845e",
 "modified": "2026-12-13",
 "published": "2026-10-28"
 },
 "serial-killers/maine/index.html": {
-"hash": "072f15117461a52a",
+"hash": "129b13d41505ab71",
 "modified": "2026-12-13",
 "published": "2026-10-28"
 },
 "serial-killers/marybeth-tinning/index.html": {
-"hash": "d1f657adb86e40aa",
+"hash": "6b8aaf65aa1c881d",
 "modified": "2026-12-13",
 "published": "2026-10-29"
 },
 "serial-killers/maryland/index.html": {
-"hash": "ce19de1dcf9a72ee",
+"hash": "7790a6179e36d4f6",
 "modified": "2026-12-13",
 "published": "2026-10-28"
 },
 "serial-killers/massachusetts/index.html": {
-"hash": "a0b57d9419447c22",
+"hash": "b9992d2245f01cef",
 "modified": "2026-12-13",
 "published": "2026-10-28"
 },
 "serial-killers/michigan/index.html": {
-"hash": "6e3aa258ac255c66",
+"hash": "77cb69bb8da1f953",
 "modified": "2026-12-13",
 "published": "2026-10-28"
 },
 "serial-killers/minnesota/index.html": {
-"hash": "159ff3e135c0dd44",
+"hash": "8fbeb557d0db41d4",
 "modified": "2026-12-13",
 "published": "2026-10-28"
 },
 "serial-killers/mississippi/index.html": {
-"hash": "48cb14df80e2018f",
+"hash": "099f1105ad7eb430",
 "modified": "2026-12-13",
 "published": "2026-10-28"
 },
 "serial-killers/missouri/index.html": {
-"hash": "7ca0dceb1418f910",
+"hash": "42e2ab0244a1e992",
 "modified": "2026-12-13",
 "published": "2026-10-28"
 },
 "serial-killers/montana/index.html": {
-"hash": "72e15e1bb222b8e9",
+"hash": "10b58dd7eca4f972",
 "modified": "2026-12-13",
 "published": "2026-10-28"
 },
 "serial-killers/nannie-doss/index.html": {
-"hash": "be8848921f4ebf6b",
+"hash": "3f3261867449349a",
 "modified": "2026-12-13",
 "published": "2026-10-28"
 },
 "serial-killers/nebraska/index.html": {
-"hash": "09b1acec174bfcef",
+"hash": "f8f7b803eed8545c",
 "modified": "2026-12-13",
 "published": "2026-10-28"
 },
 "serial-killers/nevada/index.html": {
-"hash": "895b3916d2f557c8",
+"hash": "8caf765ac181c406",
 "modified": "2026-12-13",
 "published": "2026-10-28"
 },
 "serial-killers/new-bedford-highway-killer/index.html": {
-"hash": "73f04dc131f1201a",
+"hash": "127ec9ea0be84bd4",
 "modified": "2026-12-13",
 "published": "2026-10-29"
 },
 "serial-killers/new-hampshire/index.html": {
-"hash": "b4368e025f0ee104",
+"hash": "983b142b1b6bad92",
 "modified": "2026-12-13",
 "published": "2026-10-28"
 },
 "serial-killers/new-jersey/index.html": {
-"hash": "513e87cc1694f47e",
+"hash": "ca6d6ff8d6b84c0e",
 "modified": "2026-12-13",
 "published": "2026-10-28"
 },
 "serial-killers/new-mexico/index.html": {
-"hash": "55ea680044bf9ead",
+"hash": "46a080d27a55a030",
 "modified": "2026-12-13",
 "published": "2026-10-28"
 },
 "serial-killers/new-york/index.html": {
-"hash": "9997fadb8fa031d2",
+"hash": "f73eb2b41a06c977",
 "modified": "2026-12-13",
 "published": "2026-10-28"
 },
 "serial-killers/north-carolina/index.html": {
-"hash": "d2a6dd6e03483953",
+"hash": "de610309c3eee255",
 "modified": "2026-12-13",
 "published": "2026-10-28"
 },
 "serial-killers/north-dakota/index.html": {
-"hash": "510533d0d8840f29",
+"hash": "4f8538f5fbb6ccfb",
 "modified": "2026-12-13",
 "published": "2026-10-28"
 },
 "serial-killers/oakland-county-child-killer/index.html": {
-"hash": "02ef64fd73ae68c8",
+"hash": "7fdf3a176673706c",
 "modified": "2026-12-13",
 "published": "2026-10-29"
 },
 "serial-killers/ohio/index.html": {
-"hash": "a9d7e56c80426a58",
+"hash": "db53116ca25b04c3",
 "modified": "2026-12-13",
 "published": "2026-10-28"
 },
 "serial-killers/oklahoma/index.html": {
-"hash": "c24517f9c04ada1b",
+"hash": "6412e1714ebb58d9",
 "modified": "2026-12-13",
 "published": "2026-10-28"
 },
 "serial-killers/oregon/index.html": {
-"hash": "c6addd9ecd761630",
+"hash": "06199971c54d225c",
 "modified": "2026-12-13",
 "published": "2026-10-28"
 },
 "serial-killers/ottis-toole/index.html": {
-"hash": "2f19a5e78c1340aa",
+"hash": "7af3c14707b9c0f7",
 "modified": "2026-12-13",
 "published": "2026-10-28"
 },
 "serial-killers/paul-dennis-reid/index.html": {
-"hash": "b56ebbc6ffa6264e",
+"hash": "a95ce817a6f19295",
 "modified": "2026-12-13",
 "published": "2026-10-29"
 },
 "serial-killers/paul-john-knowles/index.html": {
-"hash": "161c2072510d5ba0",
+"hash": "48538aa71e977ee9",
 "modified": "2026-12-13",
 "published": "2026-10-29"
 },
 "serial-killers/pennsylvania/index.html": {
-"hash": "156cb9f6b1b3e08e",
+"hash": "2273edd48b0a5409",
 "modified": "2026-12-13",
 "published": "2026-10-28"
 },
 "serial-killers/randy-kraft/index.html": {
-"hash": "6c1e4fd94afb8a80",
+"hash": "6bf0c361140c3094",
 "modified": "2026-12-13",
 "published": "2026-10-28"
 },
 "serial-killers/rex-heuermann/index.html": {
-"hash": "0839e3735149e8fd",
+"hash": "70dd9a3cf142829e",
 "modified": "2026-12-13",
 "published": "2026-10-29"
 },
 "serial-killers/rhode-island/index.html": {
-"hash": "0e1c34854a4229d5",
+"hash": "d39ec244a3c51de9",
 "modified": "2026-12-13",
 "published": "2026-10-28"
 },
 "serial-killers/richard-chase/index.html": {
-"hash": "1049d75fb4309887",
+"hash": "c74d17055a65defa",
 "modified": "2026-12-13",
 "published": "2026-10-29"
 },
 "serial-killers/richard-cottingham/index.html": {
-"hash": "617857c8eb7c0af8",
+"hash": "a574fea47c017d99",
 "modified": "2026-12-13",
 "published": "2026-10-28"
 },
 "serial-killers/richard-ramirez/index.html": {
-"hash": "a70759ec915273fd",
+"hash": "8027a77f7c775058",
 "modified": "2026-12-13",
 "published": "2026-10-28"
 },
 "serial-killers/robert-ben-rhoades/index.html": {
-"hash": "48f87f7e2c908ba1",
+"hash": "fffca621a8c4fffd",
 "modified": "2026-12-13",
 "published": "2026-10-29"
 },
 "serial-killers/robert-berdella/index.html": {
-"hash": "d76bcc31590ac113",
+"hash": "32c8520c791c70a5",
 "modified": "2026-12-13",
 "published": "2026-10-28"
 },
 "serial-killers/robert-charles-browne/index.html": {
-"hash": "9430c3299b104cfb",
+"hash": "31c272bda69996a8",
 "modified": "2026-12-13",
 "published": "2026-10-29"
 },
 "serial-killers/robert-foley/index.html": {
-"hash": "6fbfcc4803f98be1",
+"hash": "dd9574ef083c8846",
 "modified": "2026-12-13",
 "published": "2026-10-29"
 },
 "serial-killers/robert-hansen/index.html": {
-"hash": "580737dd8bf3172c",
+"hash": "5032d2d2adeae3ae",
 "modified": "2026-12-13",
 "published": "2026-10-29"
 },
 "serial-killers/robert-yates/index.html": {
-"hash": "87bf90940aec51a7",
+"hash": "fc9de7d4f3fa3efe",
 "modified": "2026-12-13",
 "published": "2026-10-29"
 },
 "serial-killers/rodney-alcala/index.html": {
-"hash": "a29b9a0f3b708762",
+"hash": "ca8341526ab83eb9",
 "modified": "2026-12-13",
 "published": "2026-10-28"
 },
 "serial-killers/roger-kibbe/index.html": {
-"hash": "4fff87a8625e0641",
+"hash": "9abdf6a0bd112f1a",
 "modified": "2026-12-13",
 "published": "2026-10-29"
 },
 "serial-killers/samuel-little/index.html": {
-"hash": "f3ae7f19204f03ef",
+"hash": "d7db9b2fa127ddb0",
 "modified": "2026-12-13",
 "published": "2026-10-29"
 },
 "serial-killers/scott-kimball/index.html": {
-"hash": "e7633ce71d427c87",
+"hash": "0e59afe2000c2f79",
 "modified": "2026-12-13",
 "published": "2026-10-29"
 },
 "serial-killers/shawn-grate/index.html": {
-"hash": "00afe79e948dc96a",
+"hash": "bb7cad15f7c7683b",
 "modified": "2026-12-13",
 "published": "2026-10-28"
 },
 "serial-killers/shelly-knotek/index.html": {
-"hash": "0a65f040bb620ef6",
+"hash": "31579f99dce4d477",
 "modified": "2026-12-13",
 "published": "2026-10-28"
 },
 "serial-killers/south-carolina/index.html": {
-"hash": "3588dc10511f0342",
+"hash": "aeef74e1c14992fd",
 "modified": "2026-12-13",
 "published": "2026-10-28"
 },
 "serial-killers/south-dakota/index.html": {
-"hash": "2340005c3f6a09c2",
+"hash": "fdbd30d55cc06972",
 "modified": "2026-12-13",
 "published": "2026-10-28"
 },
 "serial-killers/statistics/index.html": {
-"hash": "5324dc838345b95e",
+"hash": "d33a27f1155fecb6",
 "modified": "2026-12-13",
 "published": "2026-10-28"
 },
 "serial-killers/ted-bundy/index.html": {
-"hash": "36051ed0ea8d5bef",
+"hash": "1962b18bc28206ff",
 "modified": "2026-12-13",
 "published": "2026-10-28"
 },
 "serial-killers/tennessee/index.html": {
-"hash": "82491c27885d8b03",
+"hash": "d50efbb306022b2c",
 "modified": "2026-12-13",
 "published": "2026-10-28"
 },
 "serial-killers/texarkana-phantom/index.html": {
-"hash": "eb9d875130263d22",
+"hash": "2455b22782299200",
 "modified": "2026-12-13",
 "published": "2026-10-29"
 },
 "serial-killers/texas/index.html": {
-"hash": "fe93c6f5ae3f55bc",
+"hash": "f26f545007b40981",
 "modified": "2026-12-13",
 "published": "2026-10-28"
 },
 "serial-killers/timeline/index.html": {
-"hash": "105706054e94034e",
+"hash": "2f6fb9f0120d91c5",
 "modified": "2026-12-13",
 "published": "2026-10-28"
 },
 "serial-killers/timothy-spencer/index.html": {
-"hash": "2fbee42d7811f4b7",
+"hash": "a8ba4492b5b16f1a",
 "modified": "2026-12-13",
 "published": "2026-10-29"
 },
 "serial-killers/todd-kohlhepp/index.html": {
-"hash": "126d9fe95ae7a70a",
+"hash": "b21916a1724ee9e6",
 "modified": "2026-12-13",
 "published": "2026-10-28"
 },
 "serial-killers/tommy-lynn-sells/index.html": {
-"hash": "750d6ce457f87aea",
+"hash": "627cc449a0e158fe",
 "modified": "2026-12-13",
 "published": "2026-10-29"
 },
 "serial-killers/utah/index.html": {
-"hash": "3bc7999cee6b5fb9",
+"hash": "7d8a4e49ce695c74",
 "modified": "2026-12-13",
 "published": "2026-10-28"
 },
 "serial-killers/velma-barfield/index.html": {
-"hash": "947d8b7d38024036",
+"hash": "7ab0308ba4b2615e",
 "modified": "2026-12-13",
 "published": "2026-10-29"
 },
 "serial-killers/vermont/index.html": {
-"hash": "48d1185c9e2fa752",
+"hash": "03450811737b923e",
 "modified": "2026-12-13",
 "published": "2026-10-28"
 },
 "serial-killers/virginia/index.html": {
-"hash": "79613a6ae663f199",
+"hash": "407e03a1f12f2eb1",
 "modified": "2026-12-13",
 "published": "2026-10-28"
 },
 "serial-killers/walter-ellis/index.html": {
-"hash": "4a29494ef0df16df",
+"hash": "25fb8e60b174da69",
 "modified": "2026-12-13",
 "published": "2026-10-29"
 },
 "serial-killers/waneta-hoyt/index.html": {
-"hash": "bbd1ef448ef81839",
+"hash": "0258e29b413736a1",
 "modified": "2026-12-13",
 "published": "2026-10-29"
 },
 "serial-killers/washington/index.html": {
-"hash": "f709ec92bb18408f",
+"hash": "97c104ef1572bc2b",
 "modified": "2026-12-13",
 "published": "2026-10-28"
 },
 "serial-killers/wayne-nance/index.html": {
-"hash": "07d3941a8442b12e",
+"hash": "36314dd26fec4699",
 "modified": "2026-12-13",
 "published": "2026-10-29"
 },
 "serial-killers/wayne-williams/index.html": {
-"hash": "d294b7ed5c29890d",
+"hash": "8e204100f1d9cd02",
 "modified": "2026-12-13",
 "published": "2026-10-29"
 },
 "serial-killers/west-mesa-bone-collector/index.html": {
-"hash": "036ac5f0fe1bce46",
+"hash": "7fda1ccfee4acaf2",
 "modified": "2026-12-13",
 "published": "2026-10-29"
 },
 "serial-killers/west-virginia/index.html": {
-"hash": "d0ae5dcc4f30077c",
+"hash": "7a646cc31ccaaa4d",
 "modified": "2026-12-13",
 "published": "2026-10-28"
 },
 "serial-killers/westley-allan-dodd/index.html": {
-"hash": "731a68e07cd99d2f",
+"hash": "ec494ac96012682c",
 "modified": "2026-12-13",
 "published": "2026-10-29"
 },
 "serial-killers/which-state-has-the-most/index.html": {
-"hash": "fbf6dd6d66461be2",
+"hash": "e86857c26266c5e6",
 "modified": "2026-12-13",
 "published": "2026-10-28"
 },
 "serial-killers/william-bonin/index.html": {
-"hash": "df30012c8f5764b4",
+"hash": "63cf59131bab2571",
 "modified": "2026-12-13",
 "published": "2026-10-28"
 },
 "serial-killers/wisconsin/index.html": {
-"hash": "d803e2642b0e03ea",
+"hash": "d67905a9b784f7c5",
 "modified": "2026-12-13",
 "published": "2026-10-28"
 },
 "serial-killers/wyoming/index.html": {
-"hash": "3ba1604b2106a45d",
+"hash": "77773ef634cedc79",
 "modified": "2026-12-13",
 "published": "2026-10-28"
 },
 "serial-killers/zodiac-killer/index.html": {
-"hash": "015257a0480395d0",
+"hash": "a1d16d3248ef7a04",
 "modified": "2026-12-13",
 "published": "2026-10-29"
 },
 "states/alabama/index.html": {
-"hash": "980aecb81701026c",
+"hash": "dd4ee44651d65015",
 "modified": "2026-12-13",
 "published": "2026-07-06"
 },
 "states/alaska/index.html": {
-"hash": "09385ec98653e145",
+"hash": "8a610acf719d0df6",
 "modified": "2026-12-13",
 "published": "2026-07-06"
 },
 "states/argentina/index.html": {
-"hash": "ee84a023941f5dd2",
+"hash": "3e482a1c89623d99",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "states/arizona/index.html": {
-"hash": "1e119f2bfde9f953",
+"hash": "d56da66d4badea1d",
 "modified": "2026-12-13",
 "published": "2026-07-06"
 },
 "states/arkansas/index.html": {
-"hash": "bd1dd6e99f4915c9",
+"hash": "d43268f677291536",
 "modified": "2026-12-13",
 "published": "2026-07-06"
 },
 "states/australia/index.html": {
-"hash": "89554dca5708a36f",
+"hash": "65fb07bb465f8c40",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "states/austria/index.html": {
-"hash": "bfe63522ec050716",
+"hash": "e6d2a16d47531554",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "states/bahamas/index.html": {
-"hash": "0612f65d4bbe22ee",
+"hash": "5d7cbe609de3b743",
 "modified": "2026-12-13",
 "published": "2026-10-27"
 },
 "states/belgium/index.html": {
-"hash": "d114baabfdb7aaab",
+"hash": "43bfa0b1adcbed31",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "states/brazil/index.html": {
-"hash": "008037ac8918176d",
+"hash": "8a3cc7640c726bdb",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "states/bulgaria/index.html": {
-"hash": "583ae2babbbd2a57",
+"hash": "d5b3c0746d289220",
 "modified": "2026-12-13",
 "published": "2026-09-29"
 },
 "states/california/index.html": {
-"hash": "073114ac6d9a47f4",
+"hash": "8a9c79d423d7022f",
 "modified": "2026-12-13",
 "published": "2026-07-06"
 },
 "states/canada/index.html": {
-"hash": "ae5dfc248fa29088",
+"hash": "ee51442780e59871",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "states/colorado/index.html": {
-"hash": "2bbc793d8c2ac4b7",
+"hash": "b94814d200fbd575",
 "modified": "2026-12-13",
 "published": "2026-07-06"
 },
 "states/connecticut/index.html": {
-"hash": "3b0dc5d7876e3f0f",
+"hash": "158c1a57a0ff3319",
 "modified": "2026-12-13",
 "published": "2026-07-06"
 },
 "states/delaware/index.html": {
-"hash": "ca6324e616ff6296",
+"hash": "b2a4ceab441d21ce",
 "modified": "2026-12-13",
 "published": "2026-07-06"
 },
 "states/district-of-columbia/index.html": {
-"hash": "2ad2a4638856120e",
+"hash": "4206106dc1be8842",
 "modified": "2026-12-13",
 "published": "2026-07-06"
 },
 "states/ecuador/index.html": {
-"hash": "b6b213ba6cbfe1e1",
+"hash": "515d58a8588b1e4e",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "states/florida/index.html": {
-"hash": "30f1203879f5a053",
+"hash": "8b982265add79f62",
 "modified": "2026-12-13",
 "published": "2026-07-06"
 },
 "states/france/index.html": {
-"hash": "462095ed12d88649",
+"hash": "ede0fb87c2017ac9",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "states/georgia/index.html": {
-"hash": "a80986253b7f55f6",
+"hash": "ca6b0b20205db7ca",
 "modified": "2026-12-13",
 "published": "2026-07-06"
 },
 "states/germany/index.html": {
-"hash": "6bf4896c37772481",
+"hash": "6a5bc3c0e4d00aa3",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "states/greece/index.html": {
-"hash": "7505d17444bf0a44",
+"hash": "971957f0d764ee05",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "states/guyana/index.html": {
-"hash": "27f61cbec3c9eb8f",
+"hash": "7f3d43cae8c23796",
 "modified": "2026-12-13",
 "published": "2026-10-27"
 },
 "states/hawaii/index.html": {
-"hash": "0d8450aee66c8992",
+"hash": "a6d6f8ba9d356f45",
 "modified": "2026-12-13",
 "published": "2026-07-06"
 },
 "states/idaho/index.html": {
-"hash": "b07383f8b1bf946c",
+"hash": "441eac4974df062f",
 "modified": "2026-12-13",
 "published": "2026-07-06"
 },
 "states/illinois/index.html": {
-"hash": "0a8ddf403455ba65",
+"hash": "289a7968c6b3807e",
 "modified": "2026-12-13",
 "published": "2026-07-06"
 },
 "states/index.html": {
-"hash": "1ce70134c6b56250",
+"hash": "73e373207baa2101",
 "modified": "2026-12-13",
 "published": "2026-03-04"
 },
 "states/indiana/index.html": {
-"hash": "99baf0d7726cda4f",
+"hash": "bc688528558cfb26",
 "modified": "2026-12-13",
 "published": "2026-07-06"
 },
 "states/indonesia/index.html": {
-"hash": "bd3e7222cc4c459c",
+"hash": "f6fbf73f406eff32",
 "modified": "2026-12-13",
 "published": "2026-09-29"
 },
 "states/iowa/index.html": {
-"hash": "2fadcb7e5b5597a5",
+"hash": "60445c7127ab60f8",
 "modified": "2026-12-13",
 "published": "2026-07-06"
 },
 "states/ireland/index.html": {
-"hash": "17fc0e0d6ffa8e0d",
+"hash": "e9d0de507e7225b2",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "states/italy/index.html": {
-"hash": "daa23f7b1ba7d9a2",
+"hash": "7d10c77da53c2594",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "states/jamaica/index.html": {
-"hash": "4b1baee7812e97a6",
+"hash": "15b00ecbd58e646c",
 "modified": "2026-12-13",
 "published": "2026-09-29"
 },
 "states/japan/index.html": {
-"hash": "a0b2f955b4f7a898",
+"hash": "d975a37170652076",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "states/kansas/index.html": {
-"hash": "1095f44a2352dbf6",
+"hash": "243123c03eb437ad",
 "modified": "2026-12-13",
 "published": "2026-07-06"
 },
 "states/kentucky/index.html": {
-"hash": "36bf7e28a2d2bfab",
+"hash": "7ab7877854e67727",
 "modified": "2026-12-13",
 "published": "2026-07-06"
 },
 "states/louisiana/index.html": {
-"hash": "2bbadaa81aca2397",
+"hash": "2023f04672963ddc",
 "modified": "2026-12-13",
 "published": "2026-07-06"
 },
 "states/maine/index.html": {
-"hash": "f265d0d890e2cf22",
+"hash": "c862b1692eee2771",
 "modified": "2026-12-13",
 "published": "2026-07-06"
 },
 "states/maryland/index.html": {
-"hash": "8a6a04204e7f3a86",
+"hash": "83ce89cb693ca19c",
 "modified": "2026-12-13",
 "published": "2026-07-06"
 },
 "states/massachusetts/index.html": {
-"hash": "dd3d91c02c023b3c",
+"hash": "4105266a8064e946",
 "modified": "2026-12-13",
 "published": "2026-07-06"
 },
 "states/mexico/index.html": {
-"hash": "6f33983857ce867c",
+"hash": "e1bc2e71ae001303",
 "modified": "2026-12-13",
 "published": "2026-09-29"
 },
 "states/michigan/index.html": {
-"hash": "dcd9cb49838aaad8",
+"hash": "260ab742d8a7f1d9",
 "modified": "2026-12-13",
 "published": "2026-07-06"
 },
 "states/minnesota/index.html": {
-"hash": "94d4a99c6c1c625c",
+"hash": "719ec8158c7d4805",
 "modified": "2026-12-13",
 "published": "2026-07-06"
 },
 "states/mississippi/index.html": {
-"hash": "6f073bd7388e0a44",
+"hash": "a1b8263b839979bf",
 "modified": "2026-12-13",
 "published": "2026-07-06"
 },
 "states/missouri/index.html": {
-"hash": "8c006caed08296f3",
+"hash": "85977b93bcbf8455",
 "modified": "2026-12-13",
 "published": "2026-07-06"
 },
 "states/montana/index.html": {
-"hash": "e51381852cde5d93",
+"hash": "3262c56d68a26671",
 "modified": "2026-12-13",
 "published": "2026-07-06"
 },
 "states/nebraska/index.html": {
-"hash": "56f327873e116564",
+"hash": "0d91983bd9de3263",
 "modified": "2026-12-13",
 "published": "2026-07-06"
 },
 "states/nevada/index.html": {
-"hash": "2de4a23b81ab6bdd",
+"hash": "b3ed1f5747db9f83",
 "modified": "2026-12-13",
 "published": "2026-07-06"
 },
 "states/new-hampshire/index.html": {
-"hash": "c17f61851fb24652",
+"hash": "22b8bb58b73346be",
 "modified": "2026-12-13",
 "published": "2026-07-06"
 },
 "states/new-jersey/index.html": {
-"hash": "65b41bae920b7aaf",
+"hash": "a833a5bc35aaed50",
 "modified": "2026-12-13",
 "published": "2026-07-06"
 },
 "states/new-mexico/index.html": {
-"hash": "127ec9835b15907e",
+"hash": "5fbb47e6338cfec3",
 "modified": "2026-12-13",
 "published": "2026-07-06"
 },
 "states/new-york/index.html": {
-"hash": "db2144a58b5e60c4",
+"hash": "f3d64a6dd0a48645",
 "modified": "2026-12-13",
 "published": "2026-07-06"
 },
 "states/new-zealand/index.html": {
-"hash": "4866d39f9306a58e",
+"hash": "e2270f1c53603346",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "states/north-carolina/index.html": {
-"hash": "2603d0a379112515",
+"hash": "d0e5621de60aa418",
 "modified": "2026-12-13",
 "published": "2026-07-06"
 },
 "states/north-dakota/index.html": {
-"hash": "0d804fdb5973b62b",
+"hash": "a6cc00bac86ab087",
 "modified": "2026-12-13",
 "published": "2026-07-06"
 },
 "states/norway/index.html": {
-"hash": "282c06353f60d6c6",
+"hash": "23f6d096fa506686",
 "modified": "2026-12-13",
 "published": "2026-09-29"
 },
 "states/ohio/index.html": {
-"hash": "2fd547c0931ac8ee",
+"hash": "bc9f22344f2eab62",
 "modified": "2026-12-13",
 "published": "2026-07-06"
 },
 "states/oklahoma/index.html": {
-"hash": "90b53d849e45dd2c",
+"hash": "a8e301037891f403",
 "modified": "2026-12-13",
 "published": "2026-07-06"
 },
 "states/oregon/index.html": {
-"hash": "ede41e5dde30c819",
+"hash": "2a94b8de2942462d",
 "modified": "2026-12-13",
 "published": "2026-07-06"
 },
 "states/panama/index.html": {
-"hash": "0e5b09041a264c50",
+"hash": "ec8c3546ee4b51b9",
 "modified": "2026-12-13",
 "published": "2026-09-29"
 },
 "states/pennsylvania/index.html": {
-"hash": "bb7318fa0e9c48b9",
+"hash": "3a4153943b6c0440",
 "modified": "2026-12-13",
 "published": "2026-07-06"
 },
 "states/philippines/index.html": {
-"hash": "1a6b8ec6adc3b3a8",
+"hash": "44371a8a6acb7d0e",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "states/portugal/index.html": {
-"hash": "9c9271dda8187ef9",
+"hash": "082437b17c73b371",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "states/russia/index.html": {
-"hash": "692619ba3a01bed2",
+"hash": "4d8afa3f509948e3",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "states/south-africa/index.html": {
-"hash": "0c44752d1feffb14",
+"hash": "ddce8601061f8b99",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "states/south-carolina/index.html": {
-"hash": "79a9ab72fea5688a",
+"hash": "375678504d469721",
 "modified": "2026-12-13",
 "published": "2026-07-06"
 },
 "states/south-dakota/index.html": {
-"hash": "dc9e7dd9abc73cc4",
+"hash": "525054f8b1e04baa",
 "modified": "2026-12-13",
 "published": "2026-07-06"
 },
 "states/sweden/index.html": {
-"hash": "97d3c7c8d11cdec9",
+"hash": "2274719ddacea3e1",
 "modified": "2026-12-13",
 "published": "2026-09-29"
 },
 "states/tennessee/index.html": {
-"hash": "5d189cde044f9978",
+"hash": "1ceb4fa956233694",
 "modified": "2026-12-13",
 "published": "2026-07-06"
 },
 "states/texas/index.html": {
-"hash": "f56551b2a789add2",
+"hash": "745fb2643129cc6e",
 "modified": "2026-12-13",
 "published": "2026-07-06"
 },
 "states/turkey/index.html": {
-"hash": "cbce124195732f36",
+"hash": "92d518d2d17762e1",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "states/united-kingdom/index.html": {
-"hash": "886585e369249687",
+"hash": "413a7839717829d8",
 "modified": "2026-12-13",
 "published": "2026-07-09"
 },
 "states/utah/index.html": {
-"hash": "b9cd3e846d9457e8",
+"hash": "fdab123ada2b172f",
 "modified": "2026-12-13",
 "published": "2026-07-06"
 },
 "states/vermont/index.html": {
-"hash": "5cad46043a1c3681",
+"hash": "177abf4ea91b0441",
 "modified": "2026-12-13",
 "published": "2026-07-06"
 },
 "states/virginia/index.html": {
-"hash": "8122787a6fc2b2ed",
+"hash": "d1b81088d08daaac",
 "modified": "2026-12-13",
 "published": "2026-07-06"
 },
 "states/washington/index.html": {
-"hash": "68bd7e4c5410beba",
+"hash": "baa65e3efb25a975",
 "modified": "2026-12-13",
 "published": "2026-07-06"
 },
 "states/west-virginia/index.html": {
-"hash": "64f7260dc1a787c8",
+"hash": "a46e7de5ad4e4eb0",
 "modified": "2026-12-13",
 "published": "2026-07-06"
 },
 "states/wisconsin/index.html": {
-"hash": "ec661dc0c96a3129",
+"hash": "c9335b67c2ae4eb3",
 "modified": "2026-12-13",
 "published": "2026-07-06"
 },
 "states/wyoming/index.html": {
-"hash": "e1dcb4ef893c04f4",
+"hash": "80c4064338d140a8",
 "modified": "2026-12-13",
 "published": "2026-07-06"
 },
 "states/zambia/index.html": {
-"hash": "0d497292e649e899",
+"hash": "a69d8d655b0ab2b7",
 "modified": "2026-12-13",
 "published": "2026-09-29"
 },
 "themes/body-never-found/index.html": {
-"hash": "50cd28b75fe6e644",
+"hash": "9ac4b408800085b9",
 "modified": "2026-12-13",
 "published": "2026-10-27"
 },
 "themes/civil-rights/index.html": {
-"hash": "6c3ba342747c3ce3",
+"hash": "7c3c30b8b2411212",
 "modified": "2026-12-13",
 "published": "2026-10-27"
 },
 "themes/college-students/index.html": {
-"hash": "9ad8cc6e1fb0785c",
+"hash": "84148626e3a7c117",
 "modified": "2026-12-13",
 "published": "2026-10-27"
 },
 "themes/genetic-genealogy/index.html": {
-"hash": "1f816a23c6d8945d",
+"hash": "1ad9040285d6f782",
 "modified": "2026-12-13",
 "published": "2026-10-27"
 },
 "themes/index.html": {
-"hash": "1d974edfbf573368",
+"hash": "53cd86326f3466d8",
 "modified": "2026-12-13",
 "published": "2026-10-27"
 },
 "themes/jane-john-doe/index.html": {
-"hash": "afd7d0e75498c635",
+"hash": "52c2d0ffa913f861",
 "modified": "2026-12-13",
 "published": "2026-10-27"
 },
 "themes/wrongful-conviction/index.html": {
-"hash": "065a95467850cf96",
+"hash": "24f015fd491db244",
 "modified": "2026-12-13",
 "published": "2026-10-27"
 },
 "today/index.html": {
-"hash": "9b915da00a0c96b6",
+"hash": "95748afdde5b8797",
 "modified": "2026-12-13",
 "published": "2026-10-27"
 },
 "types/abductions/index.html": {
-"hash": "dbe8c03d84b2477c",
+"hash": "9793d0b41bc73532",
 "modified": "2026-12-13",
 "published": "2026-09-29"
 },
 "types/arson-cases/index.html": {
-"hash": "38addccab6f9880b",
+"hash": "4e81502045789742",
 "modified": "2026-12-13",
 "published": "2026-09-29"
 },
 "types/child-abuse/index.html": {
-"hash": "2270f784677c7d68",
+"hash": "c6d344eebc2fc37f",
 "modified": "2026-12-13",
 "published": "2026-09-29"
 },
 "types/fugitive-cases/index.html": {
-"hash": "4e44194b6dd346e2",
+"hash": "5909a140b35339fc",
 "modified": "2026-12-13",
 "published": "2026-09-29"
 },
 "types/historic-injustice-cases/index.html": {
-"hash": "eb76aa8074f874a6",
+"hash": "d963debf8ccd2e5a",
 "modified": "2026-12-13",
 "published": "2026-09-29"
 },
 "types/homicides/index.html": {
-"hash": "bb76882403ddbaff",
+"hash": "b18418c60ef05499",
 "modified": "2026-12-13",
 "published": "2026-09-29"
 },
 "types/index.html": {
-"hash": "19f0e068c630cdbf",
+"hash": "73c10515845a7364",
 "modified": "2026-12-13",
 "published": "2026-09-29"
 },
 "types/mass-shootings/index.html": {
-"hash": "dff894e907ff797e",
+"hash": "d07adfe9cededde1",
 "modified": "2026-12-13",
 "published": "2026-09-29"
 },
 "types/missing-persons/index.html": {
-"hash": "a59441cebfb4cd2c",
+"hash": "5b550b852c023e28",
 "modified": "2026-12-13",
 "published": "2026-09-29"
 },
 "types/multiple-homicides/index.html": {
-"hash": "90be761b7ade584d",
+"hash": "7cc3056f2a73a0fe",
 "modified": "2026-12-13",
 "published": "2026-09-29"
 },
 "types/serial-killer-cases/index.html": {
-"hash": "18a41dbc256ab130",
+"hash": "a787df7f505a0adb",
 "modified": "2026-12-13",
 "published": "2026-09-29"
 },
 "types/sex-trafficking-cases/index.html": {
-"hash": "ccc8865034a1735f",
+"hash": "e5218af6f4f8c8cf",
 "modified": "2026-12-13",
 "published": "2026-09-29"
 },
 "types/sexual-violence-cases/index.html": {
-"hash": "e9ea86d90bd72ec7",
+"hash": "69fa56717b34eaff",
 "modified": "2026-12-13",
 "published": "2026-09-29"
 },
 "types/suspicious-deaths/index.html": {
-"hash": "a425b9d20c7bf8b4",
+"hash": "dc3ff642753f2217",
 "modified": "2026-12-13",
 "published": "2026-09-29"
 },
 "types/unidentified-persons/index.html": {
-"hash": "267757af82dfea7b",
+"hash": "dbf884b3d7ff304a",
 "modified": "2026-12-13",
 "published": "2026-09-29"
 },
 "updates/index.html": {
-"hash": "8dab715405dc58c3",
+"hash": "36c07725b1819044",
 "modified": "2026-12-13",
 "published": "2026-10-27"
 },
 "watch/index.html": {
-"hash": "8641a584bea27b96",
+"hash": "a40298f55b89bf28",
 "modified": "2026-12-13",
 "published": "2026-10-27"
 }

@@ -1,7 +1,14 @@
 # Missing persons and death row sections: plan
 
-Status (2026-12-13): missing persons phase 1 shipped. Death row not started; it needs a new
-dataset and network access to the official sources (section 2.5).
+Status (2026-12-13): missing persons phase 1 shipped. Death row phase 1 shipped: `data/death-row.json`
+holds 90 people (43 from serial killer profiles, 47 from case files), rendered by `scripts/death_row.py`
+as the hub, 26 jurisdiction pages (11 indexable) and 5 lists. Differences from the plan below: no
+per-person pages yet (each name links to its profile or case file), no upcoming-executions page (no
+entry has a scheduled date), and no header nav link (footer and cross-links only, the header is full).
+Open points: California entries stay "On death row" until the commutations announced in November 2026
+are recorded; the Joseph Edward Duncan death date differs by a day inside the anthony-martinez-1997
+case (March 28 vs 29, 2021), so the entry gives the month only. Phases 2 to 4 still need network
+access to the official sources (section 2.5).
 
 Decided by Juha on 2026-12-13: both topics become sections of coldcaseindex.com, not new sites.
 Search figures are Ahrefs, US, monthly, 13 Dec 2026 (KD = keyword difficulty).
