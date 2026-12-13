@@ -7,11 +7,8 @@ on:
   workflow_dispatch:
     inputs:
       hosts:
-        description: Space-separated host names to test
-        default: coldcaseindex.com
-  push:
-    branches: [claude/project-thread-guveb5]
-    paths: ['.github/linkcheck.py', '.github/workflows/linkcheck.yml']
+        description: Host names to test, as a JSON list
+        default: '["coldcaseindex.com"]'
 
 permissions:
   contents: read
@@ -27,7 +24,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        host: ${{ fromJSON(github.event_name == 'push' && '["coldcaseindex.com","loftchart.com"]' || format('["{0}"]', inputs.hosts)) }}
+        host: ${{ fromJSON(inputs.hosts) }}
     steps:
       - uses: actions/checkout@v4
         with:
