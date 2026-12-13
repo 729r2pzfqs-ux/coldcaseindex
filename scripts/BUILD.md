@@ -41,6 +41,18 @@ whose month and day match the build date) and `month/<name>/` (anniversaries by 
 `serial-killers/` (hub, 51 state pages, one profile per offender, `lists/`, `timeline/`, `statistics/` and two
 answer pages, rendered by `scripts/serial_killers.py`; state pages are `noindex` below 2 profiles in the
 high-volume states and below 3 elsewhere, lists below 5 entries),
+`missing-persons/` (hub, one page per US state with at least one `Missing Person` case, and `lists/`,
+rendered by `scripts/missing_persons.py` from `data/cases.json`; state pages are `noindex` below 3 cases,
+lists below 5 entries; plan in `docs/missing-persons-death-row-plan.md`),
+`death-row/` (hub, one page per jurisdiction with an entry, `federal/`, and `lists/`, rendered by
+`scripts/death_row.py` from `data/death-row.json`; each entry points at a serial killer profile or
+case file and takes its facts from there, so there are no per-person pages; jurisdiction pages are
+`noindex` below 3 entries, lists below 5; a status change is edited in `data/death-row.json` together
+with the profile or case it links to; a state with a file in `data/death-row-rosters/` also gets
+its official roster on the state page plus `inmates/` and `executions/` pages. Texas is refreshed with
+`python3 scripts/fetch_texas_death_row.py`, which needs network access to tdcj.texas.gov and refuses
+to write a broken or shrunken table; an entry's optional `tdcj` number links its roster row to its
+profile or case file),
 `site.css`, `sitemap.xml`, `data/cases-index.json`, `data/serial-killers-index.json`.
 Redirect stubs for short URLs: `/<decade>s/` (for example `/1990s/`) to `/decades/<decade>s/`, and
 `/cases/` to the homepage.

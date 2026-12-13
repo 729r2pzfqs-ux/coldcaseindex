@@ -1,0 +1,1280 @@
+[
+ {
+  "id": "aileen-wuornos",
+  "name": "Aileen Wuornos",
+  "gender": "Female",
+  "jurisdiction": "Florida",
+  "sentenced": "1992",
+  "status": "Executed",
+  "statusDate": "2002-10-09",
+  "method": "Lethal injection",
+  "note": "Six death sentences for the murders of six men along Florida highways.",
+  "profile": "aileen-wuornos",
+  "cases": []
+ },
+ {
+  "id": "alan-matheney",
+  "name": "Alan Matheney",
+  "gender": "Male",
+  "jurisdiction": "Indiana",
+  "sentenced": "1990-05-11",
+  "status": "Executed",
+  "statusDate": "2005-09-28",
+  "method": "Lethal injection",
+  "note": "Sentenced to death for the murder of Lisa Bianco, committed while he was on a prison furlough.",
+  "profile": null,
+  "cases": [
+   "lisa-bianco"
+  ]
+ },
+ {
+  "id": "albert-fish",
+  "name": "Albert Fish",
+  "gender": "Male",
+  "jurisdiction": "New York",
+  "sentenced": "1935",
+  "status": "Executed",
+  "statusDate": "1936-01-16",
+  "method": "Electric chair",
+  "note": "Sentenced in Westchester County for first-degree murder; executed at Sing Sing.",
+  "profile": "albert-fish",
+  "cases": []
+ },
+ {
+  "id": "alejandro-avila",
+  "name": "Alejandro Avila",
+  "gender": "Male",
+  "jurisdiction": "California",
+  "sentenced": "2005-07-22",
+  "status": "On death row",
+  "statusDate": null,
+  "method": null,
+  "note": "Sentenced to death for the murder of Samantha Runnion; affirmed by the California Supreme Court in 2014.",
+  "profile": null,
+  "cases": [
+   "samantha-runnion"
+  ]
+ },
+ {
+  "id": "alejandro-hernandez",
+  "name": "Alejandro Hernandez",
+  "gender": "Male",
+  "jurisdiction": "Illinois",
+  "sentenced": "1985",
+  "status": "Exonerated",
+  "statusDate": "1995",
+  "method": null,
+  "note": "Wrongly convicted of the murder of Jeanine Nicarico and sentenced to death; the charges were dismissed after his co-defendant was acquitted in 1995.",
+  "profile": null,
+  "cases": [
+   "jeanine-nicarico-1983"
+  ]
+ },
+ {
+  "id": "alfonso-rodriguez-jr",
+  "name": "Alfonso Rodriguez Jr.",
+  "gender": "Male",
+  "jurisdiction": "Federal",
+  "sentenced": "2007-02-08",
+  "status": "Death sentence overturned",
+  "statusDate": "2021-09",
+  "method": null,
+  "note": "Sentenced to death in federal court for the kidnapping and murder of Dru Sjodin; the sentence was vacated and he was resentenced in 2023 to life without parole.",
+  "profile": null,
+  "cases": [
+   "dru-sjodin"
+  ]
+ },
+ {
+  "id": "alfredo-prieto",
+  "name": "Alfredo Prieto",
+  "gender": "Male",
+  "jurisdiction": "Virginia",
+  "sentenced": "2010",
+  "status": "Executed",
+  "statusDate": "2015-10-01",
+  "method": "Lethal injection",
+  "note": "Two Virginia death sentences for the murders of Rachael Raver and Warren Fulton III; he was also under a 1992 California death sentence.",
+  "profile": "alfredo-prieto",
+  "cases": []
+ },
+ {
+  "id": "amy-archer-gilligan",
+  "name": "Amy Archer-Gilligan",
+  "gender": "Female",
+  "jurisdiction": "Connecticut",
+  "sentenced": "1917",
+  "status": "Death sentence overturned",
+  "statusDate": "1918",
+  "method": null,
+  "note": "Sentenced to hang for the murder of Franklin R. Andrews; the sentence was set aside in 1918 and she received life imprisonment at a 1919 retrial.",
+  "profile": "amy-archer-gilligan",
+  "cases": []
+ },
+ {
+  "id": "angel-resendiz",
+  "name": "Angel Resendiz",
+  "gender": "Male",
+  "jurisdiction": "Texas",
+  "sentenced": "2000",
+  "status": "Executed",
+  "statusDate": "2006-06-27",
+  "method": "Lethal injection",
+  "note": "Sentenced in Harris County for the capital murder of Claudia Benton.",
+  "profile": "angel-resendiz",
+  "cases": [],
+  "tdcj": "999356"
+ },
+ {
+  "id": "anthony-sowell",
+  "name": "Anthony Sowell",
+  "gender": "Male",
+  "jurisdiction": "Ohio",
+  "sentenced": "2011",
+  "status": "Died on death row",
+  "statusDate": "2021-02-08",
+  "method": null,
+  "note": "Sentenced to death on 11 aggravated murder counts; died of a terminal illness while on death row.",
+  "profile": "anthony-sowell",
+  "cases": []
+ },
+ {
+  "id": "arthur-gary-bishop",
+  "name": "Arthur Gary Bishop",
+  "gender": "Male",
+  "jurisdiction": "Utah",
+  "sentenced": "1984",
+  "status": "Executed",
+  "statusDate": "1988-06-10",
+  "method": "Lethal injection",
+  "note": "Sentenced to death on five counts of first-degree murder; executed after abandoning his appeals.",
+  "profile": "arthur-gary-bishop",
+  "cases": []
+ },
+ {
+  "id": "bobby-joe-long",
+  "name": "Bobby Joe Long",
+  "gender": "Male",
+  "jurisdiction": "Florida",
+  "sentenced": "1986",
+  "status": "Executed",
+  "statusDate": "2019-05-23",
+  "method": "Lethal injection",
+  "note": "Sentenced to death for the murder of Michelle Simms, with life sentences for eight other murders.",
+  "profile": "bobby-joe-long",
+  "cases": []
+ },
+ {
+  "id": "bonnie-heady",
+  "name": "Bonnie Heady",
+  "gender": "Female",
+  "jurisdiction": "Federal",
+  "sentenced": "1953-11-19",
+  "status": "Executed",
+  "statusDate": "1953-12-18",
+  "method": "Gas chamber",
+  "note": "Pleaded guilty in federal court to the kidnapping of Bobby Greenlease; executed alongside Carl Austin Hall.",
+  "profile": null,
+  "cases": [
+   "bobby-greenlease-1953"
+  ]
+ },
+ {
+  "id": "bruno-richard-hauptmann",
+  "name": "Bruno Richard Hauptmann",
+  "gender": "Male",
+  "jurisdiction": "New Jersey",
+  "sentenced": "1935-02-13",
+  "status": "Executed",
+  "statusDate": "1936-04-03",
+  "method": "Electric chair",
+  "note": "Convicted of the murder of Charles Lindbergh Jr.; he maintained his innocence to the end.",
+  "profile": null,
+  "cases": [
+   "lindbergh-baby"
+  ]
+ },
+ {
+  "id": "carl-austin-hall",
+  "name": "Carl Austin Hall",
+  "gender": "Male",
+  "jurisdiction": "Federal",
+  "sentenced": "1953-11-19",
+  "status": "Executed",
+  "statusDate": "1953-12-18",
+  "method": "Gas chamber",
+  "note": "Pleaded guilty in federal court to the kidnapping of Bobby Greenlease; executed at the Missouri State Penitentiary 81 days after the abduction.",
+  "profile": null,
+  "cases": [
+   "bobby-greenlease-1953"
+  ]
+ },
+ {
+  "id": "carl-panzram",
+  "name": "Carl Panzram",
+  "gender": "Male",
+  "jurisdiction": "Federal",
+  "sentenced": "1930",
+  "status": "Executed",
+  "statusDate": "1930-09-05",
+  "method": "Hanging",
+  "note": "Sentenced for the 1929 murder of Robert Warnke at the federal penitentiary at Leavenworth, Kansas, and hanged there.",
+  "profile": "carl-panzram",
+  "cases": []
+ },
+ {
+  "id": "carlton-gary",
+  "name": "Carlton Gary",
+  "gender": "Male",
+  "jurisdiction": "Georgia",
+  "sentenced": "1986",
+  "status": "Executed",
+  "statusDate": "2018-03-15",
+  "method": "Lethal injection",
+  "note": "Sentenced to death on three counts of malice murder.",
+  "profile": "carlton-gary",
+  "cases": []
+ },
+ {
+  "id": "cary-stayner",
+  "name": "Cary Stayner",
+  "gender": "Male",
+  "jurisdiction": "California",
+  "sentenced": "2002-12-12",
+  "status": "On death row",
+  "statusDate": null,
+  "method": null,
+  "note": "Sentenced to death for three of the Yosemite murders; the California Supreme Court upheld the sentence in April 2026.",
+  "profile": null,
+  "cases": [
+   "yosemite-murders"
+  ]
+ },
+ {
+  "id": "chad-daybell",
+  "name": "Chad Daybell",
+  "gender": "Male",
+  "jurisdiction": "Idaho",
+  "sentenced": "2024-06-01",
+  "status": "On death row",
+  "statusDate": null,
+  "method": null,
+  "note": "Sentenced to death for the murders of Tammy Daybell, Tylee Ryan and JJ Vallow; his appeal is pending.",
+  "profile": null,
+  "cases": [
+   "tylee-ryan-jj-vallow-2019",
+   "tammy-daybell-2019"
+  ]
+ },
+ {
+  "id": "charles-manson",
+  "name": "Charles Manson",
+  "gender": "Male",
+  "jurisdiction": "California",
+  "sentenced": "1971-03-29",
+  "status": "Sentence commuted",
+  "statusDate": "1972-02-18",
+  "method": null,
+  "note": "Sentenced to death with three co-defendants; all the sentences became life terms when People v. Anderson voided the California death penalty. He died in custody in 2017.",
+  "profile": null,
+  "cases": [
+   "charles-manson-victims"
+  ]
+ },
+ {
+  "id": "charles-ng",
+  "name": "Charles Ng",
+  "gender": "Male",
+  "jurisdiction": "California",
+  "sentenced": "1999",
+  "status": "On death row",
+  "statusDate": null,
+  "method": null,
+  "note": "Sentenced to death on 11 counts of first-degree murder; affirmed by the California Supreme Court in 2022.",
+  "profile": "charles-ng",
+  "cases": []
+ },
+ {
+  "id": "damien-echols",
+  "name": "Damien Echols",
+  "gender": "Male",
+  "jurisdiction": "Arkansas",
+  "sentenced": "1994-03",
+  "status": "Released",
+  "statusDate": "2011-08-19",
+  "method": null,
+  "note": "Sentenced to death in the West Memphis Three case; released in 2011 after entering an Alford plea, which let him maintain his innocence, and being sentenced to time served.",
+  "profile": null,
+  "cases": [
+   "west-memphis-three"
+  ]
+ },
+ {
+  "id": "danny-rolling",
+  "name": "Danny Rolling",
+  "gender": "Male",
+  "jurisdiction": "Florida",
+  "sentenced": "1994",
+  "status": "Executed",
+  "statusDate": "2006-10-25",
+  "method": "Lethal injection",
+  "note": "Sentenced to death on five counts of first-degree murder for the Gainesville student murders.",
+  "profile": "danny-rolling",
+  "cases": []
+ },
+ {
+  "id": "darlie-routier",
+  "name": "Darlie Routier",
+  "gender": "Female",
+  "jurisdiction": "Texas",
+  "sentenced": "1997-02-04",
+  "status": "On death row",
+  "statusDate": null,
+  "method": null,
+  "note": "Sentenced to death for the capital murder of her son Damon; she says an intruder attacked the family. No execution date has been reported.",
+  "profile": null,
+  "cases": [
+   "darlie-routier-1996"
+  ],
+  "tdcj": "999220"
+ },
+ {
+  "id": "david-westerfield",
+  "name": "David Westerfield",
+  "gender": "Male",
+  "jurisdiction": "California",
+  "sentenced": "2003-01-03",
+  "status": "On death row",
+  "statusDate": null,
+  "method": null,
+  "note": "Sentenced to death for the murder of Danielle van Dam; affirmed by the California Supreme Court in 2019.",
+  "profile": null,
+  "cases": [
+   "danielle-van-dam"
+  ]
+ },
+ {
+  "id": "derrick-todd-lee",
+  "name": "Derrick Todd Lee",
+  "gender": "Male",
+  "jurisdiction": "Louisiana",
+  "sentenced": "2004",
+  "status": "Died on death row",
+  "statusDate": "2016-01-21",
+  "method": null,
+  "note": "Sentenced to death for the murder of Charlotte Murray Pace; died in hospital while held on death row at Angola.",
+  "profile": "derrick-todd-lee",
+  "cases": []
+ },
+ {
+  "id": "donald-andrew-bess-jr",
+  "name": "Donald Andrew Bess Jr.",
+  "gender": "Male",
+  "jurisdiction": "Texas",
+  "sentenced": "2010-06",
+  "status": "Died on death row",
+  "statusDate": "2022-10-08",
+  "method": null,
+  "note": "Sentenced to death for the 1984 capital murder of Angela Samota after a DNA match; died before an execution date was set.",
+  "profile": null,
+  "cases": [
+   "angela-samota"
+  ]
+ },
+ {
+  "id": "donald-gaskins",
+  "name": "Donald Gaskins",
+  "gender": "Male",
+  "jurisdiction": "South Carolina",
+  "sentenced": "1983",
+  "status": "Executed",
+  "statusDate": "1991-09-06",
+  "method": "Electric chair",
+  "note": "Sentenced to death for the murder of fellow inmate Rudolph Tyner.",
+  "profile": "donald-gaskins",
+  "cases": []
+ },
+ {
+  "id": "edward-wayne-edwards",
+  "name": "Edward Wayne Edwards",
+  "gender": "Male",
+  "jurisdiction": "Ohio",
+  "sentenced": "2011",
+  "status": "Died on death row",
+  "statusDate": "2011-04-07",
+  "method": null,
+  "note": "Sentenced to death in Geauga County in March 2011 for the murder of Dannie Boy Edwards; died of natural causes about a month later.",
+  "profile": "edward-wayne-edwards",
+  "cases": []
+ },
+ {
+  "id": "frank-jarvis-atwood",
+  "name": "Frank Jarvis Atwood",
+  "gender": "Male",
+  "jurisdiction": "Arizona",
+  "sentenced": "1987-05-08",
+  "status": "Executed",
+  "statusDate": "2022-06-08",
+  "method": "Lethal injection",
+  "note": "Sentenced to death for the murder of Vicki Lynne Hoskinson; he maintained his innocence.",
+  "profile": null,
+  "cases": [
+   "vicki-lynne-hoskinson"
+  ]
+ },
+ {
+  "id": "franklin-delano-floyd",
+  "name": "Franklin Delano Floyd",
+  "gender": "Male",
+  "jurisdiction": "Florida",
+  "sentenced": "2002",
+  "status": "Died on death row",
+  "statusDate": "2023-01-23",
+  "method": null,
+  "note": "Sentenced to death for the 1989 murder of Cheryl Ann Commesso; never charged in the death of Suzanne Sevakis.",
+  "profile": null,
+  "cases": [
+   "suzanne-sevakis-1990"
+  ]
+ },
+ {
+  "id": "gary-heidnik",
+  "name": "Gary Heidnik",
+  "gender": "Male",
+  "jurisdiction": "Pennsylvania",
+  "sentenced": "1989",
+  "status": "Executed",
+  "statusDate": "1999-07-06",
+  "method": "Lethal injection",
+  "note": "Sentenced to death on two counts of first-degree murder; the last execution carried out in Pennsylvania.",
+  "profile": "gary-heidnik",
+  "cases": []
+ },
+ {
+  "id": "gary-michael-hilton",
+  "name": "Gary Michael Hilton",
+  "gender": "Male",
+  "jurisdiction": "Florida",
+  "sentenced": "2011",
+  "status": "On death row",
+  "statusDate": null,
+  "method": null,
+  "note": "Sentenced to death for the murder of Cheryl Dunlap; a petition was pending at the US Supreme Court in December 2026.",
+  "profile": "gary-michael-hilton",
+  "cases": []
+ },
+ {
+  "id": "george-stinney-jr",
+  "name": "George Stinney Jr.",
+  "gender": "Male",
+  "jurisdiction": "South Carolina",
+  "sentenced": "1944-04-24",
+  "status": "Executed",
+  "statusDate": "1944-06-16",
+  "method": "Electric chair",
+  "note": "Tried, convicted and sentenced in a single day at age 14. A judge vacated the conviction on December 16, 2014, citing violations of his constitutional rights.",
+  "profile": null,
+  "cases": [
+   "binnicker-thames-murders-1944"
+  ]
+ },
+ {
+  "id": "gerald-stano",
+  "name": "Gerald Stano",
+  "gender": "Male",
+  "jurisdiction": "Florida",
+  "sentenced": "1983",
+  "status": "Executed",
+  "statusDate": "1998-03-23",
+  "method": "Electric chair",
+  "note": "Three death sentences; executed for the murder of Cathy Lee Scharf.",
+  "profile": "gerald-stano",
+  "cases": []
+ },
+ {
+  "id": "h-h-holmes",
+  "name": "H. H. Holmes",
+  "gender": "Male",
+  "jurisdiction": "Pennsylvania",
+  "sentenced": "1895",
+  "status": "Executed",
+  "statusDate": "1896-05-07",
+  "method": "Hanging",
+  "note": "Convicted in Philadelphia of the murder of Benjamin F. Pitezel and hanged at Moyamensing Prison.",
+  "profile": "h-h-holmes",
+  "cases": []
+ },
+ {
+  "id": "henry-lee-lucas",
+  "name": "Henry Lee Lucas",
+  "gender": "Male",
+  "jurisdiction": "Texas",
+  "sentenced": "1984",
+  "status": "Sentence commuted",
+  "statusDate": "1998",
+  "method": null,
+  "note": "Sentenced to death for the 'Orange Socks' murder; commuted to life in 1998 because of doubt about his guilt in that case. He died in prison in 2001.",
+  "profile": "henry-lee-lucas",
+  "cases": [
+   "orange-socks-1979"
+  ]
+ },
+ {
+  "id": "henry-louis-wallace",
+  "name": "Henry Louis Wallace",
+  "gender": "Male",
+  "jurisdiction": "North Carolina",
+  "sentenced": "1997",
+  "status": "On death row",
+  "statusDate": null,
+  "method": null,
+  "note": "Nine death sentences for nine counts of first-degree murder.",
+  "profile": "henry-louis-wallace",
+  "cases": []
+ },
+ {
+  "id": "james-worley",
+  "name": "James Worley",
+  "gender": "Male",
+  "jurisdiction": "Ohio",
+  "sentenced": "2018-04-16",
+  "status": "On death row",
+  "statusDate": null,
+  "method": null,
+  "note": "Sentenced to death for the murder of Sierah Joughin; a May 2025 execution date was stayed.",
+  "profile": null,
+  "cases": [
+   "sierah-joughin-2016"
+  ]
+ },
+ {
+  "id": "jay-c-smith",
+  "name": "Jay C. Smith",
+  "gender": "Male",
+  "jurisdiction": "Pennsylvania",
+  "sentenced": "1986",
+  "status": "Conviction overturned",
+  "statusDate": "1992",
+  "method": null,
+  "note": "Sentenced to death for the murders of Susan Reinert and her two children; the Pennsylvania Supreme Court overturned the conviction for prosecutorial misconduct and he was freed.",
+  "profile": null,
+  "cases": [
+   "susan-reinert"
+  ]
+ },
+ {
+  "id": "jesse-timmendequas",
+  "name": "Jesse Timmendequas",
+  "gender": "Male",
+  "jurisdiction": "New Jersey",
+  "sentenced": null,
+  "status": "Sentence commuted",
+  "statusDate": "2007-12-17",
+  "method": null,
+  "note": "Sentenced to death for the murder of Megan Kanka; the sentence became life without parole when New Jersey abolished the death penalty.",
+  "profile": null,
+  "cases": [
+   "megan-kanka-1994"
+  ]
+ },
+ {
+  "id": "jim-wilcox",
+  "name": "Jim Wilcox",
+  "gender": "Male",
+  "jurisdiction": "North Carolina",
+  "sentenced": "1902-03",
+  "status": "Death sentence overturned",
+  "statusDate": "1903",
+  "method": null,
+  "note": "Sentenced to death for the murder of Nell Cropsey; convicted of second-degree murder at a 1903 retrial, sentenced to 30 years and later pardoned.",
+  "profile": null,
+  "cases": [
+   "nell-cropsey-1901"
+  ]
+ },
+ {
+  "id": "john-couey",
+  "name": "John Couey",
+  "gender": "Male",
+  "jurisdiction": "Florida",
+  "sentenced": "2007-08-24",
+  "status": "Died on death row",
+  "statusDate": "2009-09-30",
+  "method": null,
+  "note": "Sentenced to death for the murder of Jessica Lunsford; died of natural causes before his appeal was resolved.",
+  "profile": null,
+  "cases": [
+   "jessica-lunsford"
+  ]
+ },
+ {
+  "id": "john-famalaro",
+  "name": "John Famalaro",
+  "gender": "Male",
+  "jurisdiction": "California",
+  "sentenced": "1997",
+  "status": "On death row",
+  "statusDate": null,
+  "method": null,
+  "note": "Sentenced to death for the murder of Denise Huber; affirmed by the California Supreme Court in 2011.",
+  "profile": null,
+  "cases": [
+   "denise-huber-1991"
+  ]
+ },
+ {
+  "id": "john-wayne-gacy",
+  "name": "John Wayne Gacy",
+  "gender": "Male",
+  "jurisdiction": "Illinois",
+  "sentenced": "1980",
+  "status": "Executed",
+  "statusDate": "1994-05-10",
+  "method": "Lethal injection",
+  "note": "Sentenced to death on 12 murder counts and natural life on 21 more.",
+  "profile": "john-wayne-gacy",
+  "cases": []
+ },
+ {
+  "id": "john-william-king",
+  "name": "John William King",
+  "gender": "Male",
+  "jurisdiction": "Texas",
+  "sentenced": "1999",
+  "status": "Executed",
+  "statusDate": "2019-04-24",
+  "method": "Lethal injection",
+  "note": "Sentenced to death for the capital murder of James Byrd Jr.",
+  "profile": null,
+  "cases": [
+   "james-byrd"
+  ],
+  "tdcj": "999295"
+ },
+ {
+  "id": "joseph-edward-duncan",
+  "name": "Joseph Edward Duncan III",
+  "gender": "Male",
+  "jurisdiction": "Federal",
+  "sentenced": null,
+  "status": "Died on death row",
+  "statusDate": "2021-03",
+  "method": null,
+  "note": "Under a federal death sentence for murders in Idaho when he pleaded guilty to the murder of Anthony Martinez; died of brain cancer at Terre Haute, Indiana.",
+  "profile": null,
+  "cases": [
+   "anthony-martinez-1997"
+  ]
+ },
+ {
+  "id": "joseph-paul-franklin",
+  "name": "Joseph Paul Franklin",
+  "gender": "Male",
+  "jurisdiction": "Missouri",
+  "sentenced": "1997",
+  "status": "Executed",
+  "statusDate": "2013-11-20",
+  "method": "Lethal injection",
+  "note": "Sentenced to death for the 1977 murder of Gerald Gordon in St. Louis County.",
+  "profile": "joseph-paul-franklin",
+  "cases": [
+   "rainbow-murders-1980"
+  ]
+ },
+ {
+  "id": "joseph-smith",
+  "name": "Joseph Smith",
+  "gender": "Male",
+  "jurisdiction": "Florida",
+  "sentenced": "2006-03-15",
+  "status": "Died on death row",
+  "statusDate": "2021-07-26",
+  "method": null,
+  "note": "Sentenced to death for the murder of Carlie Brucia and sentenced to death again in 2020 after Florida death penalty litigation; died in prison in 2021.",
+  "profile": null,
+  "cases": [
+   "carlie-brucia"
+  ]
+ },
+ {
+  "id": "judy-buenoano",
+  "name": "Judy Buenoano",
+  "gender": "Female",
+  "jurisdiction": "Florida",
+  "sentenced": "1985",
+  "status": "Executed",
+  "statusDate": "1998-03-30",
+  "method": "Electric chair",
+  "note": "Sentenced to death for the murder of her husband James Goodyear; the first woman executed in Florida since 1848.",
+  "profile": "judy-buenoano",
+  "cases": []
+ },
+ {
+  "id": "kenneth-mcduff",
+  "name": "Kenneth McDuff",
+  "gender": "Male",
+  "jurisdiction": "Texas",
+  "sentenced": "1993",
+  "status": "Executed",
+  "statusDate": "1998-11-17",
+  "method": "Lethal injection",
+  "note": "First sentenced to death for three 1966 murders, commuted after Furman v. Georgia; sentenced to death again in 1993 for the murder of Melissa Northrup.",
+  "profile": "kenneth-mcduff",
+  "cases": [],
+  "tdcj": "999055"
+ },
+ {
+  "id": "larry-eyler",
+  "name": "Larry Eyler",
+  "gender": "Male",
+  "jurisdiction": "Illinois",
+  "sentenced": "1986",
+  "status": "Died on death row",
+  "statusDate": "1994-03-06",
+  "method": null,
+  "note": "Sentenced to death for the murder of Daniel Bridges; died of AIDS-related complications on death row.",
+  "profile": "larry-eyler",
+  "cases": []
+ },
+ {
+  "id": "larry-gene-bell",
+  "name": "Larry Gene Bell",
+  "gender": "Male",
+  "jurisdiction": "South Carolina",
+  "sentenced": "1986-02",
+  "status": "Executed",
+  "statusDate": "1996-10-04",
+  "method": "Electric chair",
+  "note": "Sentenced to death for the kidnapping and murder of Shari Smith, and separately for the murder of Debra May Helmick.",
+  "profile": null,
+  "cases": [
+   "shari-smith"
+  ]
+ },
+ {
+  "id": "lawrence-bittaker",
+  "name": "Lawrence Bittaker",
+  "gender": "Male",
+  "jurisdiction": "California",
+  "sentenced": "1981",
+  "status": "Died on death row",
+  "statusDate": "2019-12-13",
+  "method": null,
+  "note": "Sentenced to death for five counts of first-degree murder; died of natural causes at San Quentin.",
+  "profile": "lawrence-bittaker",
+  "cases": []
+ },
+ {
+  "id": "lawrence-russell-brewer",
+  "name": "Lawrence Russell Brewer",
+  "gender": "Male",
+  "jurisdiction": "Texas",
+  "sentenced": "1999",
+  "status": "Executed",
+  "statusDate": "2011-09-21",
+  "method": "Lethal injection",
+  "note": "Sentenced to death for the capital murder of James Byrd Jr.",
+  "profile": null,
+  "cases": [
+   "james-byrd"
+  ],
+  "tdcj": "999327"
+ },
+ {
+  "id": "lester-eubanks",
+  "name": "Lester Eubanks",
+  "gender": "Male",
+  "jurisdiction": "Ohio",
+  "sentenced": "1966-05-27",
+  "status": "Sentence commuted",
+  "statusDate": "1972",
+  "method": null,
+  "note": "Sentenced to death for the murder of Mary Ellen Deener; commuted to life in 1972. He later escaped custody and is still wanted.",
+  "profile": null,
+  "cases": [
+   "mary-ellen-deener-1965"
+  ]
+ },
+ {
+  "id": "lisa-montgomery",
+  "name": "Lisa Montgomery",
+  "gender": "Female",
+  "jurisdiction": "Federal",
+  "sentenced": "2008-04",
+  "status": "Executed",
+  "statusDate": "2021-01-13",
+  "method": "Lethal injection",
+  "note": "Sentenced to death in federal court for the murder of Bobbie Jo Stinnett; the first federal execution of a woman since 1953.",
+  "profile": null,
+  "cases": [
+   "bobbie-jo-stinnett-2004"
+  ]
+ },
+ {
+  "id": "lonnie-franklin",
+  "name": "Lonnie Franklin Jr.",
+  "gender": "Male",
+  "jurisdiction": "California",
+  "sentenced": "2016",
+  "status": "Died on death row",
+  "statusDate": "2020-03-28",
+  "method": null,
+  "note": "Sentenced to death on 10 counts of first-degree murder; found unresponsive in his cell at San Quentin.",
+  "profile": "lonnie-franklin",
+  "cases": []
+ },
+ {
+  "id": "mark-sievers",
+  "name": "Mark Sievers",
+  "gender": "Male",
+  "jurisdiction": "Florida",
+  "sentenced": "2019-12",
+  "status": "On death row",
+  "statusDate": null,
+  "method": null,
+  "note": "Convicted in December 2019 of the murder of his wife, Dr. Teresa Sievers, and then sentenced to death; affirmed by the Florida Supreme Court in 2022.",
+  "profile": null,
+  "cases": [
+   "teresa-sievers-2015"
+  ]
+ },
+ {
+  "id": "michael-gargiulo",
+  "name": "Michael Gargiulo",
+  "gender": "Male",
+  "jurisdiction": "California",
+  "sentenced": "2021-07-16",
+  "status": "On death row",
+  "statusDate": null,
+  "method": null,
+  "note": "Sentenced to death for the murders of Ashley Ellerin and Maria Bruno and an attempted murder.",
+  "profile": null,
+  "cases": [
+   "ashley-ellerin-2001"
+  ]
+ },
+ {
+  "id": "michael-lee-king",
+  "name": "Michael Lee King",
+  "gender": "Male",
+  "jurisdiction": "Florida",
+  "sentenced": "2009",
+  "status": "Executed",
+  "statusDate": "2026-03-17",
+  "method": "Lethal injection",
+  "note": "Sentenced to death for the murder of Denise Amber Lee; the governor signed the death warrant on February 13, 2026.",
+  "profile": null,
+  "cases": [
+   "denise-amber-lee"
+  ]
+ },
+ {
+  "id": "ottis-toole",
+  "name": "Ottis Toole",
+  "gender": "Male",
+  "jurisdiction": "Florida",
+  "sentenced": "1984",
+  "status": "Death sentence overturned",
+  "statusDate": "1985",
+  "method": null,
+  "note": "Two 1984 death sentences were reduced to life; he died in prison in 1996.",
+  "profile": "ottis-toole",
+  "cases": []
+ },
+ {
+  "id": "paul-dennis-reid",
+  "name": "Paul Dennis Reid",
+  "gender": "Male",
+  "jurisdiction": "Tennessee",
+  "sentenced": null,
+  "status": "Died on death row",
+  "statusDate": "2013-11-01",
+  "method": null,
+  "note": "Seven death sentences from three trials; died in hospital while held on death row.",
+  "profile": "paul-dennis-reid",
+  "cases": []
+ },
+ {
+  "id": "paul-jennings-hill",
+  "name": "Paul Jennings Hill",
+  "gender": "Male",
+  "jurisdiction": "Florida",
+  "sentenced": "1994-12-06",
+  "status": "Executed",
+  "statusDate": "2003-09-03",
+  "method": "Lethal injection",
+  "note": "Sentenced to death for the murders of Dr. John Britton and James Barrett outside a Pensacola clinic.",
+  "profile": null,
+  "cases": [
+   "john-britton-james-barrett-1994"
+  ]
+ },
+ {
+  "id": "randy-kraft",
+  "name": "Randy Kraft",
+  "gender": "Male",
+  "jurisdiction": "California",
+  "sentenced": "1989",
+  "status": "On death row",
+  "statusDate": null,
+  "method": null,
+  "note": "Sentenced to death on 11 murder counts; affirmed by the California Supreme Court in 2000.",
+  "profile": "randy-kraft",
+  "cases": []
+ },
+ {
+  "id": "richard-allen-davis",
+  "name": "Richard Allen Davis",
+  "gender": "Male",
+  "jurisdiction": "California",
+  "sentenced": "1996-09-26",
+  "status": "On death row",
+  "statusDate": null,
+  "method": null,
+  "note": "Sentenced to death for the kidnapping and murder of Polly Klaas; a court denied his petition to recall the sentence in 2024.",
+  "profile": null,
+  "cases": [
+   "polly-klaas"
+  ]
+ },
+ {
+  "id": "richard-chase",
+  "name": "Richard Chase",
+  "gender": "Male",
+  "jurisdiction": "California",
+  "sentenced": "1979",
+  "status": "Died on death row",
+  "statusDate": "1980-12-26",
+  "method": null,
+  "note": "Sentenced to death on six counts of first-degree murder; died in his death row cell of an overdose of hoarded medication.",
+  "profile": "richard-chase",
+  "cases": []
+ },
+ {
+  "id": "richard-glossip",
+  "name": "Richard Glossip",
+  "gender": "Male",
+  "jurisdiction": "Oklahoma",
+  "sentenced": "1998",
+  "status": "Conviction overturned",
+  "statusDate": "2025-02-25",
+  "method": null,
+  "note": "Twice sentenced to death, in 1998 and 2004. The US Supreme Court vacated the conviction in 2025; in November 2026 he pleaded guilty to accessory after the fact while maintaining he had no part in the killing, and the murder charge was dropped.",
+  "profile": null,
+  "cases": [
+   "richard-glossip-oklahoma"
+  ]
+ },
+ {
+  "id": "richard-ramirez",
+  "name": "Richard Ramirez",
+  "gender": "Male",
+  "jurisdiction": "California",
+  "sentenced": "1989",
+  "status": "Died on death row",
+  "statusDate": "2013-06-07",
+  "method": null,
+  "note": "Sentenced to death for 13 murders; died of complications from lymphoma.",
+  "profile": "richard-ramirez",
+  "cases": []
+ },
+ {
+  "id": "richard-speck",
+  "name": "Richard Speck",
+  "gender": "Male",
+  "jurisdiction": "Illinois",
+  "sentenced": "1967-04-15",
+  "status": "Death sentence overturned",
+  "statusDate": "1971-06-28",
+  "method": null,
+  "note": "Sentenced to death for eight murders; the US Supreme Court set the sentence aside and he was resentenced in 1972 to 400 to 1,200 years. He died in custody in 1991.",
+  "profile": null,
+  "cases": [
+   "richard-speck"
+  ]
+ },
+ {
+  "id": "ricky-langley",
+  "name": "Ricky Langley",
+  "gender": "Male",
+  "jurisdiction": "Louisiana",
+  "sentenced": "1994-09-26",
+  "status": "Death sentence overturned",
+  "statusDate": null,
+  "method": null,
+  "note": "Sentenced to death for the murder of Jeremy Guillory; that conviction was set aside, and after two more trials he is serving life without parole for second-degree murder.",
+  "profile": null,
+  "cases": [
+   "jeremy-guillory-1992"
+  ]
+ },
+ {
+  "id": "robert-foley",
+  "name": "Robert Foley",
+  "gender": "Male",
+  "jurisdiction": "Kentucky",
+  "sentenced": "1993",
+  "status": "On death row",
+  "statusDate": null,
+  "method": null,
+  "note": "Death sentences from two trials, in 1993 and 1994, for six murders; a petition was pending at the US Supreme Court in late 2026.",
+  "profile": "robert-foley",
+  "cases": []
+ },
+ {
+  "id": "robert-yates",
+  "name": "Robert Yates",
+  "gender": "Male",
+  "jurisdiction": "Washington",
+  "sentenced": "2002",
+  "status": "Sentence commuted",
+  "statusDate": "2018",
+  "method": null,
+  "note": "Sentenced to death by a Pierce County jury; converted to life without parole after Washington's Supreme Court struck down the death penalty in 2018.",
+  "profile": "robert-yates",
+  "cases": []
+ },
+ {
+  "id": "rodney-alcala",
+  "name": "Rodney Alcala",
+  "gender": "Male",
+  "jurisdiction": "California",
+  "sentenced": "2010",
+  "status": "Died on death row",
+  "statusDate": "2021-07-24",
+  "method": null,
+  "note": "Sentenced to death in 2010 for five murders after two earlier death sentences were overturned; died of natural causes.",
+  "profile": "rodney-alcala",
+  "cases": []
+ },
+ {
+  "id": "rolando-cruz",
+  "name": "Rolando Cruz",
+  "gender": "Male",
+  "jurisdiction": "Illinois",
+  "sentenced": "1985",
+  "status": "Exonerated",
+  "statusDate": "1995-11",
+  "method": null,
+  "note": "Wrongly convicted of the murder of Jeanine Nicarico and sentenced to death; acquitted at a third trial in 1995 and pardoned on grounds of innocence in 2002.",
+  "profile": null,
+  "cases": [
+   "jeanine-nicarico-1983"
+  ]
+ },
+ {
+  "id": "scott-peterson",
+  "name": "Scott Peterson",
+  "gender": "Male",
+  "jurisdiction": "California",
+  "sentenced": "2005-03-16",
+  "status": "Death sentence overturned",
+  "statusDate": "2020-08-24",
+  "method": null,
+  "note": "Sentenced to death for the murders of Laci Peterson and their unborn son; the California Supreme Court overturned the sentence over jury-selection errors and he was resentenced in 2021 to life without parole.",
+  "profile": null,
+  "cases": [
+   "laci-peterson"
+  ]
+ },
+ {
+  "id": "shawn-grate",
+  "name": "Shawn Grate",
+  "gender": "Male",
+  "jurisdiction": "Ohio",
+  "sentenced": "2018",
+  "status": "On death row",
+  "statusDate": null,
+  "method": null,
+  "note": "Sentenced to death in Ashland County; affirmed by the Ohio Supreme Court in 2020.",
+  "profile": "shawn-grate",
+  "cases": []
+ },
+ {
+  "id": "sirhan-sirhan",
+  "name": "Sirhan Sirhan",
+  "gender": "Male",
+  "jurisdiction": "California",
+  "sentenced": "1969-04",
+  "status": "Sentence commuted",
+  "statusDate": "1972",
+  "method": null,
+  "note": "Sentenced to death for the assassination of Robert F. Kennedy; commuted to life after People v. Anderson voided California death sentences.",
+  "profile": null,
+  "cases": [
+   "robert-kennedy"
+  ]
+ },
+ {
+  "id": "ted-bundy",
+  "name": "Ted Bundy",
+  "gender": "Male",
+  "jurisdiction": "Florida",
+  "sentenced": "1979",
+  "status": "Executed",
+  "statusDate": "1989-01-24",
+  "method": "Electric chair",
+  "note": "Three death sentences, for the Chi Omega murders and the murder of Kimberly Leach.",
+  "profile": "ted-bundy",
+  "cases": [
+   "fsu-chi-omega-murders",
+   "kimberly-leach"
+  ]
+ },
+ {
+  "id": "thomas-capano",
+  "name": "Thomas Capano",
+  "gender": "Male",
+  "jurisdiction": "Delaware",
+  "sentenced": "1999",
+  "status": "Sentence commuted",
+  "statusDate": null,
+  "method": null,
+  "note": "Sentenced to death for the murder of Anne Marie Fahey; the sentence was later changed to life without parole and he died in prison in 2011.",
+  "profile": null,
+  "cases": [
+   "anne-marie-fahey-1996"
+  ]
+ },
+ {
+  "id": "timothy-mcveigh",
+  "name": "Timothy McVeigh",
+  "gender": "Male",
+  "jurisdiction": "Federal",
+  "sentenced": "1997-06-13",
+  "status": "Executed",
+  "statusDate": "2001-06-11",
+  "method": "Lethal injection",
+  "note": "Sentenced to death for the Oklahoma City bombing; executed at the federal penitentiary at Terre Haute, Indiana.",
+  "profile": null,
+  "cases": [
+   "okc-bombing"
+  ]
+ },
+ {
+  "id": "timothy-spencer",
+  "name": "Timothy Spencer",
+  "gender": "Male",
+  "jurisdiction": "Virginia",
+  "sentenced": "1988",
+  "status": "Executed",
+  "statusDate": "1994-04-27",
+  "method": "Electric chair",
+  "note": "Four death sentences in Arlington County, Richmond and Chesterfield County.",
+  "profile": "timothy-spencer",
+  "cases": []
+ },
+ {
+  "id": "tommy-lynn-sells",
+  "name": "Tommy Lynn Sells",
+  "gender": "Male",
+  "jurisdiction": "Texas",
+  "sentenced": "2000",
+  "status": "Executed",
+  "statusDate": "2014-04-03",
+  "method": "Lethal injection",
+  "note": "Sentenced to death for the capital murder of Kaylene Harris.",
+  "profile": "tommy-lynn-sells",
+  "cases": [],
+  "tdcj": "999367"
+ },
+ {
+  "id": "velma-barfield",
+  "name": "Velma Barfield",
+  "gender": "Female",
+  "jurisdiction": "North Carolina",
+  "sentenced": "1978",
+  "status": "Executed",
+  "statusDate": "1984-11-02",
+  "method": "Lethal injection",
+  "note": "Sentenced to death for the murder by poisoning of Stuart Taylor.",
+  "profile": "velma-barfield",
+  "cases": []
+ },
+ {
+  "id": "virginia-christian",
+  "name": "Virginia Christian",
+  "gender": "Female",
+  "jurisdiction": "Virginia",
+  "sentenced": "1912-04-09",
+  "status": "Executed",
+  "statusDate": "1912-08-16",
+  "method": "Electric chair",
+  "note": "Convicted of first-degree murder at 16 and executed one day after her 17th birthday.",
+  "profile": null,
+  "cases": [
+   "virginia-christian"
+  ]
+ },
+ {
+  "id": "wendi-andriano",
+  "name": "Wendi Andriano",
+  "gender": "Female",
+  "jurisdiction": "Arizona",
+  "sentenced": "2004-12-22",
+  "status": "On death row",
+  "statusDate": null,
+  "method": null,
+  "note": "Sentenced to death for the murder of her husband, Joe Andriano; affirmed by the Arizona Supreme Court in 2007.",
+  "profile": null,
+  "cases": [
+   "joe-andriano-2000"
+  ]
+ },
+ {
+  "id": "westley-allan-dodd",
+  "name": "Westley Allan Dodd",
+  "gender": "Male",
+  "jurisdiction": "Washington",
+  "sentenced": "1990",
+  "status": "Executed",
+  "statusDate": "1993-01-05",
+  "method": "Hanging",
+  "note": "Sentenced to death for the murders of Cole Neer, Billy Neer and Lee Iseli; hanged after waiving his appeals.",
+  "profile": "westley-allan-dodd",
+  "cases": []
+ },
+ {
+  "id": "william-bonin",
+  "name": "William Bonin",
+  "gender": "Male",
+  "jurisdiction": "California",
+  "sentenced": "1982",
+  "status": "Executed",
+  "statusDate": "1996-02-23",
+  "method": "Lethal injection",
+  "note": "Sentenced to death on 14 counts in Los Angeles and Orange counties; the first lethal injection carried out in California.",
+  "profile": "william-bonin",
+  "cases": []
+ },
+ {
+  "id": "willie-mak",
+  "name": "Kwan Fai \"Willie\" Mak",
+  "gender": "Male",
+  "jurisdiction": "Washington",
+  "sentenced": "1983-10-22",
+  "status": "Death sentence overturned",
+  "statusDate": "1988-11-10",
+  "method": null,
+  "note": "Sentenced to hang for the Wah Mee massacre; the sentence was overturned on appeal and he was resentenced in 2002 to life without parole.",
+  "profile": null,
+  "cases": [
+   "wah-mee-massacre"
+  ]
+ },
+ {
+  "id": "winston-moseley",
+  "name": "Winston Moseley",
+  "gender": "Male",
+  "jurisdiction": "New York",
+  "sentenced": "1964-06",
+  "status": "Death sentence overturned",
+  "statusDate": "1967-06",
+  "method": null,
+  "note": "Sentenced to death for the murder of Kitty Genovese; an appeals court reduced the sentence to life imprisonment. He died in prison in 2016.",
+  "profile": null,
+  "cases": [
+   "kitty-genovese"
+  ]
+ }
+]
