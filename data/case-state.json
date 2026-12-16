@@ -1313,6 +1313,15 @@
 "text": "4e588315c335",
 "timeline": "7a959205fe87"
 },
+"clyde-coppage-1970": {
+"events": 6,
+"last_date": "2026-12-02",
+"last_event": "Darleen Allen, 86, Coppage's wife at the time, is arrested in Chiefland on a second-degree murder warrant from Allegany County and held pending transfer to New York.",
+"name": "Clyde Coppage",
+"status": "Arrest Made",
+"text": "9a292dafc18b",
+"timeline": "658a06af11f7"
+},
 "colonial-pkwy-murders": {
 "events": 9,
 "last_date": "2026-09-18",
@@ -1558,12 +1567,12 @@
 },
 "darlene-gervins-1992": {
 "events": 6,
-"last_date": "2026-12-11",
-"last_event": "Scheduled preliminary hearing.",
+"last_date": "2026-12",
+"last_event": "A Franklin County grand jury indicts Carl on one count of murder; he remains held on $1 million bond and is presumed innocent.",
 "name": "Darlene Gervins",
-"status": "Arrest Made",
-"text": "9d0c217da029",
-"timeline": "0c9d82efc901"
+"status": "Pending Trial",
+"text": "1422f2ffc5a1",
+"timeline": "d58e1529a583"
 },
 "darlie-routier-1996": {
 "events": 10,
@@ -2537,6 +2546,15 @@
 "text": "e919799a4e42",
 "timeline": "13e4465e016a"
 },
+"harold-thelma-swain-1985": {
+"events": 8,
+"last_date": "2026-12-14",
+"last_event": "Scheduled sentencing; Sparre faces two life sentences with the possibility of parole.",
+"name": "Harold & Thelma Swain",
+"status": "Conviction",
+"text": "8b7701107aae",
+"timeline": "51215379008e"
+},
 "hazel-drew-1908": {
 "events": 7,
 "last_date": "2020",
@@ -3508,6 +3526,15 @@
 "status": "Unsolved",
 "text": "912b7bb9b4b5",
 "timeline": "1e9130158e0c"
+},
+"karen-snider-1966": {
+"events": 7,
+"last_date": "2026-12-15",
+"last_event": "Scheduled sentencing.",
+"name": "Karen Snider",
+"status": "Conviction",
+"text": "a4a1e59a540f",
+"timeline": "d4b2c8cc2ede"
 },
 "karen-swift-2011": {
 "events": 5,
@@ -4654,12 +4681,12 @@
 },
 "michael-vaughan-2021": {
 "events": 11,
-"last_date": "September 14, 2026",
-"last_event": "Trial scheduled to begin, expected to last approximately four weeks; Michael's remains have still not been found.",
+"last_date": "2027-03-29",
+"last_event": "Scheduled start of jury selection in Stacey Wondra's trial, moved from Payette County to Canyon County.",
 "name": "Michael Joseph Vaughan",
 "status": "Pending Trial",
-"text": "9ce52b718867",
-"timeline": "e2b8eee1a246"
+"text": "527eddd5170a",
+"timeline": "8d3a6790d84e"
 },
 "michele-harris-2001": {
 "events": 7,
@@ -5164,6 +5191,15 @@
 "status": "Unsolved",
 "text": "018d6e651ca0",
 "timeline": "4107e219b34c"
+},
+"patricia-last-2008": {
+"events": 5,
+"last_date": "2027-01-06",
+"last_event": "Scheduled arraignment in Woodford County.",
+"name": "Patricia Last",
+"status": "Pending Trial",
+"text": "81ef3b3a588a",
+"timeline": "42b768093813"
 },
 "patricia-meehan-1989": {
 "events": 6,

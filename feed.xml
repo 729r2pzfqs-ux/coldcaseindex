@@ -5,9 +5,54 @@
   <link rel="self" type="application/atom+xml" href="https://coldcaseindex.com/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://coldcaseindex.com/updates/"/>
   <id>https://coldcaseindex.com/feed.xml</id>
-  <updated>2026-12-09T00:00:00Z</updated>
+  <updated>2026-12-16T00:00:00Z</updated>
   <author><name>ColdCaseIndex</name><uri>https://coldcaseindex.com/</uri></author>
   <rights>CC BY-NC 4.0</rights>
+  <entry>
+    <title>Status change: Darlene Gervins, Arrest Made to Pending Trial</title>
+    <link rel="alternate" type="text/html" href="https://coldcaseindex.com/cases/darlene-gervins-1992/"/>
+    <id>tag:coldcaseindex.com,2026-12-16:darlene-gervins-1992/status</id>
+    <published>2026-12-16T00:00:00Z</published>
+    <updated>2026-12-16T00:00:00Z</updated>
+    <category term="status"/>
+    <content type="html">&lt;p&gt;Status changed from Arrest Made to Pending Trial. A defendant is awaiting trial and is presumed innocent unless convicted.&lt;/p&gt;&lt;p&gt;Darlene Gervins, 29, was found strangled in a bedroom of a house on Lilley Avenue on the east side of Columbus, Ohio, on February 15, 1992. Evidence sent to the Ohio Bureau of Criminal Investigation in 2019 produced a male DNA profile that matched Wayne Patrick Carl, 73, in CODIS in 2026.&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>New case: Patricia Last (2008, Kentucky)</title>
+    <link rel="alternate" type="text/html" href="https://coldcaseindex.com/cases/patricia-last-2008/"/>
+    <id>tag:coldcaseindex.com,2026-12-16:patricia-last-2008/added</id>
+    <published>2026-12-16T00:00:00Z</published>
+    <updated>2026-12-16T00:00:00Z</updated>
+    <category term="added"/>
+    <content type="html">&lt;p&gt;Patricia Last, a Saddlebred horse breeder, disappeared from her farm in southern Woodford County, Kentucky, in October 2008; her body was found wrapped in a tarp near the Kentucky River in March 2009 and her death was ruled a homicide.&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>New case: Karen Snider (1966, Illinois)</title>
+    <link rel="alternate" type="text/html" href="https://coldcaseindex.com/cases/karen-snider-1966/"/>
+    <id>tag:coldcaseindex.com,2026-12-16:karen-snider-1966/added</id>
+    <published>2026-12-16T00:00:00Z</published>
+    <updated>2026-12-16T00:00:00Z</updated>
+    <category term="added"/>
+    <content type="html">&lt;p&gt;Karen Snider, 18, was stabbed about 120 times in her home on Wilson Avenue in Calumet City, Illinois, on November 12, 1966, while her two-month-old daughter lay unharmed in a bassinet.&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>New case: Harold &amp; Thelma Swain (1985, Georgia)</title>
+    <link rel="alternate" type="text/html" href="https://coldcaseindex.com/cases/harold-thelma-swain-1985/"/>
+    <id>tag:coldcaseindex.com,2026-12-16:harold-thelma-swain-1985/added</id>
+    <published>2026-12-16T00:00:00Z</published>
+    <updated>2026-12-16T00:00:00Z</updated>
+    <category term="added"/>
+    <content type="html">&lt;p&gt;Harold Swain, 66, a deacon, and his wife Thelma were shot to death inside Rising Daughter Baptist Church in Camden County, Georgia, on March 11, 1985. Dennis Perry was convicted in 2003 and freed after DNA testing excluded him; on December 4, 2026, a Camden County jury convicted Erik Sparre of the…&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>New case: Clyde Coppage (1970, New York)</title>
+    <link rel="alternate" type="text/html" href="https://coldcaseindex.com/cases/clyde-coppage-1970/"/>
+    <id>tag:coldcaseindex.com,2026-12-16:clyde-coppage-1970/added</id>
+    <published>2026-12-16T00:00:00Z</published>
+    <updated>2026-12-16T00:00:00Z</updated>
+    <category term="added"/>
+    <content type="html">&lt;p&gt;The body of a man missing his head and hands was found on March 20, 1970, on Davis Hill Road in Andover, Allegany County, New York. DNA identified him in 2026 as Clyde Coppage, 35, of Genesee, Pennsylvania, and on December 2, 2026, his wife at the time, Darleen Allen, 86, was arrested in…&lt;/p&gt;</content>
+  </entry>
   <entry>
     <title>Timeline updated: Trudy Appleby</title>
     <link rel="alternate" type="text/html" href="https://coldcaseindex.com/cases/trudy-appleby-1996/"/>
@@ -412,50 +457,5 @@
     <updated>2026-09-29T00:00:00Z</updated>
     <category term="extended"/>
     <content type="html">&lt;p&gt;8 new events, latest July 25, 2025: Lori Vallow Daybell is sentenced to two additional life terms in Arizona for conspiring to murder Charles Vallow and to murder Brandon Boudreaux (convictions April 22 and June 12, 2025).&lt;/p&gt;&lt;p&gt;Sixteen-year-old Tylee Ryan and seven-year-old JJ Vallow disappeared in September 2019 and were found buried on the Idaho property of their mother&amp;#x27;s new husband, Chad Daybell, in June 2020.&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>Timeline updated: Tupac Shakur</title>
-    <link rel="alternate" type="text/html" href="https://coldcaseindex.com/cases/tupac-shakur/"/>
-    <id>tag:coldcaseindex.com,2026-09-29:tupac-shakur/extended</id>
-    <published>2026-09-29T00:00:00Z</published>
-    <updated>2026-09-29T00:00:00Z</updated>
-    <category term="extended"/>
-    <content type="html">&lt;p&gt;August 31, 2026: After a weeks-long trial, a Clark County jury deliberates about three hours and convicts Duane &amp;quot;Keffe D&amp;quot; Davis of first-degree murder with use of a deadly weapon in the killing of Tupac Shakur; sentencing is set for October 13, 2026, and Da&lt;/p&gt;&lt;p&gt;Rapper Tupac Shakur, 25, was shot in a drive-by attack near the Las Vegas Strip on September 7, 1996, and died six days later. No one was charged for 27 years. Duane &amp;quot;Keffe D&amp;quot; Davis was indicted in September 2023, and on August 31, 2026, a Clark County jury convicted him of first-degree murder…&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>Timeline updated: Tsutomu Miyazaki Victims</title>
-    <link rel="alternate" type="text/html" href="https://coldcaseindex.com/cases/tsutomu-miyazaki-japan-1989/"/>
-    <id>tag:coldcaseindex.com,2026-09-29:tsutomu-miyazaki-japan-1989/extended</id>
-    <published>2026-09-29T00:00:00Z</published>
-    <updated>2026-09-29T00:00:00Z</updated>
-    <category term="extended"/>
-    <content type="html">&lt;p&gt;6 new events, latest June 17, 2008: Miyazaki is hanged at the Tokyo Detention House.&lt;/p&gt;&lt;p&gt;Between August 1988 and June 1989, four girls aged 4 to 7 were abducted and killed in Tokyo and neighbouring Saitama Prefecture. Tsutomu Miyazaki was arrested in July 1989, sentenced to death by the Tokyo District Court in 1997 and, after the Supreme Court upheld the sentence in 2006, hanged at…&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>Timeline updated: Trudy Appleby</title>
-    <link rel="alternate" type="text/html" href="https://coldcaseindex.com/cases/trudy-appleby-1996/"/>
-    <id>tag:coldcaseindex.com,2026-09-29:trudy-appleby-1996/extended</id>
-    <published>2026-09-29T00:00:00Z</published>
-    <updated>2026-09-29T00:00:00Z</updated>
-    <category term="extended"/>
-    <content type="html">&lt;p&gt;8 new events, latest November 18, 2026: Scheduled hearing on a prosecution motion to hold Fisher in contempt.&lt;/p&gt;&lt;p&gt;Eleven-year-old Trudy Appleby disappeared from Moline, Illinois on August 21, 1996, after being seen getting into an older gray vehicle with a man; her body has never been found. Jamison Fisher was indicted in Henry County in August 2025 on first-degree murder charges.&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>Timeline updated: Tristan Brübach</title>
-    <link rel="alternate" type="text/html" href="https://coldcaseindex.com/cases/tristan-brubach-1998/"/>
-    <id>tag:coldcaseindex.com,2026-09-29:tristan-brubach-1998/extended</id>
-    <published>2026-09-29T00:00:00Z</published>
-    <updated>2026-09-29T00:00:00Z</updated>
-    <category term="extended"/>
-    <content type="html">&lt;p&gt;6 new events, latest December 2025: Frankfurt police say tips are still being checked but no promising leads have come in recently.&lt;/p&gt;&lt;p&gt;Thirteen-year-old Tristan Brübach was killed on the afternoon of March 26, 1998 in a pedestrian tunnel along the Liederbach stream near Frankfurt-Höchst railway station, where children found his body.&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>Timeline updated: Trevaline Evans</title>
-    <link rel="alternate" type="text/html" href="https://coldcaseindex.com/cases/trevaline-evans-1990/"/>
-    <id>tag:coldcaseindex.com,2026-09-29:trevaline-evans-1990/extended</id>
-    <published>2026-09-29T00:00:00Z</published>
-    <updated>2026-09-29T00:00:00Z</updated>
-    <category term="extended"/>
-    <content type="html">&lt;p&gt;6 new events, latest 2023: The case is re-examined in a Channel 4 documentary series.&lt;/p&gt;&lt;p&gt;Antiques dealer Trevaline Evans, 52, left her shop on Church Street in Llangollen, north Wales, on June 16, 1990, with a note on the door saying she would be back in two minutes. Her handbag stayed in the shop and her car nearby.&lt;/p&gt;</content>
   </entry>
 </feed>

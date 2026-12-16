@@ -3800,5 +3800,11 @@
 {"date": "2026-12-13", "fields": ["details"], "id": "tamla-horsford-2018", "kind": "revised", "name": "Tamla Horsford"},
 {"date": "2026-12-13", "fields": ["details"], "id": "trenny-gibson-1976", "kind": "revised", "name": "Teresa \"Trenny\" Lynn Gibson"},
 {"date": "2026-12-13", "fields": ["details"], "id": "thelma-todd", "kind": "revised", "name": "Thelma Todd"},
-{"date": "2026-12-13", "fields": ["details"], "id": "victor-shoemaker-1994", "kind": "revised", "name": "Victor Dwight Shoemaker Jr. (\"J.R.\")"}
+{"date": "2026-12-13", "fields": ["details"], "id": "victor-shoemaker-1994", "kind": "revised", "name": "Victor Dwight Shoemaker Jr. (\"J.R.\")"},
+{"date": "2026-12-16", "id": "clyde-coppage-1970", "kind": "added", "name": "Clyde Coppage"},
+{"date": "2026-12-16", "id": "harold-thelma-swain-1985", "kind": "added", "name": "Harold & Thelma Swain"},
+{"date": "2026-12-16", "id": "karen-snider-1966", "kind": "added", "name": "Karen Snider"},
+{"date": "2026-12-16", "id": "patricia-last-2008", "kind": "added", "name": "Patricia Last"},
+{"date": "2026-12-16", "from": "Arrest Made", "id": "darlene-gervins-1992", "kind": "status", "name": "Darlene Gervins", "to": "Pending Trial"},
+{"date": "2026-12-16", "fields": ["timeline", "details"], "id": "michael-vaughan-2021", "kind": "revised", "name": "Michael Joseph Vaughan"}
 ]

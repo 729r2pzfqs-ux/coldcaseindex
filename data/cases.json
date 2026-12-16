@@ -25045,6 +25045,10 @@
    {
     "title": "Idaho News 6 (KIVI) - Stacey Wondra trial delayed until 2027 in Michael Vaughan case",
     "url": "https://www.kivitv.com/canyon-county/stacey-wondra-trial-delayed-until-2027-in-michael-vaughan-case"
+   },
+   {
+    "title": "Idaho News 6/CBS2 - Trial in Michael Vaughan disappearance case shifted from Payette to Canyon County",
+    "url": "https://idahonews.com/news/local/trial-in-michael-vaughan-disappearance-case-shifted-from-payette-to-canyon-county"
    }
   ],
   "narrative": [
@@ -25092,11 +25096,11 @@
    },
    {
     "date": "2026-08-04",
-    "event": "The September 14, 2026 trial date is vacated after Stacey Wondra's defense waives his right to a speedy trial; jury selection is rescheduled to begin March 29, 2027. (The existing timeline entry dated September 14, 2026 is superseded and should be removed.)"
+    "event": "The September 14, 2026 trial date is vacated after Stacey Wondra's defense waives his right to a speedy trial; jury selection is rescheduled to begin March 29, 2027, in Canyon County."
    },
    {
-    "date": "September 14, 2026",
-    "event": "Trial scheduled to begin, expected to last approximately four weeks; Michael's remains have still not been found."
+    "date": "2027-03-29",
+    "event": "Scheduled start of jury selection in Stacey Wondra's trial, moved from Payette County to Canyon County."
    }
   ],
   "enriched": true
@@ -65554,14 +65558,14 @@
   "id": "darlene-gervins-1992",
   "name": "Darlene Gervins",
   "type": "Homicide",
-  "status": "Arrest Made",
+  "status": "Pending Trial",
   "year": 1992,
   "date": "February 15, 1992",
   "state": "Ohio",
   "city": "Columbus",
   "age": 29,
   "gender": "Female",
-  "summary": "Darlene Gervins, 29, was found strangled in a bedroom of a house on Lilley Avenue on the east side of Columbus, Ohio, on February 15, 1992. Evidence sent to the Ohio Bureau of Criminal Investigation in 2019 produced a male DNA profile that matched Wayne Patrick Carl, 73, in CODIS in 2026. He was charged with murder and arraigned on December 4, 2026, with bond set at $1 million; he is presumed innocent.",
+  "summary": "Darlene Gervins, 29, was found strangled in a bedroom of a house on Lilley Avenue on the east side of Columbus, Ohio, on February 15, 1992. Evidence sent to the Ohio Bureau of Criminal Investigation in 2019 produced a male DNA profile that matched Wayne Patrick Carl, 73, in CODIS in 2026. He was charged with murder and arraigned on December 4, 2026, with bond set at $1 million, and a Franklin County grand jury indicted him on one count of murder in December 2026; he is presumed innocent.",
   "lastSeen": "Found dead February 15, 1992, at a house on Lilley Avenue, Columbus, Ohio",
   "tags": [
    "strangulation",
@@ -65581,12 +65585,17 @@
    {
     "title": "ABC6 - Man charged with murder in 1992 cold case, held on $1 million bond after court appearance",
     "url": "https://abc6onyourside.com/news/local/newly-uncovered-dna-leads-to-murder-charge-in-decades-old-case-wayne-patrick-carl-february-1992-documents-police-investigation"
+   },
+   {
+    "title": "10TV WBNS via Yahoo News - Franklin County grand jury indicts man for 1992 Columbus murder",
+    "url": "https://www.yahoo.com/news/us/articles/franklin-county-grand-jury-indicts-181828360.html"
    }
   ],
   "narrative": [
    "On February 15, 1992, Darlene Gervins, 29, was found dead in a bedroom of a house at 546 Lilley Avenue in the South of Main area on the east side of Columbus, Ohio. A preliminary autopsy found that she had been strangled. Prosecutors later said the scene showed signs of violence and sexual assault. No one was charged, and the case went cold.",
    "In 2019 Columbus police sent items from the scene to the Ohio Bureau of Criminal Investigation, which developed an unknown male DNA profile and entered it into its database. In August 2026 the profile matched that of Wayne Patrick Carl in CODIS, the FBI's DNA database, according to The Columbus Dispatch. Detectives interviewed Carl in October 2026, when he denied knowing anything about the killing, and collected a DNA sample under a warrant; the state lab confirmed the match about two weeks later.",
-   "Carl, 73, a retired construction worker and Marine veteran, was arrested and charged with murder. At his arraignment in Franklin County Municipal Court on December 4, 2026, Judge Mary Kay Fenlon set bond at $1 million, and a preliminary hearing was scheduled for December 11, 2026. The Dispatch reported that Carl was convicted of criminal sexual conduct in Michigan in 1994. He has not been convicted in Gervins's death and is presumed innocent."
+   "Carl, 73, a retired construction worker and Marine veteran, was arrested and charged with murder. At his arraignment in Franklin County Municipal Court on December 4, 2026, Judge Mary Kay Fenlon set bond at $1 million, and a preliminary hearing was scheduled for December 11, 2026. The Dispatch reported that Carl was convicted of criminal sexual conduct in Michigan in 1994. He has not been convicted in Gervins's death and is presumed innocent.",
+   "In December 2026 a Franklin County grand jury indicted Carl on one count of murder, moving the case from municipal court to the Franklin County Court of Common Pleas, 10TV reported. Carl, who denied knowing about the crime when detectives interviewed him, has not been convicted and is presumed innocent."
   ],
   "timeline": [
    {
@@ -65610,8 +65619,8 @@
     "event": "Carl, 73, is arraigned on a murder charge in Franklin County Municipal Court; bond is set at $1 million."
    },
    {
-    "date": "2026-12-11",
-    "event": "Scheduled preliminary hearing."
+    "date": "2026-12",
+    "event": "A Franklin County grand jury indicts Carl on one count of murder; he remains held on $1 million bond and is presumed innocent."
    }
   ],
   "enriched": true
@@ -65677,6 +65686,298 @@
    {
     "date": "2026-12-02",
     "event": "The FBI offers a reward of up to $20,000; detectives say they are seeking to interview a person of interest believed to be in Mexico."
+   }
+  ],
+  "enriched": true
+ },
+ {
+  "id": "clyde-coppage-1970",
+  "name": "Clyde Coppage",
+  "type": "Homicide",
+  "status": "Arrest Made",
+  "year": 1970,
+  "date": "March 20, 1970",
+  "state": "New York",
+  "city": "Andover",
+  "age": 35,
+  "gender": "Male",
+  "summary": "The body of a man missing his head and hands was found on March 20, 1970, on Davis Hill Road in Andover, Allegany County, New York. DNA identified him in 2026 as Clyde Coppage, 35, of Genesee, Pennsylvania, and on December 2, 2026, his wife at the time, Darleen Allen, 86, was arrested in Chiefland, Florida, on a second-degree murder charge. She is presumed innocent.",
+  "lastSeen": "Early 1970, Genesee, Pennsylvania",
+  "tags": [
+   "decapitation",
+   "dna evidence",
+   "exhumation",
+   "extradition",
+   "new york state police",
+   "fbi case"
+  ],
+  "sources": [
+   {
+    "title": "The Wellsville Sun - Allegany County DA: Arrest made in the murder of Clyde Coppage in 1970",
+    "url": "https://wellsvillesun.com/blog/2026/12/11/allegany-county-da-arrest-made-in-the-murder-of-clyde-coppage-in-1970/"
+   },
+   {
+    "title": "WCJB - Levy County Sheriff's deputies make arrest in 1970 cold case from New York",
+    "url": "https://wcjb.com/2026/12/15/levy-county-sheriffs-deputies-make-arrest-1970-cold-case-new-york"
+   },
+   {
+    "title": "Gray News via AZFamily - 86-year-old woman accused of killing husband after body found without head, hands more than 50 years ago",
+    "url": "https://www.azfamily.com/2026/12/11/86-year-old-woman-accused-killing-husband-after-body-found-without-head-hands-more-than-50-years-ago/"
+   },
+   {
+    "title": "WJAR - Florida woman, 86, charged in 1970 Western NY cold case death of her husband",
+    "url": "https://turnto10.com/news/nation-world/woman-86-charged-in-1970-western-ny-cold-case-death-of-her-husband-darleen-allen-clyde-coppage-chiefland-florida-wrgb"
+   }
+  ],
+  "narrative": [
+   "On March 20, 1970, the body of a man was found on Davis Hill Road, a rural road just off State Route 417 east of the village of Andover in Allegany County, New York. The head and hands had been removed, which left investigators with no face to show and no fingerprints to compare. The man could not be identified, and the case stayed open for more than five decades.",
+   "The remains were exhumed in 2022 for DNA testing. Early in 2026 the DNA identified the man as Clyde Coppage, 35, of Genesee, Pennsylvania, a small community just across the state line. The identification gave the New York State Police a name to work with, and the case was investigated with the FBI and the Allegany County District Attorney's Office.",
+   "In May 2026 New York State Police contacted the Levy County Sheriff's Office in Florida about a search warrant. Investigators searched a home in Chiefland, Florida, on October 12, 2026, and the sheriff's office said the search turned up multiple pieces of significant evidence, without describing it.",
+   "On December 2, 2026, Darleen Allen, 86, who was Coppage's wife at the time of his death, was arrested at her Chiefland home on a warrant from Allegany County Court charging her with second-degree murder. She was held without bond in the Levy County jail pending transfer to New York. The district attorney's office stressed that she is presumed innocent unless proven guilty."
+  ],
+  "timeline": [
+   {
+    "date": "1970-03-20",
+    "event": "A man's body, missing its head and hands, is found on Davis Hill Road in Andover, New York."
+   },
+   {
+    "date": "2022",
+    "event": "The remains are exhumed for DNA testing."
+   },
+   {
+    "date": "2026",
+    "event": "DNA identifies the man as Clyde Coppage, 35, of Genesee, Pennsylvania."
+   },
+   {
+    "date": "2026-05",
+    "event": "New York State Police contact the Levy County Sheriff's Office in Florida about a search warrant."
+   },
+   {
+    "date": "2026-10-12",
+    "event": "Investigators search a home in Chiefland, Florida, and recover what police describe as significant evidence."
+   },
+   {
+    "date": "2026-12-02",
+    "event": "Darleen Allen, 86, Coppage's wife at the time, is arrested in Chiefland on a second-degree murder warrant from Allegany County and held pending transfer to New York."
+   }
+  ],
+  "enriched": true
+ },
+ {
+  "id": "harold-thelma-swain-1985",
+  "name": "Harold & Thelma Swain",
+  "type": "Multiple Homicide",
+  "status": "Conviction",
+  "year": 1985,
+  "date": "March 11, 1985",
+  "state": "Georgia",
+  "city": "Waverly",
+  "age": null,
+  "gender": "Multiple",
+  "summary": "Harold Swain, 66, a deacon, and his wife Thelma were shot to death inside Rising Daughter Baptist Church in Camden County, Georgia, on March 11, 1985. Dennis Perry was convicted in 2003 and freed after DNA testing excluded him; on December 4, 2026, a Camden County jury convicted Erik Sparre of the murders after hair from eyeglasses at the scene was linked to his maternal DNA.",
+  "tags": [
+   "church",
+   "shooting",
+   "wrongful conviction",
+   "exoneration",
+   "dna evidence",
+   "mitochondrial dna",
+   "gbi"
+  ],
+  "sources": [
+   {
+    "title": "The Atlanta Journal-Constitution - Erik Sparre found guilty of murder of Harold and Thelma Swain",
+    "url": "https://www.ajc.com/news/2026/12/erik-sparre-found-guilty-murder-harold-and-thelma-swain/"
+   },
+   {
+    "title": "Court TV - Man whose DNA was linked to church couple murder scene is found guilty",
+    "url": "https://www.courttv.com/news/man-whose-dna-was-linked-to-church-couple-murder-scene-is-found-guilty/"
+   },
+   {
+    "title": "WSB-TV - Man convicted in 1985 Georgia church murders after another man spent decades in prison",
+    "url": "https://www.wsbtv.com/news/local/man-convicted-1985-georgia-church-murders-after-another-man-spent-decades-prison/HN24JBAWTBBY3IXGQVQW7CWLUI/"
+   }
+  ],
+  "narrative": [
+   "On the evening of March 11, 1985, Harold Swain, 66, a retired pulpwood worker and church deacon, and his wife Thelma, a homemaker, were shot to death inside Rising Daughter Baptist Church near Waverly in Camden County, Georgia, during a Bible study night. A pair of eyeglasses was found next to their bodies. The killings went unsolved for years.",
+   "In 2000 Dennis Perry was arrested, and in 2003 he was convicted of the murders and sentenced to life in prison. Reporting by The Atlanta Journal-Constitution and work by the Georgia Innocence Project raised doubts about the case, including the alibi of another man, Erik Sparre. Hairs from the hinges of the eyeglasses were tested; the mitochondrial DNA excluded Perry and matched a sample given by Sparre's mother. In July 2020 Judge Stephen Scarlett overturned Perry's conviction and ordered a new trial, the Georgia Bureau of Investigation reopened the case, and in 2021 prosecutors dropped the charges against Perry after he had spent about two decades in prison.",
+   "Sparre was charged in 2021. His first trial ended in a mistrial in 2025. At the four-day retrial in December 2026, the glasses themselves could not be shown because they have been missing since 1988; prosecutors relied on the DNA results, three witnesses who said Sparre had admitted the killings, and a recorded phone call. The defense argued that mitochondrial DNA could not rule out other relatives on his mother's side.",
+   "On December 4, 2026, a Camden County jury deliberated about two and a half hours and found Sparre, 63, guilty of two counts of malice murder and two counts of felony murder. Sentencing was scheduled for December 14, 2026, with Sparre facing two life sentences with the possibility of parole; District Attorney Keith Higgins said he would ask for them to run consecutively."
+  ],
+  "timeline": [
+   {
+    "date": "1985-03-11",
+    "event": "Harold and Thelma Swain are shot to death inside Rising Daughter Baptist Church in Camden County, Georgia."
+   },
+   {
+    "date": "2000-01",
+    "event": "Dennis Perry is arrested for the murders."
+   },
+   {
+    "date": "2003",
+    "event": "Perry is convicted and sentenced to life in prison."
+   },
+   {
+    "date": "2020-07",
+    "event": "After mitochondrial DNA testing of hairs from the eyeglasses excludes Perry, Judge Stephen Scarlett overturns his conviction and orders a new trial; the GBI reopens the case."
+   },
+   {
+    "date": "2021",
+    "event": "Prosecutors drop the charges against Perry, and Erik Sparre is charged with the murders."
+   },
+   {
+    "date": "2025",
+    "event": "Sparre's first trial ends in a mistrial."
+   },
+   {
+    "date": "2026-12-04",
+    "event": "A Camden County jury convicts Sparre, 63, of two counts of malice murder and two counts of felony murder."
+   },
+   {
+    "date": "2026-12-14",
+    "event": "Scheduled sentencing; Sparre faces two life sentences with the possibility of parole."
+   }
+  ],
+  "enriched": true
+ },
+ {
+  "id": "karen-snider-1966",
+  "name": "Karen Snider",
+  "type": "Homicide",
+  "status": "Conviction",
+  "year": 1966,
+  "date": "November 12, 1966",
+  "state": "Illinois",
+  "city": "Calumet City",
+  "age": 18,
+  "gender": "Female",
+  "summary": "Karen Snider, 18, was stabbed about 120 times in her home on Wilson Avenue in Calumet City, Illinois, on November 12, 1966, while her two-month-old daughter lay unharmed in a bassinet. A 2022 tip-line call led police to reopen the case, DNA from her clothing led to the 2024 arrest of family friend James Barbier, and a Cook County jury convicted him on November 9, 2026.",
+  "tags": [
+   "stabbing",
+   "dna evidence",
+   "tip line",
+   "family friend",
+   "cook county"
+  ],
+  "sources": [
+   {
+    "title": "ABC7 Chicago - Cold case solved: James Barbier convicted in Karen Snider's murder at Calumet City home in 1966",
+    "url": "https://abc7chicago.com/post/cold-case-solved-james-barbier-convicted-karen-sniders-murder-calumet-city-illinois-home-1966/20028481/"
+   },
+   {
+    "title": "WGN-TV via Yahoo News - Conviction in nearly 60-year-old Calumet City cold case murder",
+    "url": "https://www.yahoo.com/news/us/articles/conviction-nearly-60-old-calumet-012026302.html"
+   },
+   {
+    "title": "CBS News - James Barbier charged in 1966 murder of Karen Snider",
+    "url": "https://www.cbsnews.com/news/james-barbier-charged-1966-murder-stabbing-karen-snider-cold-case"
+   },
+   {
+    "title": "ABC7 Chicago - Tip line call reinitiated 1966 Calumet City cold case, leading to arrest of 79-year-old man",
+    "url": "https://abc7chicago.com/james-barbier-charged-released-in-nearly-60-year-old-cold-case-karen-snider-found-stabbed-120-times-calumet-city-home-1966/14773816/"
+   }
+  ],
+  "narrative": [
+   "At about 11:10 p.m. on November 12, 1966, Paul Snider came home from work to the house in the 400 block of Wilson Avenue in Calumet City, Illinois, and found his wife Karen, 18, dead. Prosecutors later said she had been stabbed about 120 times. The couple's two-and-a-half-month-old daughter, Paula, was found unharmed in her bassinet in another room.",
+   "James Barbier, a family friend and a railroad coworker of Paul Snider, was a suspect from the start. According to court documents, he served as a pallbearer at Karen's funeral and was seen with cuts on his hands. Detectives did not have enough evidence to charge him, and the case went cold. Paul Snider died in 1989.",
+   "In December 2022 a man called Calumet City detectives to ask about the case, saying his grandmother had often talked about it, and the call led police to reopen it. Karen's preserved clothing was tested, investigators obtained a DNA sample from Barbier in Missouri under a search warrant in March 2023, and the blood on her dress was found to be a likely match. Barbier, then 79, was arrested at his home in Creve Coeur, Missouri, in late April 2024 and charged with first-degree murder; a judge released him on conditions to await trial.",
+   "On November 9, 2026, a Cook County jury found Barbier guilty of Karen Snider's murder, nearly 60 years after her death. Sentencing was scheduled for December 15, 2026."
+  ],
+  "timeline": [
+   {
+    "date": "1966-11-12",
+    "event": "Karen Snider, 18, is found stabbed to death in her Calumet City home; her infant daughter is unharmed."
+   },
+   {
+    "date": "1989",
+    "event": "Karen's husband, Paul Snider, dies."
+   },
+   {
+    "date": "2022-12",
+    "event": "A call to Calumet City detectives leads police to reopen the case."
+   },
+   {
+    "date": "2023-03",
+    "event": "Investigators obtain a DNA sample from James Barbier in Missouri under a search warrant."
+   },
+   {
+    "date": "2024-04",
+    "event": "Barbier, 79, is arrested in Creve Coeur, Missouri, and charged with first-degree murder; he is later released on conditions pending trial."
+   },
+   {
+    "date": "2026-11-09",
+    "event": "A Cook County jury finds Barbier guilty of Karen Snider's murder."
+   },
+   {
+    "date": "2026-12-15",
+    "event": "Scheduled sentencing."
+   }
+  ],
+  "enriched": true
+ },
+ {
+  "id": "patricia-last-2008",
+  "name": "Patricia Last",
+  "type": "Homicide",
+  "status": "Pending Trial",
+  "year": 2008,
+  "date": "October 2008",
+  "state": "Kentucky",
+  "city": "Versailles",
+  "age": null,
+  "gender": "Female",
+  "summary": "Patricia Last, a Saddlebred horse breeder, disappeared from her farm in southern Woodford County, Kentucky, in October 2008; her body was found wrapped in a tarp near the Kentucky River in March 2009 and her death was ruled a homicide. On December 9, 2026, a grand jury indicted her former farmhand Richard Kincaid, 60, on murder and evidence-tampering charges. He is presumed innocent.",
+  "lastSeen": "October 2008, her farm in Woodford County, Kentucky",
+  "tags": [
+   "horse farm",
+   "remains found",
+   "grand jury",
+   "cold case unit"
+  ],
+  "sources": [
+   {
+    "title": "LEX18 - Cold case arrest made in 2008 killing of Woodford County horse farm owner Patricia Last",
+    "url": "https://www.lex18.com/news/covering-kentucky/richard-kincaid-arrest-dec-10-2026"
+   },
+   {
+    "title": "WKYT - Arrest made in Versailles cold case murder",
+    "url": "https://www.wkyt.com/2026/12/10/arrest-made-versailles-cold-case-murder/"
+   },
+   {
+    "title": "WKYT - Friend of Patricia Last reacts to murder indictment in 2008 disappearance",
+    "url": "https://www.wkyt.com/2026/12/10/friend-patricia-last-reacts-murder-indictment-2008-disappearance/"
+   },
+   {
+    "title": "FOX 56 - Arrest made in nearly 2-decade-old Versailles cold case",
+    "url": "https://fox56news.com/news/local/arrest-made-in-nearly-2-decade-old-versailles-cold-case/amp/"
+   }
+  ],
+  "narrative": [
+   "Patricia Last bred American Saddlebred horses on her farm in southern Woodford County, Kentucky, once known as Long Shadow Farm, and ran it largely on her own with occasional hired help. On October 11, 2008, a friend reported her missing to Versailles police after another friend said she had not answered her phone all day. Her purse was still in the house and her animals had been left unattended.",
+   "Police first handled the case as a missing person investigation. In March 2009 her body was found wrapped in a tarp off Lillards Ferry Road near the Kentucky River, a few miles from her farm, and detectives ruled the death a homicide. No one was charged, and the case went cold.",
+   "Richard Kincaid had worked on Last's farm and had been fired a few days before she disappeared. He was named a person of interest in 2009 and later pleaded guilty to stealing equipment from the farm around the time of her disappearance. In 2024 the Versailles Police Department assigned a dedicated cold case detective to review the original investigation, and grant-funded lab testing of the original evidence played a key role in the renewed work.",
+   "On December 9, 2026, a Woodford County grand jury indicted Kincaid, 60, on charges of murder and tampering with physical evidence. He was arrested without incident at a traffic stop that evening and held without bond at the Woodford County Detention Center, with arraignment set for January 6, 2027. He has not been convicted and is presumed innocent."
+  ],
+  "timeline": [
+   {
+    "date": "2008-10-11",
+    "event": "Patricia Last is reported missing from her Woodford County horse farm; her purse is still in the house."
+   },
+   {
+    "date": "2009-03-26",
+    "event": "Her body is found wrapped in a tarp off Lillards Ferry Road near the Kentucky River; the death is ruled a homicide."
+   },
+   {
+    "date": "2024",
+    "event": "Versailles police assign a dedicated cold case detective to review the investigation."
+   },
+   {
+    "date": "2026-12-09",
+    "event": "A Woodford County grand jury indicts former farmhand Richard Kincaid, 60, on murder and evidence-tampering charges; he is arrested at a traffic stop that evening."
+   },
+   {
+    "date": "2027-01-06",
+    "event": "Scheduled arraignment in Woodford County."
    }
   ],
   "enriched": true
