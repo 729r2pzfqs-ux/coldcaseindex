@@ -77,6 +77,12 @@
 "query": "Anchorage",
 "match": "Anchorage, Alaska, United States"
 },
+"Andover|New York": {
+"lat": 42.1565,
+"lon": -77.7956,
+"query": "Andover",
+"match": "Village of Andover, Town of Andover, Allegany County, New York, 14806, United States"
+},
 "Anniston|Alabama": {
 "lat": 33.6625,
 "lon": -85.8283,
@@ -418,6 +424,12 @@
 "lon": -74.7227,
 "query": "Burlington",
 "match": "Burlington County, New Jersey, United States"
+},
+"Calumet City|Illinois": {
+"lat": 41.616,
+"lon": -87.5296,
+"query": "Calumet City",
+"match": "Calumet City, Thornton Township, Cook County, Illinois, 60409, United States"
 },
 "Cambridge|Massachusetts": {
 "lat": 42.3656,
@@ -2912,6 +2924,12 @@
 "query": "Vancouver",
 "match": "Vancouver, Clark County, Washington, United States"
 },
+"Versailles|Kentucky": {
+"lat": 38.0526,
+"lon": -84.7299,
+"query": "Versailles",
+"match": "Versailles, Woodford County, Kentucky, United States"
+},
 "Villisca|Iowa": {
 "lat": 40.9293,
 "lon": -94.9769,
@@ -2947,6 +2965,12 @@
 "lon": -77.0364,
 "query": "Washington",
 "match": "Washington, District of Columbia, United States"
+},
+"Waverly|Georgia": {
+"lat": 31.1033,
+"lon": -81.7264,
+"query": "Waverly",
+"match": "Waverly, Camden County, Georgia, United States"
 },
 "Wayland|Massachusetts": {
 "lat": 42.3632,
