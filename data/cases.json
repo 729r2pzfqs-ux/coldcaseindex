@@ -13155,13 +13155,18 @@
    {
     "title": "ABC News - How new DNA tech could solve JonBenét Ramsey's murder case 30 years later",
     "url": "https://abcnews.com/US/new-dna-tech-solve-jonbent-ramseys-murder-case/story?id=137603999"
+   },
+   {
+    "title": "City of Boulder - Why we remain determined in the JonBenét Ramsey investigation",
+    "url": "https://bouldercolorado.gov/news/why-we-remain-determined-jonbenet-ramsey-investigation"
    }
   ],
   "narrative": [
    "On the morning of December 26, 1996, six-year-old JonBenét Ramsey was reported missing from her family's home in Boulder, Colorado. Her mother, Patsy Ramsey, told police she found a two-and-a-half-page handwritten ransom note on a staircase demanding $118,000 — an amount reported to closely match a bonus her father, John Ramsey, had received. No child was taken. Several hours later, around 1:00 p.m., John Ramsey and a friend discovered the girl's body in a basement room of the house. According to the coroner, the autopsy attributed her death to \"asphyxia by strangulation associated with craniocerebral trauma.\" The killing drew intense national media attention that has continued for decades.",
    "The early investigation was widely criticized. Reporting and later official reviews noted that the crime scene was not immediately secured, that friends and family moved through the house, and that potential evidence was contaminated before forensic work was complete. Suspicion in the press and among some investigators initially focused on members of the Ramsey family, though none of them was ever charged with a crime. A Boulder County grand jury was convened on September 15, 1998, to examine the case. In 1999 the grand jury voted to indict John and Patsy Ramsey on charges related to child abuse resulting in death and being accessories to a crime, but District Attorney Alex Hunter declined to sign the indictment or prosecute, citing insufficient evidence. The existence and content of that grand jury vote were not made public until sealed documents were released on October 25, 2013.",
    "On July 9, 2008, Boulder District Attorney Mary Lacy publicly cleared the Ramsey family. Citing newly applied \"touch DNA\" analysis of an unidentified male profile recovered from JonBenét's clothing, Lacy wrote in a letter to John Ramsey that the evidence \"excludes\" the family as suspects and stated, \"to the extent that we may have contributed in any way to the public perception that you might have been involved in this crime, I am deeply sorry.\" The family members were therefore never charged and were publicly exonerated by the DA. Critics, including some forensic experts, later questioned how conclusive the DNA finding was, and in 2016 successor District Attorney Stan Garnett said Lacy's exoneration letter was not legally binding.",
-   "The case remains officially unsolved and is handled as an active homicide by the Boulder Police Department. The department says it convened a Cold Case Review Panel in December 2023 and reports having followed up on more than 21,000 tips and interviewed over 1,000 people across 19 states. In a statement dated November 27, 2024, Police Chief Steve Redfearn said, \"The assertion that there is viable evidence and leads we are not pursuing — to include DNA testing — is completely false,\" adding that detectives continue to work with DNA experts and outside labs. John Ramsey has publicly urged police to pursue investigative genetic genealogy on the unidentified male DNA, saying he believes newer techniques could identify the killer. In an ABC News interview published on November 6, 2026, Redfearn said the department is in talks with laboratories about forensic genetic genealogy testing of the unidentified male DNA but is cautious about sending samples, because very small samples can be consumed in testing; he said detectives are also testing new evidence and pursuing every lead. As of 2026, Boulder police continue to describe the case as active and ongoing, with periodic annual updates, and no arrest has been made."
+   "The case remains officially unsolved and is handled as an active homicide by the Boulder Police Department. The department says it convened a Cold Case Review Panel in December 2023 and reports having followed up on more than 21,000 tips and interviewed over 1,000 people across 19 states. In a statement dated November 27, 2024, Police Chief Steve Redfearn said, \"The assertion that there is viable evidence and leads we are not pursuing — to include DNA testing — is completely false,\" adding that detectives continue to work with DNA experts and outside labs. John Ramsey has publicly urged police to pursue investigative genetic genealogy on the unidentified male DNA, saying he believes newer techniques could identify the killer. In an ABC News interview published on November 6, 2026, Redfearn said the department is in talks with laboratories about forensic genetic genealogy testing of the unidentified male DNA but is cautious about sending samples, because very small samples can be consumed in testing; he said detectives are also testing new evidence and pursuing every lead. As of 2026, Boulder police continue to describe the case as active and ongoing, with periodic annual updates, and no arrest has been made.",
+   "On December 8, 2026, ahead of the 30th anniversary of the killing, Boulder District Attorney Michael Dougherty and Chief Redfearn published a joint opinion piece saying they remain committed to the case. They wrote that DNA analysis is being pursued and will be carried out once a proven technology can reliably test the samples available, and that consultation with the Colorado Cold Case Review Team in 2023 had produced additional leads."
   ],
   "timeline": [
    {
@@ -13207,6 +13212,10 @@
    {
     "date": "2026-11-06",
     "event": "In an ABC News interview, Police Chief Steve Redfearn says Boulder police are in talks with laboratories about forensic genetic genealogy testing of the unknown male DNA but are cautious because small samples can be consumed by testing."
+   },
+   {
+    "date": "2026-12-08",
+    "event": "District Attorney Michael Dougherty and Chief Redfearn publish a joint statement before the 30th anniversary, saying DNA testing will proceed once a proven technology can reliably test the available samples."
    }
   ],
   "enriched": true
@@ -13401,7 +13410,7 @@
   "city": "Las Vegas",
   "age": 25,
   "gender": "Male",
-  "summary": "Rapper Tupac Shakur, 25, was shot in a drive-by attack near the Las Vegas Strip on September 7, 1996, and died six days later. No one was charged for 27 years. Duane \"Keffe D\" Davis was indicted in September 2023, and on August 31, 2026, a Clark County jury convicted him of first-degree murder with a deadly weapon. Sentencing was set for October 13, 2026.",
+  "summary": "Rapper Tupac Shakur, 25, was shot in a drive-by attack near the Las Vegas Strip on September 7, 1996, and died six days later. No one was charged for 27 years. Duane \"Keffe D\" Davis was indicted in September 2023, and on August 31, 2026, a Clark County jury convicted him of first-degree murder with a deadly weapon. On October 13, 2026, he was sentenced to 40 years to life in prison.",
   "lastSeen": "September 7, 1996, East Flamingo Road and Koval Lane, near the Las Vegas Strip, Nevada",
   "tags": [
    "music",
@@ -13440,6 +13449,10 @@
    {
     "title": "TIME - Duane 'Keffe D' Davis Found Guilty of Tupac Shakur's Murder",
     "url": "https://time.com/article/2026/09/01/duane-davis-tupac-shakur-1996-killing-guilty-verdict/"
+   },
+   {
+    "title": "ABC7 News - Duane 'Keffe D' Davis gets 40 years to life in prison for orchestrating the murder of Tupac Shakur",
+    "url": "https://abc7news.com/story/duane-keffe-davis-faces-life-prison-orchestrating-murder-rapper-tupac-shakur/19934680/"
    }
   ],
   "narrative": [
@@ -13447,7 +13460,7 @@
    "At about 11:15 p.m. that night, Shakur was riding in a black BMW driven by Death Row Records co-founder Marion \"Suge\" Knight when a white Cadillac pulled up beside the car at a red light at East Flamingo Road and Koval Lane and shots were fired from it. NPR reported that Knight was also wounded and survived. Shakur was taken to University Medical Center of Southern Nevada, where he died on September 13, 1996, at age 25.",
    "For decades no one was charged. Orlando Anderson, whom prosecutors at the 2026 trial alleged had fired the shots, was never charged and, according to Wikipedia, was killed in an unrelated shooting in 1998. Duane \"Keffe D\" Davis, Anderson's uncle and a former leader of the South Side Compton Crips, later spoke publicly about the shooting in interviews and in his 2019 memoir, \"Compton Street Legend,\" saying he had been in the Cadillac and had passed a gun to the back seat, according to NPR.",
    "On July 17, 2023, the Las Vegas Metropolitan Police Department searched a house in Henderson, Nevada, in connection with the case, NPR reported; according to Wikipedia, the home belonged to Davis's wife. On September 29, 2023, a Clark County grand jury indicted Davis on a charge of murder with a deadly weapon, and he was arrested the same day. He is the only person ever charged in the killing.",
-   "Davis's trial took place in August 2026. Prosecutors argued that Davis did not fire the shots but directed the attack as a gang leader, in retaliation for the lobby beating of his nephew; the defense said Davis's public statements were embellishments meant to make money and that there was no physical evidence. On August 31, 2026, after deliberating for about three hours, the jury found Davis guilty of first-degree murder with use of a deadly weapon. NPR reported that prosecutors dropped a gang enhancement. According to NBC Los Angeles, Judge Carli Kierny ordered Davis held without bail and set sentencing for October 13, 2026."
+   "Davis's trial took place in August 2026. Prosecutors argued that Davis did not fire the shots but directed the attack as a gang leader, in retaliation for the lobby beating of his nephew; the defense said Davis's public statements were embellishments meant to make money and that there was no physical evidence. On August 31, 2026, after deliberating for about three hours, the jury found Davis guilty of first-degree murder with use of a deadly weapon. NPR reported that prosecutors dropped a gang enhancement. According to NBC Los Angeles, Judge Carli Kierny ordered Davis held without bail and set sentencing for October 13, 2026. On that date she sentenced him to 40 years to life in prison; his attorney said he would appeal, arguing that prosecutors had waited too long to bring the case."
   ],
   "timeline": [
    {
@@ -13488,7 +13501,7 @@
    },
    {
     "date": "2026-10-13",
-    "event": "Scheduled sentencing date."
+    "event": "Judge Carli Kierny sentences Davis to 40 years to life in prison; the defense says it will appeal."
    }
   ],
   "enriched": true
@@ -21211,20 +21224,20 @@
   "id": "delphi-murders",
   "name": "Abigail Williams & Liberty German",
   "type": "Multiple Homicide",
-  "status": "Conviction",
+  "status": "Pending Trial",
   "year": 2017,
   "date": "February 13, 2017",
   "state": "Indiana",
   "city": "Delphi",
   "age": null,
   "gender": "Female",
-  "summary": "Thirteen-year-old Abigail Williams and fourteen-year-old Liberty German were murdered while hiking the Monon High Bridge Trail in Delphi, Indiana, on February 13, 2017. Liberty recorded audio and video of a suspect on her phone. After more than five years, Richard Allen was arrested in October 2022; a jury convicted him on November 11, 2024, and he was sentenced to 130 years in prison. His appeal was argued before the Indiana Court of Appeals on September 21, 2026, and a ruling is pending.",
+  "summary": "Thirteen-year-old Abigail Williams and fourteen-year-old Liberty German were murdered while hiking the Monon High Bridge Trail in Delphi, Indiana, on February 13, 2017. Liberty recorded audio and video of a suspect on her phone. After more than five years, Richard Allen was arrested in October 2022; a jury convicted him in November 2024 and he was sentenced to 130 years in prison. On December 18, 2026, the Indiana Court of Appeals overturned the convictions 2-1 and ordered a new trial; the ruling is not yet final, and Allen is presumed innocent.",
   "lastSeen": "February 13, 2017, Monon High Bridge Trail, Delphi, IN",
   "tags": [
    "double homicide",
    "teenager",
    "audio evidence",
-   "recently solved"
+   "conviction overturned"
   ],
   "sources": [
    {
@@ -21258,6 +21271,18 @@
    {
     "title": "WNDU - Indiana court hears appeal in Richard Allen Delphi murders case",
     "url": "https://www.wndu.com/2026/09/21/indiana-court-hears-appeal-richard-allen-delphi-murders-case/"
+   },
+   {
+    "title": "ABC7 Chicago - Richard Allen's murder conviction overturned as Indiana appeals court orders new trial in Delphi killings",
+    "url": "https://abc7chicago.com/post/richard-allen-case-indiana-court-overturns-mans-conviction-murder-2-teens-delphi/20175089/"
+   },
+   {
+    "title": "WBIW - Indiana Court of Appeals decision overturns Richard Allen's convictions in Delphi murders case",
+    "url": "https://www.wbiw.com/2026/12/21/indiana-court-of-appeals-decision-overturns-richard-allens-convictions-in-delphi-murders-case-orders-new-trial/"
+   },
+   {
+    "title": "WLFI - IU law professor breaks down overturn of Richard Allen conviction",
+    "url": "https://www.wlfi.com/2026/12/18/iu-law-professor-breaks-down-overturn-richard-allen-conviction/"
    }
   ],
   "narrative": [
@@ -21265,7 +21290,8 @@
    "The investigation was shaped from the outset by evidence Libby German captured on her cellphone. Before the attack, she recorded video of a man walking on the bridge and audio in which a male voice instructs the girls to go \"down the hill.\" Investigators released a still image of the man, dubbed \"Bridge Guy,\" days after the murders, followed by the \"down the hill\" audio and, later, composite sketches of a suspect in 2017 and a revised sketch in 2019. Despite tens of thousands of tips and years of work by the Indiana State Police and the FBI, no arrest was made for more than five years.",
    "On October 26, 2022, authorities took Richard Matthew Allen, a Delphi pharmacy technician then in his early 50s, into custody; he was formally charged with murder on October 31, 2022. The case reportedly advanced after investigators re-examined a 2017 tip that had been misfiled, placing Allen on the trail the day of the killings. Prosecutors said an unspent .40-caliber round found between the girls' bodies had been cycled through a pistol owned by Allen. Before trial, Allen maintained his innocence, and his defense advanced a theory—disputed by prosecutors and largely excluded by the court—that the girls were killed in a ritualistic attack tied to a pagan group; those pre-trial defense claims were never proven.",
    "Allen's trial began on October 18, 2024, in Delphi before Special Judge Fran Gull. Jurors, brought in from Allen County, heard evidence over several weeks, including the cellphone recordings, the ammunition, and statements the state described as confessions Allen made while jailed. On November 11, 2024, the jury convicted Allen on all four counts—two counts of murder and two counts of felony murder—for the deaths of both girls. On December 20, 2024, Judge Gull sentenced him to the maximum, 65 years for each victim served consecutively, for a total of 130 years in prison.",
-   "Allen's attorneys said he would appeal and that he continued to maintain his innocence. In March 2025, the defense filed a notice of appeal with the Indiana Court of Appeals, later submitting a 113-page brief challenging both the conviction and the 130-year sentence. The appeal raises issues including the validity of the search warrant, the effect of Allen's lengthy pretrial solitary confinement on the reliability of his statements, and the trial court's exclusion of alternative-suspect evidence. As of 2026, Richard Allen's conviction stands and he remains incarcerated—transferred out of state under an interstate corrections agreement—while his appeal remains pending before the Indiana Court of Appeals."
+   "Allen's attorneys said he would appeal and that he continued to maintain his innocence. In March 2025, the defense filed a notice of appeal with the Indiana Court of Appeals, later submitting a 113-page brief challenging both the conviction and the 130-year sentence. The appeal raises issues including the validity of the search warrant, the effect of Allen's lengthy pretrial solitary confinement on the reliability of his statements, and the trial court's exclusion of alternative-suspect evidence. A three-judge panel heard oral arguments on September 21, 2026.",
+   "On December 18, 2026, the Court of Appeals overturned the convictions and the 130-year sentence in a 2-1 decision and ordered a new trial. Judge Elaine Brown, joined by Judge Nancy Vaidik, wrote that Allen's confessions, made after months in solitary confinement, should not have been admitted, and that the defense was wrongly barred from presenting evidence about alternative suspects and testimony from its own firearms expert. The court said it expressed no opinion on Allen's guilt or innocence. Judge Robert Altice dissented, writing that the trial was fair. The ruling takes effect only once it is certified; the state can ask for reconsideration or petition the Indiana Supreme Court, and the attorney general's office had not announced its next step in reports published through December 21. Allen remains in custody in an out-of-state prison, the murder charges are pending, and he is presumed innocent."
   ],
   "timeline": [
    {
@@ -21314,7 +21340,11 @@
    },
    {
     "date": "2026-09-21",
-    "event": "A three-judge panel of the Indiana Court of Appeals hears oral arguments in Richard Allen's appeal and takes the case under advisement; no ruling has been issued."
+    "event": "A three-judge panel of the Indiana Court of Appeals hears oral arguments in Richard Allen's appeal and takes the case under advisement."
+   },
+   {
+    "date": "2026-12-18",
+    "event": "The Indiana Court of Appeals overturns Allen's convictions 2-1 and orders a new trial, citing the admission of his confessions and the exclusion of defense evidence. The ruling is not yet final."
    }
   ],
   "enriched": true
@@ -22574,6 +22604,10 @@
    {
     "title": "PBS News (Associated Press) - The key evidence that linked Bryan Kohberger to the murders of 4 Idaho students",
     "url": "https://www.pbs.org/newshour/nation/the-key-evidence-that-linked-bryan-kohberger-to-the-murders-of-4-idaho-students"
+   },
+   {
+    "title": "WJLA - Kohberger's post-conviction case could stretch on as appeals loom",
+    "url": "https://wjla.com/news/nation-world/bryan-kohberger-judge-steven-hippler-post-conviction-relief-recusal-motion-guilty-plea-university-of-idaho-murders-idaho-appeals"
    }
   ],
   "narrative": [
@@ -22581,7 +22615,7 @@
    "The killings shocked the small college town and drew national attention. For nearly seven weeks no suspect was named and no weapon was recovered, fueling widespread community fear and prompting many students to leave Moscow. The FBI joined the Moscow Police Department and Idaho State Police, sifting through thousands of tips. Investigators publicly focused on a white Hyundai Elantra seen near the home and, in mid-December 2022, announced a review of tens of thousands of vehicle records to identify it.",
    "The investigative breakthrough came from forensic evidence. According to court filings, a knife sheath left at the scene carried touch DNA, which authorities said was analyzed using investigative genetic genealogy to develop a lead. Prosecutors stated that DNA later recovered from Bryan Christopher Kohberger, then a 28-year-old criminology PhD student at Washington State University in Pullman, about eight miles from Moscow, matched DNA on the sheath. Kohberger was arrested on December 30, 2022, at his family's home in Monroe County, Pennsylvania, on four counts of first-degree murder and one count of burglary, and was extradited to Idaho in early January 2023.",
    "A grand jury indicted Kohberger in May 2023, and prosecutors announced they would seek the death penalty. Kohberger stood silent at arraignment, and a not-guilty plea was entered on his behalf. Amid extensive pretrial litigation and publicity, the trial was moved from Latah County to Ada County (Boise), where Judge Steven Hippler presided. In a sudden resolution, Kohberger agreed to a plea deal and, on July 2, 2025, pleaded guilty to all four murders and the burglary charge, admitting responsibility and waiving his right to appeal in exchange for the state dropping its pursuit of capital punishment.",
-   "On July 23, 2025, Judge Hippler sentenced Kohberger to four consecutive terms of life in prison without the possibility of parole for the murders, plus the maximum 10 years for burglary. Victims' family members delivered impact statements at the hearing; Kohberger declined the opportunity to speak, and the judge noted that a definitive motive may never be publicly known. As of 2026, Kohberger is serving his life sentences in Idaho, and the case is legally closed following his conviction and sentencing."
+   "On July 23, 2025, Judge Hippler sentenced Kohberger to four consecutive terms of life in prison without the possibility of parole for the murders, plus the maximum 10 years for burglary. Victims' family members delivered impact statements at the hearing; Kohberger declined the opportunity to speak, and the judge noted that a definitive motive may never be publicly known. Kohberger is serving his life sentences in Idaho. In July 2026 he filed a petition for post-conviction relief seeking to withdraw his guilty plea. In December 2026 Judge Hippler denied his request to be removed from that case and extended the deadline for an amended petition to April 30, 2027; an evidentiary hearing, if one is needed, is not expected before early 2028, WJLA reported. The conviction and sentences remain in effect."
   ],
   "timeline": [
    {
@@ -22627,6 +22661,10 @@
    {
     "date": "2026-07",
     "event": "Kohberger files a petition for post-conviction relief in Ada County District Court seeking to withdraw his guilty plea; on August 29, 2026, he asks that Judge Steven Hippler be disqualified. His conviction and life sentences remain in effect."
+   },
+   {
+    "date": "2026-12-11",
+    "event": "Judge Hippler is reported to have denied Kohberger's request to remove him from the post-conviction case; the deadline for an amended petition is extended to April 30, 2027."
    }
   ],
   "enriched": true
@@ -46451,7 +46489,7 @@
   "city": "Morenci",
   "age": null,
   "gender": "Male",
-  "summary": "Andrew (9), Alexander (7) and Tanner (5) Skelton were last seen on Thanksgiving 2010 at their father's home in Morenci, Michigan, and have never been found. John Skelton served a prison term for unlawful imprisonment. In November 2025 he was charged with three counts of open murder; a judge ordered him to stand trial in September 2026. He has not been convicted of murder.",
+  "summary": "Andrew (9), Alexander (7) and Tanner (5) Skelton were last seen on Thanksgiving 2010 at their father's home in Morenci, Michigan, and have never been found. John Skelton served a prison term for unlawful imprisonment. In November 2025 he was charged with three counts of open murder; a judge ordered him to stand trial in September 2026. The trial is set to begin on September 7, 2027. He has not been convicted of murder.",
   "lastSeen": "November 25, 2010 (Thanksgiving Day), at their father's home in Morenci, Michigan",
   "tags": [
    "child",
@@ -46482,6 +46520,14 @@
    {
     "title": "Judge grants adjournment in John Skelton case - Yahoo News",
     "url": "https://www.yahoo.com/news/us/articles/judge-grants-adjournment-john-skelton-150934454.html"
+   },
+   {
+    "title": "WDIV ClickOnDetroit - Trial date set for father accused of murdering missing Skelton children",
+    "url": "https://www.clickondetroit.com/news/2026/12/16/watch-live-father-accused-in-death-of-missing-skelton-brothers-appears-in-court/"
+   },
+   {
+    "title": "WTVB - Trial date set in John Skelton murder case, could take ten weeks",
+    "url": "https://wtvbam.com/2026/12/16/trial-date-set-in-john-skelton-murder-case/"
    }
   ],
   "narrative": [
@@ -46489,7 +46535,7 @@
    "According to Wikipedia's summary of contemporary reporting, Skelton first said he had handed the boys to an acquaintance he called Joann Taylor, whom police could not find, and later said he had given them to an unnamed organization to protect them from their mother. He also said he had tried to hang himself the day after Thanksgiving. Searches were carried out in Michigan and Ohio, led by the Michigan State Police, CBS Detroit reported.",
    "Prosecutors dropped kidnapping charges, and in June 2011 Skelton pleaded no contest to unlawful imprisonment. On September 15, 2011, Lenawee County Circuit Judge Margaret Noe sentenced him to 10 to 15 years in prison, according to WDIV ClickOnDetroit. At the hearing he repeated that he had given the boys to an organization and did not say where they were. He was later denied parole several times.",
    "In March 2025, at their mother's request, a court declared the three boys legally dead. On November 12, 2025, shortly before Skelton was due to be released at the end of his sentence, he was charged with three counts of open murder and three counts of tampering with evidence, according to CBS Detroit and WDIV. Remains found in Montana in 2017 and in Tennessee in 2026 were determined not to be the Skelton boys, CBS Detroit reported.",
-   "A preliminary examination in Lenawee County 2A District Court began on August 24, 2026, and ran for seven days. On September 3, 2026, District Judge Laura J. Schaedler ruled that prosecutors had presented enough circumstantial evidence to send the case to circuit court for trial, although the defense argued that there were no bodies or physical evidence of a crime. Skelton waived arraignment on September 16, 2026, and a further hearing was set for October 14, 2026, according to WNEM. Skelton is presumed innocent of the murder charges unless proven guilty at trial. At the October 13, 2026 pretrial hearing the judge granted the defense a 30- to 60-day adjournment to obtain the preliminary examination transcripts, with the next pretrial hearing set for December 16, 2026; no trial date has been set."
+   "A preliminary examination in Lenawee County 2A District Court began on August 24, 2026, and ran for seven days. On September 3, 2026, District Judge Laura J. Schaedler ruled that prosecutors had presented enough circumstantial evidence to send the case to circuit court for trial, although the defense argued that there were no bodies or physical evidence of a crime. Skelton waived arraignment on September 16, 2026, and a further hearing was set for October 14, 2026, according to WNEM. Skelton is presumed innocent of the murder charges unless proven guilty at trial. At the October 13, 2026 pretrial hearing the judge granted the defense a 30- to 60-day adjournment to obtain the preliminary examination transcripts, with the next pretrial hearing set for December 16, 2026. At that hearing Lenawee County Circuit Judge Michael R. Olsaver set the trial to begin on September 7, 2027; it is expected to last about ten weeks."
   ],
   "timeline": [
    {
@@ -46531,6 +46577,14 @@
    {
     "date": "2026-10-13",
     "event": "At a pretrial hearing the judge grants a defense request for a 30- to 60-day adjournment to obtain and review the preliminary examination transcripts; the prosecution does not object. The next pretrial hearing is set for December 16, 2026."
+   },
+   {
+    "date": "2026-12-16",
+    "event": "Judge Michael R. Olsaver sets the murder trial for September 7, 2027, at a pretrial hearing."
+   },
+   {
+    "date": "2027-09-07",
+    "event": "Scheduled start of John Skelton's trial."
    }
   ],
   "enriched": true
@@ -55553,7 +55607,7 @@
   "city": "Spotsylvania",
   "age": 19,
   "gender": "Female",
-  "summary": "Katelin Akens, 19, vanished on December 5, 2015, after being dropped at her former stepfather's home in Partlow, Spotsylvania County, Virginia, for a ride toward a flight to Arizona. Her suitcase was found two days later beside River Road. She has not been found and no one is charged in her disappearance. Her former stepfather was arrested in April 2026 on child sex-offense charges and has pleaded not guilty.",
+  "summary": "Katelin Akens, 19, vanished on December 5, 2015, after being dropped at her former stepfather's home in Partlow, Spotsylvania County, Virginia, for a ride toward a flight to Arizona. Her suitcase was found two days later beside River Road. She has not been found and no one is charged in her disappearance. Her former stepfather, James Branton, was convicted in December 2026 of eight felony child abuse charges involving her and her younger sister; those charges do not concern the disappearance.",
   "lastSeen": "December 5, 2015, at her former stepfather's home in Partlow, Spotsylvania County, Virginia",
   "tags": [
    "homicide"
@@ -55582,6 +55636,14 @@
    {
     "title": "WTVR CBS 6 - Katelin Akens: Stepfather James Branton arrested 10 years after disappearance",
     "url": "https://www.wtvr.com/news/local-news/arrest-kaitlin-akens-disappearance-spotsylvania-virginia-april-10-2026"
+   },
+   {
+    "title": "Patch - Former stepfather of missing Katelin Akens convicted in Spotsylvania",
+    "url": "https://patch.com/virginia/fredericksburg/former-stepfather-missing-katelin-akens-convicted-spotsylvania"
+   },
+   {
+    "title": "NewsBreak / WTOP - Former stepfather convicted of sexually abusing missing Va. teen",
+    "url": "https://www.newsbreak.com/news/5075957635850-former-stepfather-convicted-of-sexually-abusing-missing-va-teen"
    }
   ],
   "narrative": [
@@ -55590,7 +55652,8 @@
    "The case remained a missing-person investigation for more than ten years. On April 10, 2026, Spotsylvania detectives and Virginia State Police arrested Branton on charges including aggravated sexual battery, custodial indecent liberties and child cruelty. WTOP reported that the charges concern alleged abuse of Akens and her younger sister between 2006 and 2011, when the girls and their mother lived with him. The sheriff's office named Akens as one of the alleged victims. Branton pleaded not guilty and was denied bond.",
    "Branton has not been charged in connection with the disappearance. At the April bond hearing, Commonwealth's Attorney Ryan Mehaffey told the court that newly obtained evidence showed a potential motive to kill Akens; WTOP noted it was the first time prosecutors had said in court that they believe she is dead, and that investigators had not disclosed evidence of her death. Defense attorney John Spencer said his client had cooperated, had been cleared by Child Protective Services years earlier, and that the allegation was a stretch. Lt. Col. Delbert Myrick of the sheriff's office told the Free Press that Branton was the primary suspect, though possibly not the only one.",
    "Investigators from the sheriff's office, state police, the FBI and the Virginia Department of Emergency Management searched three properties linked to Branton in April 2026 using excavators and ground-penetrating radar. Akens was not found, the Free Press reported.",
-   "In September 2026, WTOP reported that a Spotsylvania County grand jury had indicted Branton on 13 additional counts of possession of child sexual abuse material, and that his trial on the abuse charges, earlier set for July and then September, was expected to move to December. The sheriff's office says the investigation into the disappearance remains open and active."
+   "In September 2026, WTOP reported that a Spotsylvania County grand jury had indicted Branton on 13 additional counts of possession of child sexual abuse material, and that his trial on the abuse charges, earlier set for July and then September, was expected to move to December. The sheriff's office says the investigation into the disappearance remains open and active.",
+   "In December 2026 Branton, 47, was found guilty in Spotsylvania County Circuit Court of eight felony abuse charges involving Akens and her younger sister when they were children, Patch and WTOP reported on December 17. A separate jury trial on 13 counts of possessing child sexual abuse material is scheduled for January 13, 2027. Branton has not been charged in connection with Akens's disappearance, which remains unsolved."
   ],
   "timeline": [
    {
@@ -55620,6 +55683,14 @@
    {
     "date": "2026-09",
     "event": "A grand jury indicts Branton on 13 counts of possession of child sexual abuse material; his trial on the abuse charges is expected to be rescheduled for December."
+   },
+   {
+    "date": "2026-12-17",
+    "event": "Branton is reported convicted of eight felony child abuse charges involving Akens and her sister. He is not charged in her disappearance."
+   },
+   {
+    "date": "2027-01-13",
+    "event": "Scheduled start of Branton's separate trial on 13 counts of possessing child sexual abuse material."
    }
   ],
   "enriched": true
@@ -55875,7 +55946,7 @@
   "city": "Union",
   "age": null,
   "gender": "Male",
-  "summary": "Michael Smith, 3, and his brother Alex, 14 months, drowned on October 25, 1994 when their mother, Susan Smith, let her car roll into John D. Long Lake near Union, South Carolina, with the boys strapped inside. She first claimed a Black man had carjacked her, then confessed nine days later. She was convicted of two counts of murder in July 1995, is serving life, and was denied parole in November 2024.",
+  "summary": "Michael Smith, 3, and his brother Alex, 14 months, drowned on October 25, 1994 when their mother, Susan Smith, let her car roll into John D. Long Lake near Union, South Carolina, with the boys strapped inside. She first claimed a Black man had carjacked her, then confessed nine days later. She was convicted of two counts of murder in July 1995, is serving life, and was denied parole in November 2024 and again in November 2026.",
   "lastSeen": "October 25, 1994, John D. Long Lake, Union, South Carolina",
   "tags": [
    "child"
@@ -55900,6 +55971,10 @@
    {
     "title": "Wikipedia - Susan Smith",
     "url": "https://en.wikipedia.org/wiki/Susan_Smith"
+   },
+   {
+    "title": "SC Daily Gazette - Parole again denied for Susan Smith, 32 years after she killed her 2 sons",
+    "url": "https://scdailygazette.com/2026/11/19/parole-again-denied-for-susan-smith-32-years-after-she-killed-her-2-sons/"
    }
   ],
   "narrative": [
@@ -55907,7 +55982,7 @@
    "On November 3, 1994, ABC News reports, investigators confronted Smith and she confessed. She said she had let her car, a Mazda Protégé according to Wikipedia, roll down a boat ramp into the lake with the two boys fastened into their car seats. CBS News reports that the investigation later established the car took about six minutes to go under. The man she had described did not exist, and the false report was widely criticized for the suspicion it had directed at Black residents of the area.",
    "Smith was tried in 1995. Prosecutors, led by Tommy Pope, sought the death penalty. According to CBS News, their case was that she killed her sons because she believed they stood in the way of a relationship with the son of a wealthy local business owner, who had ended the affair. Wikipedia's account says that he had written to her that he did not want children, and that her lawyers, David Bruck and Judy Clarke, argued that she suffered from depression and a dependent personality disorder.",
    "Fox News reports that the jury convicted Smith of two counts of murder on July 22, 1995. The jurors declined to impose a death sentence and she received life in prison. Under the South Carolina law in force at the time, she became eligible to apply for parole after serving 30 years. She is held at Leath Correctional Institution in Greenwood.",
-   "Smith's first parole hearing was held on November 20, 2024, when she appeared by video link. The boys' father, David Smith, and the trial prosecutor both asked the board to refuse release. The board voted unanimously to deny parole, citing the nature and seriousness of the crime and her record of offenses in prison, which according to ABC News includes sexual contact with corrections officers and drug possession. Fox News reports that in October 2025 she was found to have broken prison rules by communicating with a documentary filmmaker. She may reapply every two years, and her next hearing has been reported as scheduled for November 19, 2026."
+   "Smith's first parole hearing was held on November 20, 2024, when she appeared by video link. The boys' father, David Smith, and the trial prosecutor both asked the board to refuse release. The board voted unanimously to deny parole, citing the nature and seriousness of the crime and her record of offenses in prison, which according to ABC News includes sexual contact with corrections officers and drug possession. Fox News reports that in October 2025 she was found to have broken prison rules by communicating with a documentary filmmaker. She may reapply every two years. At her second hearing, on November 19, 2026, the board again voted unanimously to deny parole, with one member recused, after David Smith said her release would be a \"huge injustice,\" the SC Daily Gazette reported."
   ],
   "timeline": [
    {
@@ -55936,7 +56011,7 @@
    },
    {
     "date": "2026-11-19",
-    "event": "Scheduled date of Smith's second parole hearing, as reported by Fox News."
+    "event": "The parole board unanimously denies parole at Smith's second hearing."
    }
   ],
   "enriched": true
@@ -56484,6 +56559,10 @@
    {
     "title": "Bing News results - ABC News \"Alex Murdaugh retrial set for next year\" / Greenville News",
     "url": "https://www.bing.com/news/search?q=Alex+Murdaugh+Supreme+Court+murder+convictions+overturned"
+   },
+   {
+    "title": "Live 5 News - South Carolina judge rejects Murdaugh bid to reconsider indictment ruling",
+    "url": "https://www.live5news.com/2026/12/04/south-carolina-judge-rejects-murdaugh-bid-reconsider-indictment-ruling/?outputType=amp"
    }
   ],
   "narrative": [
@@ -56492,7 +56571,7 @@
    "Prosecutors argued, NBC News reported, that Murdaugh committed the killings to win sympathy and draw attention away from financial wrongdoing that was about to be exposed. On March 2, 2023, after less than three hours of deliberation, the jury found him guilty of two counts of murder and two weapons counts. He was sentenced the next day to two consecutive life terms.",
    "Murdaugh's lawyers later alleged that the Colleton County clerk of court, Becky Hill, had made improper comments to jurors during the trial. A motion for a new trial was denied on January 29, 2024. NBC News reported that Hill pleaded guilty in 2025 to criminal charges that included showing sealed exhibits to a photographer and lying about it in court, and that she received probation.",
    "On May 13, 2026, the South Carolina Supreme Court unanimously overturned both murder convictions and ordered a new trial. According to NBC News, the court found that Hill had improperly influenced jurors, including by suggesting that they could not trust Murdaugh's testimony. The state attorney general said his office would seek to retry the case as soon as possible.",
-   "ABC News reported that Judge Debra McCaslin set the retrial for April 5, 2027, and, in an order dated September 8, 2026, moved it to Sumter County, about 80 miles from Walterboro, after concluding that Murdaugh could not receive a fair trial in Colleton County. Murdaugh continues to deny the killings and is presumed innocent of them pending retrial. He remains in prison on separate matters: he pleaded guilty to financial crimes involving theft from clients and is serving a 27-year state sentence and a concurrent 40-year federal sentence."
+   "ABC News reported that Judge Debra McCaslin set the retrial for April 5, 2027, and, in an order dated September 8, 2026, moved it to Sumter County, about 80 miles from Walterboro, after concluding that Murdaugh could not receive a fair trial in Colleton County. On December 4, 2026, the court declined to reconsider an earlier ruling that refused to dismiss the indictments, Live 5 News reported. Murdaugh continues to deny the killings and is presumed innocent of them pending retrial. He remains in prison on separate matters: he pleaded guilty to financial crimes involving theft from clients and is serving a 27-year state sentence and a concurrent 40-year federal sentence."
   ],
   "timeline": [
    {
@@ -56534,6 +56613,10 @@
    {
     "date": "2026-09-08",
     "event": "Judge Debra McCaslin orders the retrial moved to Sumter County."
+   },
+   {
+    "date": "2026-12-04",
+    "event": "The court refuses to reconsider its denial of Murdaugh's motion to dismiss the murder indictments."
    },
    {
     "date": "2027-04-05",
@@ -56790,7 +56873,7 @@
   "city": "Ivins",
   "age": null,
   "gender": "Multiple",
-  "summary": "Parenting YouTuber Ruby Franke and her business partner, counselor Jodi Hildebrandt, each pleaded guilty in December 2023 to four counts of aggravated child abuse of two of Franke's children. The case began on August 30, 2023, when Franke's 12-year-old son escaped from Hildebrandt's home in Ivins, Utah. Both women were sentenced on February 20, 2024 to four to 30 years in prison.",
+  "summary": "Parenting YouTuber Ruby Franke and her business partner, counselor Jodi Hildebrandt, each pleaded guilty in December 2023 to four counts of aggravated child abuse of two of Franke's children. The case began on August 30, 2023, when Franke's 12-year-old son escaped from Hildebrandt's home in Ivins, Utah. Both women were sentenced on February 20, 2024 to four to 30 years in prison. In December 2026 Utah's parole board declined to release either woman and set new hearings for April 2032.",
   "lastSeen": "August 30, 2023, Ivins, Washington County, Utah",
   "tags": [
    "social media"
@@ -56815,6 +56898,14 @@
    {
     "title": "Wikipedia - Ruby Franke",
     "url": "https://en.wikipedia.org/wiki/Ruby_Franke"
+   },
+   {
+    "title": "KSL - Parole denied for Franke and Hildebrandt",
+    "url": "https://www.ksl.com/article/51653707/parole-denied-for-franke-and-hildebrandt"
+   },
+   {
+    "title": "The Salt Lake Tribune - Utah's parole board decides when it will next consider releasing Ruby Franke and Jodi Hildebrandt",
+    "url": "https://www.sltrib.com/news/2026/12/21/ruby-franke-jodi-hildebrandt/"
    }
   ],
   "narrative": [
@@ -56823,7 +56914,8 @@
    "Franke pleaded guilty to four counts on December 18, 2023, and Hildebrandt pleaded guilty to four counts on December 27, 2023, according to the county attorney's office. The remaining two counts against each were removed under the plea agreements, and the Deseret News reported that Franke agreed to testify against Hildebrandt. In her plea, Franke admitted to withholding food and water, holding her son's head under water, keeping the two children isolated and making her daughter walk barefoot in the heat, the newspaper reported.",
    "Prosecutors described the abuse as including deprivation of food and water, forced physical labor outdoors in extreme heat, beatings, binding and isolation. The county attorney's office said investigators concluded that the two women were motivated by extreme religious beliefs and held that the treatment would make the children repent.",
    "On February 20, 2024, Judge John J. Walton of Utah's Fifth District Court sentenced each woman to four consecutive prison terms of one to 15 years. Utah law limits consecutive sentences of this kind to 30 years, so the effective sentence for each is four to 30 years, which the county attorney's office described as the maximum for the offense. At sentencing Franke told the court that the charges against her were just, the Deseret News reported. The length of time each woman actually serves will be decided by the Utah Board of Pardons and Parole.",
-   "KUTV reported in July 2024 that the board had postponed the women's first hearings from September 2024 to December 2026, ordered mental health reviews due by November 1, 2026, and required both to take part in a cognitive behavioral therapy program beforehand. Today.com reported in December 2025 that both were being held at the Utah State Correctional Facility in Salt Lake City. Wikipedia's article on Franke states that her husband, Kevin Franke, filed for divorce in November 2023 and that the divorce was finalized in March 2025."
+   "KUTV reported in July 2024 that the board had postponed the women's first hearings from September 2024 to December 2026, ordered mental health reviews due by November 1, 2026, and required both to take part in a cognitive behavioral therapy program beforehand. Today.com reported in December 2025 that both were being held at the Utah State Correctional Facility in Salt Lake City. Wikipedia's article on Franke states that her husband, Kevin Franke, filed for divorce in November 2023 and that the divorce was finalized in March 2025.",
+   "Both women had their first parole hearings on December 7, 2026. Franke admitted abusing the children and told the board she had treated them like prisoners, KSL reported; Hildebrandt declined to speak on her attorney's advice because she is appealing her case. On December 21, 2026, the Utah Board of Pardons and Parole announced that it had denied parole to both, saying the aggravating factors far outweighed the mitigating ones, and scheduled rehearings for April 2032."
   ],
   "timeline": [
    {
@@ -56855,8 +56947,12 @@
     "event": "The Utah Board of Pardons and Parole postpones the first parole hearings for both women to December 2026."
    },
    {
-    "date": "2026-12",
-    "event": "Scheduled month of the first parole board hearings for Franke and Hildebrandt."
+    "date": "2026-12-07",
+    "event": "Franke and Hildebrandt have their first parole board hearings."
+   },
+   {
+    "date": "2026-12-21",
+    "event": "The Utah Board of Pardons and Parole denies parole to both women and sets rehearings for April 2032."
    }
   ],
   "enriched": true
@@ -63800,7 +63896,7 @@
   "city": "Oklahoma City",
   "age": null,
   "gender": "Male",
-  "summary": "Motel owner Barry Van Treese was beaten to death at the Best Budget Inn in Oklahoma City in January 1997 by Justin Sneed, who testified that Richard Glossip put him up to it. Glossip was twice convicted and sentenced to death. The U.S. Supreme Court vacated his conviction on February 25, 2025, and he was released on $500,000 bond in May 2026. On November 12, 2026, weeks before a third trial, he pleaded guilty to accessory after the fact to first-degree murder while maintaining that he had no part in the killing; the murder charge was dropped. Sentencing is set for December 17, 2026.",
+  "summary": "Motel owner Barry Van Treese was beaten to death at the Best Budget Inn in Oklahoma City in January 1997 by Justin Sneed, who testified that Richard Glossip put him up to it. Glossip was twice convicted and sentenced to death. The U.S. Supreme Court vacated his conviction on February 25, 2025, and he was released on $500,000 bond in May 2026. On November 12, 2026, weeks before a third trial, he pleaded guilty to accessory after the fact to first-degree murder while maintaining that he had no part in the killing; the murder charge was dropped. On December 17, 2026, he was sentenced to 35 years with credit for time served and the rest suspended, and he will not return to prison.",
   "lastSeen": "January 1997, Best Budget Inn, Oklahoma City, Oklahoma (where Barry Van Treese was killed)",
   "tags": [
    "death row",
@@ -63846,6 +63942,14 @@
    {
     "title": "FOX 5 New York - Richard Glossip, ex-death row inmate, pleads guilty to lesser charge in Oklahoma",
     "url": "https://www.fox5ny.com/news/richard-glossip-ex-death-row-inmate-pleads-guilty-lesser-charge-oklahoma"
+   },
+   {
+    "title": "Death Penalty Information Center - Richard Glossip is freed after being sentenced to time served",
+    "url": "https://deathpenaltyinfo.org/richard-glossip-is-freed-after-being-sentenced-to-time-served-ending-nearly-30-year-legal-battle"
+   },
+   {
+    "title": "KOKH FOX 25 - Richard Glossip sentenced after guilty plea in 1997 Van Treese case",
+    "url": "https://okcfox.com/news/local/richard-glossip-sentenced-after-guilty-plea-in-1997-van-treese-murder-cover-up-case"
    }
   ],
   "narrative": [
@@ -63855,7 +63959,8 @@
    "On February 25, 2025, the U.S. Supreme Court reversed the state court and ordered a new trial. In an opinion by Justice Sonia Sotomayor, the court held that prosecutors had violated their duty under Napue v. Illinois to correct testimony they knew to be false, and that because Sneed's testimony was the only direct evidence of Glossip's guilt, the error could have affected the verdict, SCOTUSblog reported. The ruling did not decide whether Glossip is guilty or innocent.",
    "In June 2025 Drummond announced that the state would try Glossip again for first-degree murder, The Intercept reported; News 9 reported that the state is not seeking the death penalty. District Judge Heather Coyle denied bond in July 2025 and later left the case. Glossip's lawyers argued that a 2023 email exchange with the attorney general amounted to a binding plea agreement, under which he would have pleaded guilty to accessory after the fact and been released; the state denied that any deal was reached, and on April 10, 2026, District Judge Natalie Mai declined to enforce it, according to News 9.",
    "On May 14, 2026, Judge Mai set bond at $500,000, with electronic monitoring, a nightly curfew and a ban on leaving the state, and Glossip, then 63, left the Oklahoma County jail that afternoon, The Intercept reported. His trial was first set for September 2026. News 9 reported on July 28, 2026, that it had been moved, with jury selection scheduled for December 9, 2026, and the trial expected to last about three weeks. On October 27, 2026, Judge Mai denied a defense request to push the trial to April 2027 for additional DNA testing, keeping the December date.",
-   "The third trial did not take place. On November 12, 2026, Glossip pleaded guilty to accessory after the fact to first-degree murder, and prosecutors dropped the first-degree murder charge, according to the Death Penalty Information Center and FOX 5 New York. His attorney Don Knight said Glossip still maintains his innocence of the killing and entered the plea to bring the case to an end; according to FOX, the plea admits that Glossip helped put plexiglass over a broken motel window but says he did not know Van Treese's body was inside. Attorney General Gentner Drummond called accepting the plea a difficult decision for him and for the Van Treese family, and said it secures a conviction connected to the killing and gives the state its best chance of obtaining additional prison time. Sentencing is scheduled for December 17, 2026. The defense argues that Glossip has already served more than the maximum term for the offense, while the state intends to ask for more time; FOX reported that he could be released or returned to prison for up to 15 years."
+   "The third trial did not take place. On November 12, 2026, Glossip pleaded guilty to accessory after the fact to first-degree murder, and prosecutors dropped the first-degree murder charge, according to the Death Penalty Information Center and FOX 5 New York. His attorney Don Knight said Glossip still maintains his innocence of the killing and entered the plea to bring the case to an end; according to FOX, the plea admits that Glossip helped put plexiglass over a broken motel window but says he did not know Van Treese's body was inside. Attorney General Gentner Drummond called accepting the plea a difficult decision for him and for the Van Treese family, and said it secures a conviction connected to the killing and gives the state its best chance of obtaining additional prison time. Before sentencing, the defense argued that Glossip had already served more than the maximum term for the offense, while the state said it would ask for more time.",
+   "On December 17, 2026, Judge Mai sentenced Glossip to 35 years with credit for time served and suspended the remainder, leaving him on probation, the Death Penalty Information Center reported. Drummond's office had asked for the maximum of 45 years; he said he respected the judge's decision and that the case had been especially agonizing for the Van Treese family. KOKH reported that Glossip must also complete 200 hours of community service within two years. Justin Sneed, who carried out the killing, is serving life without parole."
   ],
   "timeline": [
    {
@@ -63912,7 +64017,7 @@
    },
    {
     "date": "2026-12-17",
-    "event": "Scheduled sentencing on the accessory charge."
+    "event": "Judge Natalie Mai sentences Glossip to 35 years with credit for time served and suspends the rest; he remains free on probation."
    }
   ],
   "enriched": true
@@ -65774,7 +65879,7 @@
   "city": "Waverly",
   "age": null,
   "gender": "Multiple",
-  "summary": "Harold Swain, 66, a deacon, and his wife Thelma were shot to death inside Rising Daughter Baptist Church in Camden County, Georgia, on March 11, 1985. Dennis Perry was convicted in 2003 and freed after DNA testing excluded him; on December 4, 2026, a Camden County jury convicted Erik Sparre of the murders after hair from eyeglasses at the scene was linked to his maternal DNA.",
+  "summary": "Harold Swain, 66, a deacon, and his wife Thelma were shot to death inside Rising Daughter Baptist Church in Camden County, Georgia, on March 11, 1985. Dennis Perry was convicted in 2003 and freed after DNA testing excluded him; on December 4, 2026, a Camden County jury convicted Erik Sparre of the murders after hair from eyeglasses at the scene was linked to his maternal DNA. He was sentenced to two consecutive life terms on December 14, 2026.",
   "tags": [
    "church",
    "shooting",
@@ -65796,13 +65901,21 @@
    {
     "title": "WSB-TV - Man convicted in 1985 Georgia church murders after another man spent decades in prison",
     "url": "https://www.wsbtv.com/news/local/man-convicted-1985-georgia-church-murders-after-another-man-spent-decades-prison/HN24JBAWTBBY3IXGQVQW7CWLUI/"
+   },
+   {
+    "title": "Yahoo News - Man sentenced to two life terms for 1985 church murders in Camden County",
+    "url": "https://www.yahoo.com/news/us/articles/stone-cold-killer-man-sentenced-020129589.html"
+   },
+   {
+    "title": "News4JAX - Man who gunned down Camden County couple inside their church in 1985 sentenced to life in prison",
+    "url": "https://www.news4jax.com/news/georgia/2026/12/14/man-who-gunned-down-camden-county-couple-inside-their-church-in-1985-to-be-sentenced-monday/"
    }
   ],
   "narrative": [
    "On the evening of March 11, 1985, Harold Swain, 66, a retired pulpwood worker and church deacon, and his wife Thelma, a homemaker, were shot to death inside Rising Daughter Baptist Church near Waverly in Camden County, Georgia, during a Bible study night. A pair of eyeglasses was found next to their bodies. The killings went unsolved for years.",
    "In 2000 Dennis Perry was arrested, and in 2003 he was convicted of the murders and sentenced to life in prison. Reporting by The Atlanta Journal-Constitution and work by the Georgia Innocence Project raised doubts about the case, including the alibi of another man, Erik Sparre. Hairs from the hinges of the eyeglasses were tested; the mitochondrial DNA excluded Perry and matched a sample given by Sparre's mother. In July 2020 Judge Stephen Scarlett overturned Perry's conviction and ordered a new trial, the Georgia Bureau of Investigation reopened the case, and in 2021 prosecutors dropped the charges against Perry after he had spent about two decades in prison.",
    "Sparre was charged in 2021. His first trial ended in a mistrial in 2025. At the four-day retrial in December 2026, the glasses themselves could not be shown because they have been missing since 1988; prosecutors relied on the DNA results, three witnesses who said Sparre had admitted the killings, and a recorded phone call. The defense argued that mitochondrial DNA could not rule out other relatives on his mother's side.",
-   "On December 4, 2026, a Camden County jury deliberated about two and a half hours and found Sparre, 63, guilty of two counts of malice murder and two counts of felony murder. Sentencing was scheduled for December 14, 2026, with Sparre facing two life sentences with the possibility of parole; District Attorney Keith Higgins said he would ask for them to run consecutively."
+   "On December 4, 2026, a Camden County jury deliberated about two and a half hours and found Sparre, 63, guilty of two counts of malice murder and two counts of felony murder. On December 14, 2026, Judge Stephen Scarlett imposed two consecutive life sentences. Because the murders took place in 1985, life without parole was not available, but the judge said he did not expect Sparre ever to leave prison."
   ],
   "timeline": [
    {
@@ -65835,7 +65948,7 @@
    },
    {
     "date": "2026-12-14",
-    "event": "Scheduled sentencing; Sparre faces two life sentences with the possibility of parole."
+    "event": "Judge Stephen Scarlett sentences Sparre to two consecutive life terms."
    }
   ],
   "enriched": true
@@ -65978,6 +66091,634 @@
    {
     "date": "2027-01-06",
     "event": "Scheduled arraignment in Woodford County."
+   }
+  ],
+  "enriched": true
+ },
+ {
+  "id": "nancy-guthrie-2026",
+  "name": "Nancy Guthrie",
+  "type": "Abduction",
+  "status": "Unsolved",
+  "year": 2026,
+  "date": "February 1, 2026",
+  "state": "Arizona",
+  "city": "Tucson",
+  "age": 84,
+  "gender": "Female",
+  "summary": "Nancy Guthrie, 84, the mother of NBC \"Today\" co-anchor Savannah Guthrie, was taken from her home in the Catalina Foothills near Tucson, Arizona, in the early hours of February 1, 2026. A doorbell camera recorded an armed, masked person at her door. The FBI is treating the case as a kidnapping for ransom; no one has been arrested and she has not been found. Rewards total more than $1.2 million.",
+  "lastSeen": "January 31, 2026, at her home in the Catalina Foothills near Tucson, Arizona",
+  "tags": [
+   "kidnapping",
+   "elderly",
+   "doorbell camera",
+   "celebrity family",
+   "reward"
+  ],
+  "sources": [
+   {
+    "title": "CP24 / CNN - Key developments six months into the search for Nancy Guthrie",
+    "url": "https://www.cp24.com/news/world/2026/08/01/here-are-the-key-developments-six-months-into-the-search-for-nancy-guthrie/"
+   },
+   {
+    "title": "CP24 / CNN - Authorities rule out new ransom note as not credible in the Nancy Guthrie case",
+    "url": "https://cp24.com/news/world/2026/11/02/authorities-rule-out-new-ransom-note-as-not-credible-in-the-nancy-guthrie-case-heres-the-latest"
+   },
+   {
+    "title": "KOMO News - Possible new ransom note in Nancy Guthrie case deemed not credible by authorities",
+    "url": "https://komonews.com/news/nation-world/authorities-fbi-pima-county-sheriffs-office-probe-possible-new-ransom-note-in-nancy-guthrie-disapperance-case-today-co-anchor-savannah-captors-kidnapping-suspects-arrests-reward"
+   },
+   {
+    "title": "Fox News - Nancy Guthrie among 3 haunting mysteries that stumped investigators in 2026",
+    "url": "https://foxnews.com/us/michael-ruiz-nancy-guthrie-among-3-haunting-mysteries-stumped-investigators-2026"
+   }
+  ],
+  "narrative": [
+   "Nancy Guthrie, 84, lived in the Catalina Foothills outside Tucson, Arizona. She was last seen on January 31, 2026. Overnight her doorbell camera was disconnected at 1:47 a.m. and her pacemaker app lost its connection at 2:28 a.m. Her family found her missing shortly before noon on February 1.",
+   "Within days, media outlets received ransom notes demanding millions of dollars in bitcoin. A second message, dated February 6, claimed that she had died. The Pima County Sheriff's Department released both notes in full in July 2026. The FBI has said that some of the messages it reviewed were not legitimate, and authorities have not confirmed whether Guthrie is alive.",
+   "On February 10 the FBI released images recovered from the doorbell camera showing an armed, masked person at the front door. The agency described a man of about 5 feet 9 to 5 feet 10 inches with an average build and a black 25-liter Ozark Trail backpack. A man detained that day was released the next morning. The sheriff said on February 16 that all members of the family had been cleared as suspects.",
+   "The family has offered up to $1 million and the FBI $100,000, part of rewards of more than $1.2 million in total. A new message received in September 2026 was judged not credible, and investigators travelled to Florida in the autumn to meet scientists about further DNA analysis. As of December 2026 no one had been arrested and no suspect had been named. Tips can be given to the FBI at 1-800-CALL-FBI or the sheriff's department at 520-351-4900."
+  ],
+  "timeline": [
+   {
+    "date": "2026-02-01",
+    "event": "Guthrie is taken from her home near Tucson in the early hours; her family finds her missing shortly before noon."
+   },
+   {
+    "date": "2026-02-10",
+    "event": "The FBI releases doorbell camera images of an armed, masked person at her front door."
+   },
+   {
+    "date": "2026-02-16",
+    "event": "The Pima County sheriff says all family members have been cleared as suspects."
+   },
+   {
+    "date": "2026-02-24",
+    "event": "The family offers a reward of up to $1 million."
+   },
+   {
+    "date": "2026-07-31",
+    "event": "The sheriff's department releases the full text of two ransom notes."
+   },
+   {
+    "date": "2026-09-29",
+    "event": "Authorities say a newly received ransom message is not credible."
+   },
+   {
+    "date": "2026-10-30",
+    "event": "Investigators are reported to have met scientists in Florida to further their DNA analysis."
+   }
+  ],
+  "enriched": true
+ },
+ {
+  "id": "keith-warren-1986",
+  "name": "Keith Warren",
+  "type": "Suspicious Death",
+  "status": "Unsolved",
+  "year": 1986,
+  "date": "July 31, 1986",
+  "state": "Maryland",
+  "city": "Silver Spring",
+  "age": 19,
+  "gender": "Male",
+  "summary": "Keith Warren, 19, was found hanging from a tree in a wooded area of Silver Spring, Maryland, on July 31, 1986, two days after he left home. Police ruled the death a suicide, which his family disputed for decades. The state medical examiner has since reclassified the manner of death as undetermined, and on December 22, 2026, Montgomery County police said the case could no longer be treated as a suicide and appealed for information.",
+  "lastSeen": "July 29, 1986, leaving home to meet friends in Silver Spring, Maryland",
+  "tags": [
+   "disputed suicide",
+   "reclassified death",
+   "reopened investigation",
+   "Unsolved Mysteries",
+   "reward"
+  ],
+  "sources": [
+   {
+    "title": "The Baltimore Banner - Montgomery County reopens case of Black man found hanging in 1986",
+    "url": "https://www.thebanner.com/community/criminal-justice/montgomery-county-keith-warren-hanging-case-ZT5VFU7LJJBBLDFPGNCTWYSMEM/"
+   },
+   {
+    "title": "WJLA - Tips sought in 5 unsolved Montgomery County deaths, including decades-old cold case",
+    "url": "https://wjla.com/news/local/tips-sought-in-5-unsolved-montgomery-county-deaths-including-decades-old-cold-case"
+   },
+   {
+    "title": "The MoCo Show - Investigation reopens into 1986 death of Montgomery County teen found hanging from a tree",
+    "url": "https://mocoshow.com/2025/11/07/investigation-reopens-into-1986-death-of-montgomery-county-teen-found-hanging-from-a-tree/"
+   },
+   {
+    "title": "Death of Keith Warren - Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Death_of_Keith_Warren"
+   }
+  ],
+  "narrative": [
+   "Keith Warren, a 19-year-old from Montgomery County, Maryland, left home on July 29, 1986, to meet friends and did not return. On the afternoon of July 31 he was found hanging from a tree in woods near his home in Silver Spring. Police quickly ruled the death a suicide, and his body was sent to a funeral home and embalmed before his family was told, according to Wikipedia's account of the case.",
+   "His mother, Mary Couey, never accepted the ruling. In 1992 she received police photographs of the scene from an anonymous sender and said the clothing in them did not match what had been returned to her. The body was exhumed in 1994, and The MoCo Show reported that a second autopsy found high levels of a chemical associated with antifreeze. The case was featured on Unsolved Mysteries in 1996 and in the 2022 documentary series Uprooted. Couey died in 2009, and her daughter, Sherri Warren, continued the campaign.",
+   "In November 2025 it was reported that the Maryland Office of the Chief Medical Examiner had reclassified the cause and manner of death as undetermined and that Montgomery County police were reopening the investigation.",
+   "At a news conference on December 22, 2026, acting Police Chief Darren Francke said a detective had brought forward new information and had concluded that the case could not be kept as a suicide. Police did not call the death a homicide, and no one has been named as a suspect. A reward of up to $10,000 is offered through Crime Solvers of Montgomery County at 1-866-411-8477."
+  ],
+  "timeline": [
+   {
+    "date": "1986-07-29",
+    "event": "Keith Warren, 19, leaves home to meet friends and does not return."
+   },
+   {
+    "date": "1986-07-31",
+    "event": "He is found hanging from a tree in woods in Silver Spring; the death is ruled a suicide."
+   },
+   {
+    "date": "1992-04-09",
+    "event": "His mother receives police photographs of the scene from an anonymous sender."
+   },
+   {
+    "date": "1994",
+    "event": "The body is exhumed for a second autopsy."
+   },
+   {
+    "date": "2025-11",
+    "event": "The state medical examiner is reported to have reclassified the death as undetermined; police reopen the investigation."
+   },
+   {
+    "date": "2026-12-22",
+    "event": "Montgomery County police say the case can no longer be treated as a suicide and appeal for information."
+   }
+  ],
+  "enriched": true
+ },
+ {
+  "id": "veta-hardebeck-1994",
+  "name": "Veta Hardebeck",
+  "type": "Homicide",
+  "status": "No Conviction",
+  "year": 1994,
+  "date": "February 16, 1994",
+  "state": "Oregon",
+  "city": "Gaston",
+  "age": 85,
+  "gender": "Female",
+  "summary": "Veta Hardebeck, an 85-year-old widow, was found beaten and strangled on the back porch of her farmhouse near Gaston, Oregon, on February 16, 1994. DNA testing led to the August 2026 indictment of Randall Gall, 66, who had been married to her niece. He died of natural causes about November 5, 2026, before trial, and the case was dismissed. He was never convicted.",
+  "lastSeen": "February 16, 1994, at her farmhouse near Gaston, Oregon",
+  "tags": [
+   "elderly",
+   "farmhouse",
+   "beating",
+   "strangulation",
+   "dna evidence",
+   "cold case arrest",
+   "suspect deceased"
+  ],
+  "sources": [
+   {
+    "title": "Washington County District Attorney - Cold case homicide defendant dies awaiting trial for 1994 murder",
+    "url": "https://washingtoncountyda.org/da/news/2026/12/21/cold-case-homicide-defendant-dies-awaiting-trial-1994-murder"
+   },
+   {
+    "title": "KATU - Cold case murder suspect accused of killing 85-year-old Oregon woman dies awaiting trial",
+    "url": "https://katu.com/news/local/cold-case-murder-suspect-accused-of-killing-85-year-old-oregon-woman-dies-awaiting-trial"
+   },
+   {
+    "title": "KPTV - Arrest made in 1994 cold case murder of 85-year-old Gaston woman",
+    "url": "https://www.kptv.com/2026/08/05/arrest-made-1994-cold-case-murder-85-year-old-gaston-woman/"
+   }
+  ],
+  "narrative": [
+   "Veta Hardebeck, 85, was a widow who lived alone on a five-acre property near Gaston in Washington County, Oregon. On February 16, 1994, her daughter found her dead on the enclosed back porch of her farmhouse. Her death was at first thought to be medical or accidental, but an autopsy showed that she was the victim of a homicide. The district attorney's office says she had been severely beaten and strangled, and that there was no sign of a burglary.",
+   "Detectives questioned Randall Gall in 1994. He was then 33, was married to Hardebeck's niece and worked as a farmhand for her brother-in-law. He denied making obscene phone calls that women in the family had received and declined to answer further questions. No one was arrested, and the case went unsolved for more than three decades.",
+   "In 2025 a $14,000 grant from the Brothers Car Collection and the Oregon Cold Case Investigators Association paid for new DNA testing. The district attorney's office says Gall's DNA was found on both of Hardebeck's gardening gloves. A Washington County grand jury indicted him for second-degree murder on August 3, 2026, and he was arrested at his home in Gaston. KATU reported that he maintained he was innocent.",
+   "Gall was treated for a serious illness in jail and was released on October 23, 2026, under an agreement with the sheriff's office. He died of natural causes 13 days later, and the case against him was dismissed. The district attorney's office announced his death on December 21, 2026. The charge was never tried and he was not convicted."
+  ],
+  "timeline": [
+   {
+    "date": "1994-02-16",
+    "event": "Veta Hardebeck, 85, is found beaten and strangled on the back porch of her farmhouse near Gaston."
+   },
+   {
+    "date": "2025",
+    "event": "A $14,000 grant pays for new DNA testing of evidence."
+   },
+   {
+    "date": "2026-08-03",
+    "event": "A grand jury indicts Randall Gall for second-degree murder; he is arrested at his home in Gaston."
+   },
+   {
+    "date": "2026-10-23",
+    "event": "Gall, seriously ill, is released from jail under an agreement with the sheriff's office."
+   },
+   {
+    "date": "2026-11-05",
+    "event": "Gall dies of natural causes on about this date, before trial; the case is dismissed."
+   },
+   {
+    "date": "2026-12-21",
+    "event": "The district attorney's office announces his death and sets out the evidence in the case."
+   }
+  ],
+  "enriched": true
+ },
+ {
+  "id": "deborah-kennedy-1997",
+  "name": "Deborah Kennedy",
+  "type": "Homicide",
+  "status": "Pending Trial",
+  "year": 1997,
+  "date": "February 1997",
+  "state": "Michigan",
+  "city": "Southfield",
+  "age": 40,
+  "gender": "Female",
+  "summary": "Deborah Kennedy, 40, was found stabbed to death in the laundry room of her home on Lee Baker Drive in Southfield, Michigan, in February 1997 after she did not arrive at work. In 2026 police arrested Robert Covington, 58, who had lived across the street, after linking a fingerprint and DNA to him. On December 17, 2026, a judge sent the case to circuit court for trial. He is presumed innocent.",
+  "lastSeen": "February 1997, her home on Lee Baker Drive, Southfield, Michigan",
+  "tags": [
+   "stabbing",
+   "neighbor",
+   "dna evidence",
+   "fingerprint evidence",
+   "cold case arrest"
+  ],
+  "sources": [
+   {
+    "title": "C&G Newspapers - Man charged with murder in cold case from 1997 bound over to circuit court",
+    "url": "https://www.candgnews.com/articles/latest-news-news/man-charged-with-murder-in-cold-case-from-1997-bound-over-to-circuit-court/"
+   },
+   {
+    "title": "FOX 2 Detroit - Southfield murder victim's neighbor arrested nearly 30 years after slaying",
+    "url": "https://www.fox2detroit.com/news/southfield-police-make-arrest-1997-cold-case-murder"
+   },
+   {
+    "title": "WDIV ClickOnDetroit - Family gets answers as DNA leads to arrest in 1997 Southfield murder case",
+    "url": "https://www.clickondetroit.com/news/local/2026/04/14/the-hurt-is-still-there-family-gets-answers-as-dna-leads-to-arrest-in-1997-southfield-murder-case/"
+   }
+  ],
+  "narrative": [
+   "Deborah Kennedy, 40, worked at the General Motors Tech Center and lived on Lee Baker Drive in Southfield, Michigan. On or around February 20, 1997, a co-worker reported that she had not come to work, and officers who went to check on her found her dead in the laundry room. She had been stabbed several times and had blunt force injuries and defensive wounds. Her credit card had been taken from her wallet and left on the floor.",
+   "The case went unsolved for more than 27 years. Southfield Detective Brian Weeks reopened it in June 2024 and had the evidence retested. Police say a fingerprint on the credit card was linked to Robert Covington in January 2025, and DNA from under Kennedy's fingernails in September 2025. Covington had lived across the street with his wife and mother-in-law at the time and left the state about two months after the killing.",
+   "Covington, 58, was arrested during a traffic stop in Royal Lakes, Illinois, in late March 2026 and extradited to Michigan. He was arraigned on April 9, 2026, on an open murder charge and held without bond in the Oakland County Jail.",
+   "At a preliminary examination on December 17, 2026, six witnesses testified before 46th District Court Judge Cynthia Arvant, who found probable cause and sent the case to Oakland County Circuit Court. The defense argued that the evidence does not place Covington inside the home or in possession of the weapon. Arraignment in circuit court was set for December 30, 2026. Covington has not been convicted and is presumed innocent."
+  ],
+  "timeline": [
+   {
+    "date": "1997-02-20",
+    "event": "Deborah Kennedy, 40, is killed on or around this date and found in her Southfield home after missing work."
+   },
+   {
+    "date": "2024-06",
+    "event": "Southfield police reopen the case and have the evidence retested."
+   },
+   {
+    "date": "2025-01",
+    "event": "A fingerprint on her credit card is linked to Robert Covington."
+   },
+   {
+    "date": "2025-09",
+    "event": "DNA from under her fingernails is linked to Covington."
+   },
+   {
+    "date": "2026-03",
+    "event": "Covington, 58, is arrested during a traffic stop in Royal Lakes, Illinois."
+   },
+   {
+    "date": "2026-04-09",
+    "event": "He is arraigned on an open murder charge and held without bond."
+   },
+   {
+    "date": "2026-12-17",
+    "event": "A district judge finds probable cause and sends the case to Oakland County Circuit Court."
+   },
+   {
+    "date": "2026-12-30",
+    "event": "Scheduled arraignment in Oakland County Circuit Court."
+   }
+  ],
+  "enriched": true
+ },
+ {
+  "id": "linda-rhodes-1974",
+  "name": "Linda Jane Rhodes",
+  "type": "Unidentified Person",
+  "status": "Identified",
+  "year": 1974,
+  "date": "August 1974",
+  "state": "Oklahoma",
+  "city": "Norman",
+  "age": null,
+  "gender": "Female",
+  "summary": "In August 1974 a volunteer sheriff's deputy inspecting an oil pipeline in Cleveland County, Oklahoma, found a woman's skeleton in a shallow grave. She had died of blunt force trauma to the head and went unidentified for 52 years. On December 16, 2026, the state attorney general's office named her as Linda Jane (Eason) Rhodes, a mother of two, after genetic genealogy led to her children. Her killing is unsolved.",
+  "lastSeen": "Not publicly reported; she had lived in northeast Oklahoma",
+  "tags": [
+   "jane doe",
+   "genetic genealogy",
+   "othram",
+   "remains found",
+   "blunt force trauma",
+   "cold case unit"
+  ],
+  "sources": [
+   {
+    "title": "Oklahoma Attorney General - Cold Case Unit identifies 1974 Cleveland County homicide victim",
+    "url": "https://oklahoma.gov/oag/news/newsroom/2026/december/cold-case-unit-identifies-1974-cleveland-county-homicide-victim.html"
+   },
+   {
+    "title": "KOKH FOX 25 - Blunt force homicide from 1974 leads to ID of Linda Jane Rhodes in Cleveland County case",
+    "url": "https://okcfox.com/news/local/blunt-force-homicide-from-1974-leads-to-id-of-linda-jane-rhodes-in-cleveland-county-case"
+   },
+   {
+    "title": "News 9 - Linda Rhodes identified in 1974 Cleveland County cold case",
+    "url": "https://www.news9.com/crime/linda-rhodes-identified-1974-cleveland-county-cold-case"
+   }
+  ],
+  "narrative": [
+   "In August 1974 a volunteer deputy with the Cleveland County Sheriff's Office was inspecting an oil pipeline about half a mile south of Rock Creek Road on 84th Avenue NE, in the Norman area of Oklahoma, when he found skeletal remains in a shallow grave. The state medical examiner's office determined that they were those of a woman in her 30s or 40s and ruled her death a homicide caused by blunt force trauma to the head.",
+   "Repeated rounds of DNA testing over the following decades did not produce a name. A full DNA profile was finally developed in 2025, the year in which the Oklahoma attorney general's office set up its Cold Case Unit with a federal grant.",
+   "Forensic genetic genealogy pointed to two people who could be the woman's children. Agents travelled to Illinois to collect a sample from one of them, and the comparison confirmed that she was Linda Jane (Eason) Rhodes. Her daughter had been 11 months old when the remains were found. Othram, the FBI, the Oklahoma State Bureau of Investigation and the University of North Texas Center for Human Identification took part in the work.",
+   "Attorney General Gentner Drummond announced the identification on December 16, 2026, and said his office is still working to find who was responsible. Investigators want to establish why Rhodes, who lived in northeast Oklahoma, was found in Cleveland County. No suspect has been named."
+  ],
+  "timeline": [
+   {
+    "date": "1974-08",
+    "event": "A volunteer deputy finds a woman's skeleton in a shallow grave in Cleveland County; the death is ruled a homicide."
+   },
+   {
+    "date": "2025",
+    "event": "A full DNA profile is developed after decades of unsuccessful testing."
+   },
+   {
+    "date": "2026-12-16",
+    "event": "The Oklahoma attorney general's office announces that she was Linda Jane (Eason) Rhodes, a mother of two."
+   }
+  ],
+  "enriched": true
+ },
+ {
+  "id": "jianlan-zhu-2013",
+  "name": "JianLan Zhu",
+  "type": "Homicide",
+  "status": "Unsolved",
+  "year": 2013,
+  "date": "February 2013",
+  "state": "Pennsylvania",
+  "city": "Reading",
+  "age": 47,
+  "gender": "Female",
+  "summary": "JianLan Zhu, a 47-year-old street vendor in Reading, Pennsylvania, was reported missing on February 25, 2013. Human remains found in woods beside Interstate 176 in Cumru Township in April 2025 were identified as hers in December 2026 through a DNA sample from her son in China. Her death has been ruled a homicide. No suspect has been named, and Berks County detectives are asking for information.",
+  "lastSeen": "February 2013, Reading, Pennsylvania, where she lived on the 400 block of Walnut Street",
+  "tags": [
+   "remains identified",
+   "othram",
+   "dna identification",
+   "immigrant",
+   "mother"
+  ],
+  "sources": [
+   {
+    "title": "NBC10 Philadelphia - Body of woman who went missing in 2013 found in Berks County in 2025",
+    "url": "https://www.nbcphiladelphia.com/news/local/body-of-woman-who-went-missing-in-2013-found-in-berks-county-in-2025/4512907/"
+   },
+   {
+    "title": "The Philadelphia Inquirer - A DNA sample from China helped investigators ID human remains found in Berks County",
+    "url": "https://www.inquirer.com/news/pennsylvania/berks-county-jianlan-zhu-dna-20261216.html"
+   },
+   {
+    "title": "abc27 - Body found in Berks County woods identified as woman missing since 2013",
+    "url": "https://www.abc27.com/news/body-found-in-berks-county-woods-identified-as-woman-missing-since-2013/amp/"
+   }
+  ],
+  "narrative": [
+   "JianLan Zhu came to the United States from China in about 1998 and was granted asylum in 2010. She lived on the 400 block of Walnut Street in Reading, Pennsylvania, and sold DVDs as a street vendor. Her boyfriend reported her missing to Reading police on February 25, 2013. She was 47, and her belongings were still in her apartment.",
+   "On April 28, 2025, Cumru Township police and Berks County detectives were called to human remains in a wooded area beside Interstate 176, between the Green Hills and Route 724 exits. The bones showed trauma. Some of the clothing had been made in China and was not known to be sold commercially in the United States, The Philadelphia Inquirer reported. Forensic anthropologists at the University of South Florida concluded that the remains were those of an Asian woman of about 45 or older and that the injuries indicated homicide.",
+   "State police extracted DNA but could not match it to anyone. Investigators then compared the case with missing person reports, traced relatives and obtained a sample from Zhu's son in China. On December 2, 2026, Othram's laboratory in Texas confirmed a mother and son relationship.",
+   "The identification was announced in mid-December 2026. Investigators believe Zhu was killed around the time she disappeared. The cause of death has not been released and no suspect has been named. Tips can be given to Berks County detectives at 610-478-7171, Cumru Township police at 610-777-9595, or anonymously to Crime Alert Berks County at 877-373-9913."
+  ],
+  "timeline": [
+   {
+    "date": "2013-02-25",
+    "event": "JianLan Zhu, 47, is reported missing to Reading police."
+   },
+   {
+    "date": "2025-04-28",
+    "event": "Human remains are found in woods beside Interstate 176 in Cumru Township."
+   },
+   {
+    "date": "2025-11",
+    "event": "Forensic anthropologists report that the remains are those of an Asian woman of about 45 or older."
+   },
+   {
+    "date": "2026-12-02",
+    "event": "DNA from her son in China confirms that the remains are Zhu's."
+   },
+   {
+    "date": "2026-12-15",
+    "event": "The identification is made public and detectives appeal for information about her killing."
+   }
+  ],
+  "enriched": true
+ },
+ {
+  "id": "clara-marrone-1974",
+  "name": "Clara Marrone",
+  "type": "Homicide",
+  "status": "Solved",
+  "year": 1974,
+  "date": "November 24, 1974",
+  "state": "Florida",
+  "city": "Altamonte Springs",
+  "age": null,
+  "gender": "Female",
+  "summary": "The body of a woman was found beside Northlake Boulevard in Altamonte Springs, Florida, on November 24, 1974. Serial killer Gerald Stano confessed in 1982 to stabbing her but did not know her name. On December 18, 2026, police announced that genetic genealogy had identified her as Clara Marrone, a mother of five born in New Jersey in 1932. Stano was executed in 1998 for another murder.",
+  "lastSeen": "Summer 1974, when relatives last saw her",
+  "tags": [
+   "jane doe",
+   "genetic genealogy",
+   "serial killer victim",
+   "stabbing",
+   "hitchhiking",
+   "mother"
+  ],
+  "sources": [
+   {
+    "title": "WFTV - Woman found dead in Altamonte Springs in 1974 identified as Clara Marrone",
+    "url": "https://www.wftv.com/news/local/woman-found-dead-altamonte-springs-1974-identified-clara-marrone/3YJUVX7IYFB4VM4C4QNSNZ3AFU/"
+   },
+   {
+    "title": "WKMG ClickOrlando - Altamonte Springs police solve 1974 cold case with DNA breakthrough",
+    "url": "https://www.clickorlando.com/news/local/2026/12/18/altamonte-springs-police-solve-1974-cold-case-with-dna-breakthrough/"
+   },
+   {
+    "title": "WXOW / WESH - 52 years after she vanished, son learns mother was Florida Jane Doe",
+    "url": "https://www.wxow.com/news/national/she-didnt-abandon-me-52-years-after-she-vanished-son-learns-mother-was-florida-jane/article_28a755ca-5129-5bb0-bb13-0cea03963a79.html"
+   },
+   {
+    "title": "Yahoo News / NJ.com - After more than 50 years, N.J. native identified among 41 killed by serial killer",
+    "url": "https://www.yahoo.com/news/us/articles/more-50-years-n-j-212705946.html"
+   }
+  ],
+  "narrative": [
+   "On November 24, 1974, a young man on a motorbike found a woman's remains near Hattaway Nursery on Northlake Boulevard in Altamonte Springs, Florida, close to what is now the Altamonte Mall. She had been stabbed. Police could not establish who she was, and newspaper reports later called her \"Madam X.\"",
+   "In 1982 Gerald Stano, already serving life sentences for other murders, told detectives that he had picked the woman up while she was hitchhiking along State Road 436 and stabbed her to death. He said he did not know her name. Police say he later led them to the place where she was found. WFTV reported that newspaper clippings from the time say he was convicted and sentenced to life in the case. Stano confessed to about 41 killings, some of which were doubted, and was executed in Florida in 1998 for the murder of 17-year-old Cathy Lee Scharf.",
+   "Altamonte Springs police took up the identification in 2023 with the Orange County Medical Examiner's Office and the Investigative Genetic Genealogy Center at Ramapo College in New Jersey. After about 18 months, researchers named Clara Marrone, who was born in New Jersey in 1932, as a possible match. The FBI Laboratory confirmed it in August 2026 using DNA from her son and her sister.",
+   "Marrone was a mother of five who had left New Jersey with her family in the summer of 1974. Her son Joseph Ireland, a toddler when she disappeared, grew up partly in foster care believing that she might have abandoned him. Police returned her wedding rings to him, and the identification was announced on December 18, 2026."
+  ],
+  "timeline": [
+   {
+    "date": "1974",
+    "event": "Relatives last see Clara Marrone in the summer."
+   },
+   {
+    "date": "1974-11-24",
+    "event": "A woman's remains are found near Northlake Boulevard in Altamonte Springs."
+   },
+   {
+    "date": "1982",
+    "event": "Gerald Stano confesses to stabbing the unidentified woman after picking her up on State Road 436."
+   },
+   {
+    "date": "1998-03-23",
+    "event": "Stano is executed for the murder of Cathy Lee Scharf."
+   },
+   {
+    "date": "2023",
+    "event": "Police begin genetic genealogy work with Ramapo College and the medical examiner."
+   },
+   {
+    "date": "2026-08",
+    "event": "The FBI Laboratory confirms the identification using DNA from relatives."
+   },
+   {
+    "date": "2026-12-18",
+    "event": "Altamonte Springs police announce that the woman was Clara Marrone."
+   }
+  ],
+  "enriched": true
+ },
+ {
+  "id": "gabrielle-becker-2023",
+  "name": "Gabrielle Becker",
+  "type": "Missing Person",
+  "status": "Identified",
+  "year": 2023,
+  "date": "November 24, 2023",
+  "state": "New York",
+  "city": "Roxbury",
+  "age": 42,
+  "gender": "Female",
+  "summary": "Gabrielle Becker, a 42-year-old artist, was last seen in Roxbury in Delaware County, New York, on November 24, 2023. Three years later, on November 22, 2026, a student in a SUNY Delhi course on unsolved cases found human remains about 90 minutes into a search the class had helped plan. DNA confirmed on December 15, 2026, that they were hers. State police say there is no indication of foul play.",
+  "lastSeen": "November 24, 2023, Roxbury, New York",
+  "tags": [
+   "remains found",
+   "new york state police",
+   "college",
+   "search and rescue",
+   "cell tower evidence"
+  ],
+  "sources": [
+   {
+    "title": "SUNY Delhi - Criminal justice students discover human remains in missing person case",
+    "url": "https://newsroom.delhi.edu/press-release/suny-delhi-criminal-justice-students-discover-human-remains-in-missing-person-case/"
+   },
+   {
+    "title": "Spectrum News - SUNY class credited for discovering human remains in missing-person case",
+    "url": "https://spectrumlocalnews.com/nys/central-ny/news/2026/12/18/suny-class-credited-for-discovering-human-remains-in-missing-person-case"
+   },
+   {
+    "title": "WBNG - SUNY Delhi students help solve three-year-old missing person case in Delaware County",
+    "url": "https://wbng.com/2026/12/21/suny-delhi-students-help-solve-three-year-old-missing-person-case-delaware-county"
+   },
+   {
+    "title": "New York State Police - State Police attempting to locate missing Roxbury woman",
+    "url": "https://troopers.ny.gov/news/state-police-attempting-locate-missing-roxbury-woman"
+   }
+  ],
+  "narrative": [
+   "Gabrielle Becker, 42, was an artist who took part in community art programs and community gardens. She was last seen on November 24, 2023, the day after Thanksgiving, in Roxbury, a rural town in Delaware County, New York. Her family could not reach her afterwards, and the New York State Police made a public appeal on December 5, 2023.",
+   "In the fall of 2025 Simon Purdy, a criminal justice professor at SUNY Delhi, took up the case with students in his course on unsolved cases. They worked with the family, the family's private investigator and State Police. A dispatch report showed that Becker's cellphone had stayed in one place for about 24 hours. Purdy used topographical maps to work out how the terrain might have affected the signal, which narrowed the search to an area near Grand Gorge in the town of Roxbury.",
+   "On November 22, 2026, about 20 students, faculty members and volunteers searched the woods with the landowners' permission. After about 90 minutes a student found human remains, and the group called State Police.",
+   "DNA analysis identified the remains as Becker's on December 15, 2026. State Police said there was no indication that her death involved criminal activity or foul play. The cause and manner of death were still under investigation."
+  ],
+  "timeline": [
+   {
+    "date": "2023-11-24",
+    "event": "Gabrielle Becker, 42, is last seen in Roxbury, New York."
+   },
+   {
+    "date": "2023-12-05",
+    "event": "New York State Police appeal for help in finding her."
+   },
+   {
+    "date": "2025",
+    "event": "A SUNY Delhi class on unsolved cases begins working on the disappearance in the fall."
+   },
+   {
+    "date": "2026-11-22",
+    "event": "A student finds human remains during a search near Grand Gorge."
+   },
+   {
+    "date": "2026-12-15",
+    "event": "DNA analysis confirms that the remains are Becker's."
+   }
+  ],
+  "enriched": true
+ },
+ {
+  "id": "forest-township-women-2016",
+  "name": "Four Flint-Area Women (Forest Township)",
+  "type": "Multiple Homicide",
+  "status": "Unsolved",
+  "year": 2016,
+  "date": "December 2016 - August 2017",
+  "state": "Michigan",
+  "city": "Flint",
+  "age": null,
+  "gender": "Female",
+  "summary": "Teresa Towne-Woolard, 48, Brianna Vibert, 24, Presley Rau, 27, and Misty Kerrison-Steiber, 35, disappeared from the Flint, Michigan, area in 2016 and 2017. In March 2026 builders found human remains in the garage of a newly sold house in Forest Township. Michigan State Police identified all four women on December 1, 2026. Their deaths are ruled homicides, and no suspect has been named.",
+  "lastSeen": "Flint area, Michigan, between December 10, 2016, and August 11, 2017",
+  "tags": [
+   "remains found",
+   "dna identification",
+   "multiple victims",
+   "missing person",
+   "tip line"
+  ],
+  "sources": [
+   {
+    "title": "Michigan State Police - Four victims identified in ongoing Genesee County human remains investigation",
+    "url": "https://michigan.gov/mspnewsroom/news-releases/2026/12/01/four-victims-identified-in-ongoing-genesee-county-human-remains-investigation"
+   },
+   {
+    "title": "FOX 2 Detroit - Remains of 4 murdered women found at Genesee County home; identified",
+    "url": "https://www.fox2detroit.com/news/remains-4-murdered-women-found-genesee-county-home-identified"
+   },
+   {
+    "title": "WTHI - Remains of 4 women who went missing in separate cases found at same home years later",
+    "url": "https://www.wthitv.com/2026/12/01/remains-4-women-who-went-missing-separate-cases-found-same-home-years-later/"
+   }
+  ],
+  "narrative": [
+   "Four women disappeared from the Flint area of Michigan within nine months. Teresa Towne-Woolard, 48, was last heard from on December 10, 2016, and her family reported her missing to Burton police four days later. Brianna Vibert, 24, was last seen at a Flint gas station on July 15, 2017. Misty Kerrison-Steiber, 35, was last seen alive in Flint at around the same time. Presley Rau, 27, last called her mother on August 11, 2017. The cases were first handled separately.",
+   "Some human remains were found in Broome Park in Flint on November 17, 2017. On March 18, 2026, a construction crew working on a newly bought house on Willard Road in Forest Township, Genesee County, found more in a large garbage bag in the detached garage. State police determined that at least three people were represented.",
+   "Detectives worked for several months with the county medical examiner, anthropologists at Michigan State University and the University of North Texas Center for Human Identification. On December 1, 2026, Michigan State Police announced that DNA had identified all four women, and that the Broome Park remains were those of Kerrison-Steiber. The manner of death was ruled homicide in each case; the causes have not been determined.",
+   "The previous owner of the house died of natural causes in late 2024 and was not under investigation at the time. Police have not named a suspect and say no other suspects have been identified. Searches of the house and of another property the same person had owned produced no further evidence. Tips can be given to the Flint Post at 810-732-1111 or to Crime Stoppers at 1-800-422-JAIL."
+  ],
+  "timeline": [
+   {
+    "date": "2016-12-10",
+    "event": "Teresa Towne-Woolard, 48, is last heard from."
+   },
+   {
+    "date": "2017-07-15",
+    "event": "Brianna Vibert, 24, is last seen at a Flint gas station; Misty Kerrison-Steiber, 35, is last seen alive in Flint at about this time."
+   },
+   {
+    "date": "2017-08-11",
+    "event": "Presley Rau, 27, makes a last phone call to her mother."
+   },
+   {
+    "date": "2017-11-17",
+    "event": "Human remains, later identified as Kerrison-Steiber's, are found in Broome Park in Flint."
+   },
+   {
+    "date": "2026-03-18",
+    "event": "A construction crew finds human remains in the garage of a house in Forest Township."
+   },
+   {
+    "date": "2026-12-01",
+    "event": "Michigan State Police announce that all four women have been identified and that their deaths are homicides."
    }
   ],
   "enriched": true

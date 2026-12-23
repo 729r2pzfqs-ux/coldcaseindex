@@ -1259,6 +1259,15 @@
 "text": "bec85698ed3a",
 "timeline": "26c2372e7180"
 },
+"clara-marrone-1974": {
+"events": 7,
+"last_date": "2026-12-18",
+"last_event": "Altamonte Springs police announce that the woman was Clara Marrone.",
+"name": "Clara Marrone",
+"status": "Solved",
+"text": "ac600ee92e64",
+"timeline": "f7d5b11630ad"
+},
 "clare-fearon-2026": {
 "events": 5,
 "last_date": "2026-11-12",
@@ -1646,6 +1655,15 @@
 "text": "f33c7f0e1370",
 "timeline": "849635473b04"
 },
+"deborah-kennedy-1997": {
+"events": 8,
+"last_date": "2026-12-30",
+"last_event": "Scheduled arraignment in Oakland County Circuit Court.",
+"name": "Deborah Kennedy",
+"status": "Pending Trial",
+"text": "744d3708fc2d",
+"timeline": "b09578298f39"
+},
 "deborah-poe-1990": {
 "events": 8,
 "last_date": "2015-02-03",
@@ -1683,13 +1701,13 @@
 "timeline": "23a20b67ee2f"
 },
 "delphi-murders": {
-"events": 12,
-"last_date": "2026-09-21",
-"last_event": "A three-judge panel of the Indiana Court of Appeals hears oral arguments in Richard Allen's appeal and takes the case under advisement; no ruling has been issued.",
+"events": 13,
+"last_date": "2026-12-18",
+"last_event": "The Indiana Court of Appeals overturns Allen's convictions 2-1 and orders a new trial, citing the admission of his confessions and the exclusion of defense evidence. The ruling is not yet final.",
 "name": "Abigail Williams & Liberty German",
-"status": "Conviction",
-"text": "41107f253499",
-"timeline": "427e6d4b80c2"
+"status": "Pending Trial",
+"text": "4e2e17644b5d",
+"timeline": "8b7a1d3c2470"
 },
 "delta-dawn-1982": {
 "events": 11,
@@ -2186,6 +2204,15 @@
 "text": "43851370113c",
 "timeline": "025ae81a3226"
 },
+"forest-township-women-2016": {
+"events": 6,
+"last_date": "2026-12-01",
+"last_event": "Michigan State Police announce that all four women have been identified and that their deaths are homicides.",
+"name": "Four Flint-Area Women (Forest Township)",
+"status": "Unsolved",
+"text": "84ced0514697",
+"timeline": "b973644c480f"
+},
 "fort-worth-trio-1974": {
 "events": 8,
 "last_date": "2024-12-23",
@@ -2302,6 +2329,15 @@
 "status": "Unsolved",
 "text": "50f3d9cb817d",
 "timeline": "e3f32b145a69"
+},
+"gabrielle-becker-2023": {
+"events": 5,
+"last_date": "2026-12-15",
+"last_event": "DNA analysis confirms that the remains are Becker's.",
+"name": "Gabrielle Becker",
+"status": "Identified",
+"text": "62acee4f2b22",
+"timeline": "c1773f7fdecf"
 },
 "gainesville-ripper": {
 "events": 11,
@@ -2549,11 +2585,11 @@
 "harold-thelma-swain-1985": {
 "events": 8,
 "last_date": "2026-12-14",
-"last_event": "Scheduled sentencing; Sparre faces two life sentences with the possibility of parole.",
+"last_event": "Judge Stephen Scarlett sentences Sparre to two consecutive life terms.",
 "name": "Harold & Thelma Swain",
 "status": "Conviction",
-"text": "8b7701107aae",
-"timeline": "51215379008e"
+"text": "47f36cc25923",
+"timeline": "ce4a3769d854"
 },
 "hazel-drew-1908": {
 "events": 7,
@@ -3176,6 +3212,15 @@
 "text": "5eafad66d66d",
 "timeline": "69bea06b9c70"
 },
+"jianlan-zhu-2013": {
+"events": 5,
+"last_date": "2026-12-15",
+"last_event": "The identification is made public and detectives appeal for information about her killing.",
+"name": "JianLan Zhu",
+"status": "Unsolved",
+"text": "e79c2f70968d",
+"timeline": "5776f96f92d4"
+},
 "jill-dando-1999": {
 "events": 9,
 "last_date": "2026-09",
@@ -3339,13 +3384,13 @@
 "timeline": "460666ae1f03"
 },
 "jonbenet-ramsey": {
-"events": 11,
-"last_date": "2026-11-06",
-"last_event": "In an ABC News interview, Police Chief Steve Redfearn says Boulder police are in talks with laboratories about forensic genetic genealogy testing of the unknown male DNA but are cautious because small samples can be consumed by testing.",
+"events": 12,
+"last_date": "2026-12-08",
+"last_event": "District Attorney Michael Dougherty and Chief Redfearn publish a joint statement before the 30th anniversary, saying DNA testing will proceed once a proven technology can reliably test the available samples.",
 "name": "JonBenét Ramsey",
 "status": "Unsolved",
-"text": "1cf15fae9cdf",
-"timeline": "828d4820a84d"
+"text": "66d4db5c9c1e",
+"timeline": "8031258e6906"
 },
 "jonelle-matthews-1984": {
 "events": 7,
@@ -3573,13 +3618,13 @@
 "timeline": "6798d3e3c2d8"
 },
 "katelin-akens-2015": {
-"events": 7,
-"last_date": "2026-09",
-"last_event": "A grand jury indicts Branton on 13 counts of possession of child sexual abuse material; his trial on the abuse charges is expected to be rescheduled for December.",
+"events": 9,
+"last_date": "2027-01-13",
+"last_event": "Scheduled start of Branton's separate trial on 13 counts of possessing child sexual abuse material.",
 "name": "Katelin Akens",
 "status": "Unsolved",
-"text": "f449867741cb",
-"timeline": "d708cf6fb0f9"
+"text": "5455fbf8871a",
+"timeline": "f7b90afdc053"
 },
 "katelyn-markham-2011": {
 "events": 9,
@@ -3652,6 +3697,15 @@
 "status": "Partially Solved",
 "text": "2e9c071648ef",
 "timeline": "606b3881f01f"
+},
+"keith-warren-1986": {
+"events": 6,
+"last_date": "2026-12-22",
+"last_event": "Montgomery County police say the case can no longer be treated as a suicide and appeal for information.",
+"name": "Keith Warren",
+"status": "Unsolved",
+"text": "0358c94d177d",
+"timeline": "b6d847ae5e3f"
 },
 "kellie-poppleton": {
 "events": 8,
@@ -4094,6 +4148,15 @@
 "text": "1c8c3e9b0908",
 "timeline": "7bb97c3b4584"
 },
+"linda-rhodes-1974": {
+"events": 3,
+"last_date": "2026-12-16",
+"last_event": "The Oklahoma attorney general's office announces that she was Linda Jane (Eason) Rhodes, a mother of two.",
+"name": "Linda Jane Rhodes",
+"status": "Identified",
+"text": "afa9cc56795b",
+"timeline": "8a953f474c19"
+},
 "lindbergh-baby": {
 "events": 8,
 "last_date": "1936-04-03",
@@ -4347,13 +4410,13 @@
 "timeline": "39cd3af9b3c0"
 },
 "maggie-paul-murdaugh-2021": {
-"events": 11,
+"events": 12,
 "last_date": "2027-04-05",
 "last_event": "Scheduled start of the murder retrial.",
 "name": "Maggie & Paul Murdaugh",
 "status": "Pending Trial",
-"text": "6c8cbe22972a",
-"timeline": "a2d7cd7e5375"
+"text": "4d58db5a5e65",
+"timeline": "68547a0a77aa"
 },
 "maleah-davis-2019": {
 "events": 8,
@@ -4646,11 +4709,11 @@
 "michael-alex-smith-1994": {
 "events": 7,
 "last_date": "2026-11-19",
-"last_event": "Scheduled date of Smith's second parole hearing, as reported by Fox News.",
+"last_event": "The parole board unanimously denies parole at Smith's second hearing.",
 "name": "Michael & Alex Smith",
 "status": "Conviction",
-"text": "216d85012bc9",
-"timeline": "8b280c1676f7"
+"text": "660707608015",
+"timeline": "7b4f3d38ca96"
 },
 "michael-brown": {
 "events": 6,
@@ -4842,13 +4905,13 @@
 "timeline": "b4082baf97c2"
 },
 "moscow-murders": {
-"events": 11,
-"last_date": "2026-07",
-"last_event": "Kohberger files a petition for post-conviction relief in Ada County District Court seeking to withdraw his guilty plea; on August 29, 2026, he asks that Judge Steven Hippler be disqualified. His conviction and life sentences remain in effec",
+"events": 12,
+"last_date": "2026-12-11",
+"last_event": "Judge Hippler is reported to have denied Kohberger's request to remove him from the post-conviction case; the deadline for an amended petition is extended to April 30, 2027.",
 "name": "Idaho Student Murders",
 "status": "Conviction",
-"text": "0b58b93979d0",
-"timeline": "a2e0e77cccbc"
+"text": "1028f95a49c6",
+"timeline": "618114f14461"
 },
 "mr-cruel-1988": {
 "events": 9,
@@ -4885,6 +4948,15 @@
 "status": "Conviction",
 "text": "722b89ec81e3",
 "timeline": "fb59cc4d8dc2"
+},
+"nancy-guthrie-2026": {
+"events": 7,
+"last_date": "2026-10-30",
+"last_event": "Investigators are reported to have met scientists in Florida to further their DNA analysis.",
+"name": "Nancy Guthrie",
+"status": "Unsolved",
+"text": "f6f8cd4b6dac",
+"timeline": "e0bbc38e39bf"
 },
 "natalee-holloway": {
 "events": 12,
@@ -5555,11 +5627,11 @@
 "richard-glossip-oklahoma": {
 "events": 14,
 "last_date": "2026-12-17",
-"last_event": "Scheduled sentencing on the accessory charge.",
+"last_event": "Judge Natalie Mai sentences Glossip to 35 years with credit for time served and suspends the rest; he remains free on probation.",
 "name": "Richard Glossip (case)",
 "status": "Conviction",
-"text": "68d0b7b946c7",
-"timeline": "2513f8176216"
+"text": "f3a148abe8ac",
+"timeline": "c9716b106a2b"
 },
 "richard-speck": {
 "events": 9,
@@ -5706,13 +5778,13 @@
 "timeline": "1e6333904da0"
 },
 "ruby-franke-2023": {
-"events": 8,
-"last_date": "2026-12",
-"last_event": "Scheduled month of the first parole board hearings for Franke and Hildebrandt.",
+"events": 9,
+"last_date": "2026-12-21",
+"last_event": "The Utah Board of Pardons and Parole denies parole to both women and sets rehearings for April 2032.",
 "name": "Ruby Franke Children",
 "status": "Conviction",
-"text": "d00bae58c9e3",
-"timeline": "96feeb1de23b"
+"text": "fc8ad66d4bdc",
+"timeline": "861286174c77"
 },
 "ruby-garcia-2024": {
 "events": 5,
@@ -6075,13 +6147,13 @@
 "timeline": "63fcea92b602"
 },
 "skelton-brothers-2010": {
-"events": 10,
-"last_date": "2026-10-13",
-"last_event": "At a pretrial hearing the judge grants a defense request for a 30- to 60-day adjournment to obtain and review the preliminary examination transcripts; the prosecution does not object. The next pretrial hearing is set for December 16, 2026.",
+"events": 12,
+"last_date": "2027-09-07",
+"last_event": "Scheduled start of John Skelton's trial.",
 "name": "Skelton Brothers",
 "status": "Pending Trial",
-"text": "ebe402f5b4fb",
-"timeline": "448fd43fa0dd"
+"text": "30cca2baa6e9",
+"timeline": "708b2dbb1426"
 },
 "sky-metalwala-2011": {
 "events": 6,
@@ -6761,11 +6833,11 @@
 "tupac-shakur": {
 "events": 10,
 "last_date": "2026-10-13",
-"last_event": "Scheduled sentencing date.",
+"last_event": "Judge Carli Kierny sentences Davis to 40 years to life in prison; the defense says it will appeal.",
 "name": "Tupac Shakur",
 "status": "Conviction",
-"text": "96208173597e",
-"timeline": "148a22acf150"
+"text": "3825d8596f9c",
+"timeline": "270cb5aca002"
 },
 "tylee-ryan-jj-vallow-2019": {
 "events": 12,
@@ -6856,6 +6928,15 @@
 "status": "Unsolved",
 "text": "296a5c58c2ef",
 "timeline": "b756f7b5d08c"
+},
+"veta-hardebeck-1994": {
+"events": 6,
+"last_date": "2026-12-21",
+"last_event": "The district attorney's office announces his death and sets out the evidence in the case.",
+"name": "Veta Hardebeck",
+"status": "No Conviction",
+"text": "a7afc872b8e1",
+"timeline": "c621b7ad5cd8"
 },
 "vicki-lynne-hoskinson": {
 "events": 12,
