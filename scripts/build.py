@@ -1520,6 +1520,67 @@ def redirect_stub(target_url):
 '''
 
 
+# Mangled URLs that Google keeps finding and that are not slugs: pasted Markdown
+# that glued punctuation onto the path, and a template placeholder an old build
+# leaked. Path (no leading slash) -> target path.
+JUNK_URL_STUBS = {
+    'serial-killers/charles-cullen/);': '/serial-killers/charles-cullen/',
+    'cases/${c.id}': '/',
+}
+
+
+def _write_stub(rel_dir, target_url):
+    full = os.path.join(ROOT, rel_dir)
+    os.makedirs(full, exist_ok=True)
+    with open(os.path.join(full, 'index.html'), 'w', encoding='utf-8') as f:
+        f.write(redirect_stub(target_url))
+
+
+def write_variant_stubs(live_cases, redirects):
+    """Stubs for links that social posts cut off after a hyphen.
+
+    Facebook and X previews truncate long links, so Google crawls URLs such as
+    /cases/sebastian-rogers-/ and reports them as 404. Every hyphen-ending prefix of
+    a case or serial killer slug gets a stub: to the page itself when only one slug
+    starts that way, otherwise to the search (cases) or the hub (serial killers).
+    Explicit entries in data/redirects.json win, and nothing real is overwritten.
+    Runs last, so the stale-directory cleanups earlier in the build cannot remove them.
+    """
+    n_unique = n_search = 0
+    sections = (
+        ('cases', sorted(live_cases),
+         lambda words: f'{BASE_URL}/?q={urllib.parse.quote_plus(words)}#cases'),
+        ('serial-killers', sorted(p['id'] for p in serial_killers.PROFILES),
+         lambda words: f'{BASE_URL}/serial-killers/'),
+    )
+    for section, slugs, fallback in sections:
+        sdir = os.path.join(ROOT, section)
+        taken = {d for d in os.listdir(sdir) if os.path.isdir(os.path.join(sdir, d))}
+        prefixes = defaultdict(list)
+        for slug in slugs:
+            parts = slug.split('-')
+            for i in range(1, len(parts)):
+                prefixes['-'.join(parts[:i]) + '-'].append(slug)
+        for prefix, matches in sorted(prefixes.items()):
+            if section == 'cases' and prefix in redirects:
+                continue                 # hand-picked target, written with the other redirects
+            full = os.path.join(sdir, prefix, 'index.html')
+            if prefix in taken:
+                with open(full, encoding='utf-8') as f:
+                    if 'http-equiv="refresh"' not in f.read(1000):
+                        continue         # a real page: leave it alone
+            if len(matches) == 1:
+                _write_stub(os.path.join(section, prefix), f'{BASE_URL}/{section}/{matches[0]}/')
+                n_unique += 1
+            else:
+                _write_stub(os.path.join(section, prefix), fallback(prefix.replace('-', ' ').strip()))
+                n_search += 1
+    for rel_dir, target in JUNK_URL_STUBS.items():
+        _write_stub(rel_dir, f'{BASE_URL}{target}')
+    return (f'Truncated-link stubs: {n_unique} to a single page, {n_search} to search or hub; '
+            f'{len(JUNK_URL_STUBS)} junk-URL stubs')
+
+
 # ─────────────────────────── themes and cities ───────────────────────────
 
 # slug, label, heading, member tags (normalised, lower case), intro
@@ -3250,6 +3311,7 @@ def main():
 
     for path, (render, indexable) in render_static(cases, stats).items():
         pages.write(path, render, indexable)
+    print(write_variant_stubs(live_cases, redirects))
     n = write_sitemap(pages, [])
     pages.save()
     print(f'Sitemap: {n} URLs')
