@@ -56,6 +56,11 @@ profile or case file),
 `site.css`, `sitemap.xml`, `data/cases-index.json`, `data/serial-killers-index.json`.
 Redirect stubs for short URLs: `/<decade>s/` (for example `/1990s/`) to `/decades/<decade>s/`, and
 `/cases/` to the homepage.
+Truncated-link stubs (`write_variant_stubs` in `build.py`): every hyphen-ending prefix of a case or
+serial killer slug, such as `/cases/sebastian-rogers-/`, which social previews produce by cutting
+links short. One matching slug: redirect to it; several: to the case search (`/?q=`) or the serial
+killer hub. An entry in `data/redirects.json` overrides the automatic target. One-off mangled URLs
+go in `JUNK_URL_STUBS`.
 
 ## Daily rebuild
 
