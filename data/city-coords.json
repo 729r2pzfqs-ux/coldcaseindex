@@ -59,6 +59,12 @@
 "query": "Alma",
 "match": "Alma, Crawford County, Arkansas, United States"
 },
+"Altamonte Springs|Florida": {
+"lat": 28.6619,
+"lon": -81.3886,
+"query": "Altamonte Springs",
+"match": "Altamonte Springs, Seminole County, Florida, United States"
+},
 "Amanda Park|Washington": {
 "lat": 47.454,
 "lon": -123.9121,
@@ -479,6 +485,12 @@
 "query": "Castro Valley",
 "match": "Castro Valley, Alameda County, California, United States"
 },
+"Castroville|California": {
+"lat": 36.7641,
+"lon": -121.7518,
+"query": "Castroville",
+"match": "Castroville, Monterey County, California, 95012, United States"
+},
 "Cedar Rapids|Iowa": {
 "lat": 41.9759,
 "lon": -91.6704,
@@ -646,6 +658,12 @@
 "lon": -81.0352,
 "query": "Columbia",
 "match": "Columbia, Richland County, South Carolina, United States"
+},
+"Columbine Valley|Colorado": {
+"lat": 39.6011,
+"lon": -105.0322,
+"query": "Columbine Valley",
+"match": "Columbine Valley, Arapahoe County, Colorado, United States"
 },
 "Columbus|Ohio": {
 "lat": 39.9623,
@@ -953,6 +971,12 @@
 "query": "Ferriday",
 "match": "Ferriday, Concordia Parish, Louisiana, United States"
 },
+"Flint|Michigan": {
+"lat": 43.0162,
+"lon": -83.69,
+"query": "Flint",
+"match": "Flint, Genesee County, Michigan, United States"
+},
 "Flora|Indiana": {
 "lat": 40.5473,
 "lon": -86.5244,
@@ -1036,6 +1060,12 @@
 "lon": -108.7439,
 "query": "Gallup",
 "match": "Gallup, McKinley County, New Mexico, 87301, United States"
+},
+"Gaston|Oregon": {
+"lat": 45.4362,
+"lon": -123.1392,
+"query": "Gaston",
+"match": "Gaston, Washington County, Oregon, United States"
 },
 "Georgetown|Kentucky": {
 "lat": 38.21,
@@ -1505,6 +1535,12 @@
 "lon": -108.7307,
 "query": "Lander",
 "match": "Lander, Fremont County, Wyoming, 82520, United States"
+},
+"Lansdale|Pennsylvania": {
+"lat": 40.2415,
+"lon": -75.2838,
+"query": "Lansdale",
+"match": "Lansdale, Montgomery County, Pennsylvania, United States"
 },
 "Las Vegas|Nevada": {
 "lat": 36.1674,
@@ -1980,6 +2016,12 @@
 "query": "Norfolk",
 "match": "Norfolk, Virginia, United States"
 },
+"Norman|Oklahoma": {
+"lat": 35.2226,
+"lon": -97.4395,
+"query": "Norman",
+"match": "Norman, Cleveland County, Oklahoma, United States"
+},
 "North Charleston|South Carolina": {
 "lat": 32.8546,
 "lon": -79.9748,
@@ -2287,6 +2329,12 @@
 "query": "Raymond",
 "match": "Village of Raymond, Racine County, Wisconsin, United States"
 },
+"Reading|Pennsylvania": {
+"lat": 40.3353,
+"lon": -75.9279,
+"query": "Reading",
+"match": "Reading, Berks County, Pennsylvania, United States"
+},
 "Renton|Washington": {
 "lat": 47.4799,
 "lon": -122.2034,
@@ -2377,11 +2425,23 @@
 "query": "Rowlett",
 "match": "Rowlett, Dallas County, Texas, United States"
 },
+"Roxbury|New York": {
+"lat": 42.284,
+"lon": -74.5649,
+"query": "Roxbury",
+"match": "Town of Roxbury, Delaware County, New York, United States"
+},
 "Roy|Utah": {
 "lat": 41.1715,
 "lon": -112.0274,
 "query": "Roy",
 "match": "Roy, Weber County, Utah, 84067, United States"
+},
+"Rye|Colorado": {
+"lat": 37.9236,
+"lon": -104.9303,
+"query": "Rye",
+"match": "Rye, Pueblo County, Colorado, United States"
 },
 "Sacramento|California": {
 "lat": 38.5811,
@@ -2576,6 +2636,12 @@
 "query": "Shreveport",
 "match": "Shreveport, Caddo Parish, Louisiana, United States"
 },
+"Silver Spring|Maryland": {
+"lat": 38.9998,
+"lon": -77.024,
+"query": "Silver Spring",
+"match": "Silver Spring, Montgomery County, Maryland, United States"
+},
 "Skidmore|Missouri": {
 "lat": 40.2889,
 "lon": -95.0814,
@@ -2623,6 +2689,12 @@
 "lon": -73.5562,
 "query": "South Salem",
 "match": "South Salem, Town of Lewisboro, Westchester County, New York, 10590, United States"
+},
+"Southfield|Michigan": {
+"lat": 42.4734,
+"lon": -83.2219,
+"query": "Southfield",
+"match": "Southfield, Oakland County, Michigan, United States"
 },
 "Spanish Fork|Utah": {
 "lat": 40.115,
@@ -2689,6 +2761,12 @@
 "lon": -123.022,
 "query": "Springfield",
 "match": "Springfield, Lane County, Oregon, United States"
+},
+"Spring|Texas": {
+"lat": 30.071,
+"lon": -95.4013,
+"query": "Spring",
+"match": "Spring, Harris County, Texas, 77373, United States"
 },
 "St. Ann|Missouri": {
 "lat": 38.7273,
