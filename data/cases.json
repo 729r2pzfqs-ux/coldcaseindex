@@ -66722,5 +66722,419 @@
    }
   ],
   "enriched": true
+ },
+ {
+  "id": "marilee-burt-1970",
+  "name": "Marilee Burt",
+  "type": "Homicide",
+  "status": "Arrest Made",
+  "year": 1970,
+  "date": "February 26, 1970",
+  "state": "Colorado",
+  "city": "Columbine Valley",
+  "age": 15,
+  "gender": "Female",
+  "summary": "Marilee Burt, 15, disappeared on February 26, 1970, while walking home from a school basketball game in what is now Columbine Valley, Colorado. Her body was found the next day in Deer Creek Canyon; she had been sexually assaulted and strangled. On December 23, 2026, Arapahoe County investigators arrested William Lewis, 75, after genetic genealogy and DNA testing. He is charged with murder and kidnapping and is presumed innocent.",
+  "lastSeen": "February 26, 1970, on South Middlefield Road in the Columbine Valley area, speaking to someone in a stopped vehicle",
+  "tags": [
+   "teenager",
+   "sexual assault",
+   "strangulation",
+   "genetic genealogy",
+   "dna evidence",
+   "cold case arrest"
+  ],
+  "sources": [
+   {
+    "title": "CBS Colorado - Suspect arrested in 1970 Colorado cold case murder of 15-year-old Marilee Burt",
+    "url": "https://www.cbsnews.com/colorado/news/suspect-arrested-colorado-cold-case-murder-marilee-burt/"
+   },
+   {
+    "title": "9NEWS via Yahoo - Investigators hold news conference in Marilee Burt murder case",
+    "url": "https://www.yahoo.com/news/us/articles/marilee-burt-murder-case-investigators-171248477.html"
+   },
+   {
+    "title": "KSL - A 15-year-old cheerleader vanished while walking home in 1970. Now a 75-year-old man has been arrested",
+    "url": "https://www.ksl.com/article/news/us/a-15-year-old-cheerleader-vanished-while-walking-home-in-1970-now-a-75-year-old-man-has-been-arrested-in-her-murder/51654646"
+   },
+   {
+    "title": "Denver Gazette - Arapahoe County deputies make arrest in 1970 cold case murder",
+    "url": "https://www.denvergazette.com/2026/12/28/arapahoe-county-deputies-make-arrest-in-1970-cold-case-murder/"
+   },
+   {
+    "title": "Associated Press via ABC News - Man arrested in 1970 killing of teen in Colorado",
+    "url": "https://abcnews.com/US/wireStory/man-arrested-1970-killing-teen-colorado-139199411"
+   }
+  ],
+  "narrative": [
+   "Marilee Ruth Burt, 15, was cheerleading at a basketball game at Goddard Middle School, near Littleton, Colorado, on February 26, 1970. When her ride did not arrive she set out for home on foot. Witnesses reported seeing her along Berry Drive, Bowles Avenue and South Middlefield Road, in what is now Columbine Valley. She was last seen speaking to someone inside a stopped vehicle, and was reported missing that evening.",
+   "A Jefferson County road crew found her body the next day in Deer Creek Canyon. Investigators determined that she had been sexually assaulted and strangled. No one was charged at the time. Evidence from 1970 was sent for DNA testing in a 1998 review, which produced a profile of an unknown man and eliminated earlier suspects. The reward for information was raised to $30,000 in 2021.",
+   "In 2026 the Arapahoe County Sheriff's Office worked with a Texas laboratory that used genetic genealogy to look for relatives of the unknown man. According to the arrest affidavit, obtained by 9NEWS, the laboratory recommended on December 3 that investigators collect DNA from William Paul Lewis. They took a sample under a court order the next day at an assisted living facility in Denver, where he said he had never heard of the killing. The Colorado Bureau of Investigation reported on December 22 that the DNA found on Burt's body was likely his.",
+   "Lewis, 75, who was 18 at the time of the killing, was arrested on December 23, 2026. Court records show three counts of murder and one of kidnapping a child. At his first appearance on December 24 he was ordered held on a $1 million cash-only bond. His attorney asked for a lower amount, saying he has been diagnosed with dementia and has no criminal history. The sheriff's office and the district attorney held a news conference on December 28, and the next court date is January 8, 2027. Lewis has not been convicted and is presumed innocent."
+  ],
+  "timeline": [
+   {
+    "date": "1970-02-26",
+    "event": "Marilee Burt, 15, disappears while walking home from a basketball game at Goddard Middle School."
+   },
+   {
+    "date": "1970-02-27",
+    "event": "A road crew finds her body in Deer Creek Canyon; she had been sexually assaulted and strangled."
+   },
+   {
+    "date": "1998",
+    "event": "Evidence from 1970 is sent for DNA testing, which later eliminates earlier suspects."
+   },
+   {
+    "date": "2026-12-04",
+    "event": "Investigators collect a DNA sample from William Lewis under a court order."
+   },
+   {
+    "date": "2026-12-23",
+    "event": "Lewis, 75, is arrested in Denver on suspicion of first-degree murder."
+   },
+   {
+    "date": "2026-12-24",
+    "event": "At his first court appearance he is ordered held on a $1 million cash-only bond."
+   },
+   {
+    "date": "2027-01-08",
+    "event": "Scheduled status hearing in Arapahoe County."
+   }
+  ],
+  "enriched": true
+ },
+ {
+  "id": "julie-barnyock-1993",
+  "name": "Julie Barnyock",
+  "type": "Homicide",
+  "status": "Arrest Made",
+  "year": 1993,
+  "date": "November 9, 1993",
+  "state": "Pennsylvania",
+  "city": "Lansdale",
+  "age": 18,
+  "gender": "Female",
+  "summary": "Julie Barnyock, 18, vanished from the Lansdale train station in Pennsylvania early on November 9, 1993, minutes after phoning home for a ride. Her body was found on December 2, 1993, in a nearby freight yard; she had been beaten to death. On December 27, 2026, detectives arrested Scott Hutchins, 57, of Telford, after DNA testing of her clothing. He is charged with murder and is presumed innocent.",
+  "lastSeen": "About 12:30 a.m. on November 9, 1993, at the SEPTA station in Lansdale, Pennsylvania",
+  "tags": [
+   "teenager",
+   "train station",
+   "dna evidence",
+   "blunt force trauma",
+   "cold case arrest"
+  ],
+  "sources": [
+   {
+    "title": "PhillyVoice - Man charged in 1993 cold case murder of Julie Barnyock in Lansdale",
+    "url": "https://www.phillyvoice.com/julie-barnyock-lansdale-homicide-cold-case-man-charged/"
+   },
+   {
+    "title": "FOX 29 Philadelphia - Murder suspect arrested in 1993 Pennsylvania cold case",
+    "url": "https://www.fox29.com/news/cold-case-arrest-suspect-charged-1993-murder-teen-found-septa-freight-yard"
+   },
+   {
+    "title": "6abc - Scott Hutchins arrested after DNA helps crack 33-year-old cold case",
+    "url": "https://6abc.com/post/scott-hutchins-arrested-dna-helps-crack-33-year-old-cold-case-murder-julie-barnyock-lansdale-pennsylvania/20202078/"
+   },
+   {
+    "title": "WFMZ - Arrest made in 1993 killing of teen in Lansdale",
+    "url": "https://www.wfmz.com/news/area/southeastern-pa/arrest-made-in-1993-killing-of-teen-in-lansdale/article_e1b46ea7-4577-4223-a969-27b3191f0779.html"
+   },
+   {
+    "title": "Patch - Murder Charges Filed 33 Years After Teen Found Dead In Lansdale",
+    "url": "https://patch.com/pennsylvania/lansdale/33-years-later-killer-lansdale-teen-arrested-da"
+   }
+  ],
+  "narrative": [
+   "Julie Barnyock, 18, of Lansdale, Pennsylvania, took a SEPTA train home from Philadelphia and reached Lansdale station at about 12:30 a.m. on November 9, 1993. She called her parents from a pay phone to ask for a ride. When her father arrived shortly afterward she was gone.",
+   "Her body was found on December 2, 1993, in brush in the Lansdale freight yard, near the station. Her hands had been bound behind her back and she was partly undressed. An autopsy found that she died of blunt force head injuries, and a forensic pathologist considered the scene consistent with sexual assault.",
+   "Police looked at several suspects over the following years without making an arrest. DNA profiles obtained in 2003 were incomplete, and testing of her clothing in 2014 produced only a partial Y-chromosome profile. Detectives reopened the case in 2024. In April 2025 they collected discarded water bottles and razors from the trash of Scott Hutchins, of Telford, and prosecutors say DNA from those items, and later from a court-authorized sample, matched the evidence from Barnyock's clothing.",
+   "Hutchins, 57, was arrested on December 27, 2026, and charged with first-, second- and third-degree murder; Montgomery County District Attorney Kevin Steele announced the case the next day. Prosecutors say he was convicted of two assaults committed near the same rail line in early 1994 and was released from prison in 2019. He was denied bail, and a preliminary hearing is scheduled for January 6, 2027. He has not been convicted of killing Barnyock and is presumed innocent."
+  ],
+  "timeline": [
+   {
+    "date": "1993-11-09",
+    "event": "Julie Barnyock, 18, disappears from Lansdale station after phoning home for a ride at about 12:30 a.m."
+   },
+   {
+    "date": "1993-12-02",
+    "event": "Her body is found in the Lansdale freight yard; the death is ruled a homicide."
+   },
+   {
+    "date": "2014",
+    "event": "Testing of her clothing yields a partial Y-chromosome DNA profile."
+   },
+   {
+    "date": "2024",
+    "event": "Detectives reopen the case."
+   },
+   {
+    "date": "2025-04",
+    "event": "Detectives collect items from Scott Hutchins's trash for DNA testing."
+   },
+   {
+    "date": "2026-12-27",
+    "event": "Hutchins, 57, is arrested and charged with first-, second- and third-degree murder."
+   },
+   {
+    "date": "2027-01-06",
+    "event": "Scheduled preliminary hearing in Montgomery County."
+   }
+  ],
+  "enriched": true
+ },
+ {
+  "id": "julian-quintero-2017",
+  "name": "Julian Quintero",
+  "type": "Homicide",
+  "status": "Arrest Made",
+  "year": 2017,
+  "date": "January 21, 2017",
+  "state": "California",
+  "city": "Castroville",
+  "age": 20,
+  "gender": "Male",
+  "summary": "Julian Quintero, 20, of Castroville, California, was shot at a house party in the Oak Hills community on January 21, 2017, after a group of uninvited people arrived, and died the next day. The case went unsolved for nearly 10 years. On December 22, 2026, Monterey County deputies arrested Jose Carmen Torres-Coria, 29, of Salinas, on suspicion of murder. He is presumed innocent.",
+  "lastSeen": "January 21, 2017, at a house party on Knollwood Court in Oak Hills, near Castroville, California",
+  "tags": [
+   "shooting",
+   "house party",
+   "cold case arrest"
+  ],
+  "sources": [
+   {
+    "title": "The Pajaronian - Arrest made in 2017 killing of Castroville man",
+    "url": "https://pajaronian.com/arrest-made-in-2017-killing-of-castroville-man/"
+   },
+   {
+    "title": "Monterey County Now - Arrest made in 2017 murder of Castroville man",
+    "url": "https://www.montereycountynow.com/blogs/news_blog/i-couldn-t-believe-it-actually-happened-arrest-made-in-2017-murder-of-castroville-man/article_f92d6d18-b398-4f36-8f73-aa636d147261.html"
+   },
+   {
+    "title": "KSBW - Man arrested in 2017 house party shooting death near Castroville",
+    "url": "https://www.ksbw.com/article/salinas-man-arrested-in-castroville-cold-case-killing/74775970"
+   },
+   {
+    "title": "CBS San Francisco via Patch - Monterey County cold case murder suspect arrested nearly 10 years after Castroville killing",
+    "url": "https://patch.com/california/santacruz/monterey-county-cold-case-murder-suspect-arrested-nearly-10-years-after"
+   }
+  ],
+  "narrative": [
+   "Julian Quintero, 20, of Castroville, California, was at a house party on Knollwood Court in Oak Hills, an unincorporated community in Monterey County, on the evening of January 21, 2017. A group of uninvited people arrived, a confrontation followed, and Quintero was shot. He was taken to Natividad Medical Center in Salinas and died the following day.",
+   "His mother, Lupe Calderon, told KSBW in 2020 that he had been working as a bouncer at the party and was shot three times in the back after trying to confront the men. No one was arrested, and the case stayed open for nearly a decade.",
+   "Sheriff's detectives and the Monterey County District Attorney's Cold Case Task Force continued to work on it, and the nonprofit Cold Case Project of Monterey County helped pay for advanced forensic testing. The sheriff's office said new developments led detectives to a suspect but declined to describe them, citing the active investigation.",
+   "Deputies arrested Jose Carmen Torres-Coria, 29, of Salinas, on December 22, 2026. Booking records listed a murder allegation with bail of $1.03 million, Monterey County Now reported. He has not been convicted and is presumed innocent. The sheriff's office asks anyone with information to call Detective Richard Geng at 831-755-7279."
+  ],
+  "timeline": [
+   {
+    "date": "2017-01-21",
+    "event": "Quintero is shot at a house party in Oak Hills after uninvited people arrive."
+   },
+   {
+    "date": "2017-01-22",
+    "event": "He dies at Natividad Medical Center."
+   },
+   {
+    "date": "2026-12-22",
+    "event": "Monterey County deputies arrest Jose Carmen Torres-Coria, 29, in Salinas on suspicion of murder."
+   }
+  ],
+  "enriched": true
+ },
+ {
+  "id": "tj-murray-2011",
+  "name": "T.J. Murray",
+  "type": "Missing Person",
+  "status": "Unsolved",
+  "year": 2011,
+  "date": "October 19, 2011",
+  "state": "Texas",
+  "city": "Spring",
+  "age": 23,
+  "gender": "Male",
+  "summary": "Thomas \"T.J.\" Murray Jr., a 23-year-old student at Sam Houston State University, was last seen at about 12:30 a.m. on October 19, 2011, walking away from a sports bar in Spring, Texas, after a confrontation with other patrons. His phone was found that morning with its battery removed. The Texas Rangers believe he was killed, and in December 2026 the reward for information was raised to $6,000.",
+  "lastSeen": "About 12:30 a.m. on October 19, 2011, walking south from Rookie's Sports Bar and Grill on Sawdust Road, Spring, Texas",
+  "tags": [
+   "college student",
+   "presumed homicide",
+   "body never found",
+   "reward",
+   "texas rangers"
+  ],
+  "sources": [
+   {
+    "title": "Texas Department of Public Safety - Reward Increased for Information in Missing Person's Homicide Investigation",
+    "url": "https://www.dps.texas.gov/news/reward-increased-information-missing-persons-homicide-investigation"
+   },
+   {
+    "title": "Texas Rangers Cold Case - Thomas \"T.J.\" Murray Jr.",
+    "url": "https://www.dps.texas.gov/apps/coldCase/Home/Details/323"
+   },
+   {
+    "title": "NBC News - Cold Case Spotlight: TJ Murray",
+    "url": "https://www.nbcnews.com/feature/cold-case-spotlight/brothers-story-n359901"
+   },
+   {
+    "title": "Bluebonnet News - Reward increases to $6,000 in 2011 disappearance of Montgomery County man",
+    "url": "https://bluebonnetnews.com/2026/12/17/reward-increases-to-6000-in-2011-disappearance-of-montgomery-county-man/"
+   },
+   {
+    "title": "ABC13 Houston - Missing college student appears to have vanished without a trace",
+    "url": "https://abc13.com/archive/8407836"
+   }
+  ],
+  "narrative": [
+   "Thomas \"T.J.\" Murray Jr., 23, was a student at Sam Houston State University who often spent weekends with his family in south Montgomery County, Texas. On the evening of October 18, 2011, he drove his father's Ford F-150 to On The Rox Bar on Sawdust Road in Spring and went on to other bars with friends, leaving the truck in the parking lot.",
+   "At about 12:30 a.m. on October 19 he was involved in a confrontation with other patrons at Rookie's Sports Bar and Grill, across the street. He was escorted out and seen walking south. His brother James received a call saying that T.J. was about to get into a fight and needed to be picked up, but T.J. was gone when he arrived, NBC News reported.",
+   "His cell phone was found later that morning in the area of Borough Park Drive with the battery and back cover removed, which investigators consider significant. The truck was still at the bar. He was reported missing to the Montgomery County Sheriff's Office. Searches near Spring Creek found nothing, and he has not been heard from since.",
+   "The Texas Rangers believe Murray was killed and are treating the case as a homicide, although his body has not been found and no one has been charged. On December 17, 2026, the Texas Department of Public Safety raised the reward to as much as $6,000 for tips received before its next featured cold case is announced. Tips can be given to Texas Crime Stoppers at 1-800-252-8477."
+  ],
+  "timeline": [
+   {
+    "date": "2011-10-18",
+    "event": "Murray drives his father's truck to a bar on Sawdust Road in Spring and goes out with friends."
+   },
+   {
+    "date": "2011-10-19",
+    "event": "He is last seen at about 12:30 a.m. walking away from Rookie's Sports Bar and Grill; his phone is found later that morning with the battery removed."
+   },
+   {
+    "date": "2012",
+    "event": "The Montgomery County Sheriff's Office says it suspects foul play."
+   },
+   {
+    "date": "2026-12-17",
+    "event": "The Texas Department of Public Safety raises the reward to as much as $6,000 and appeals for information."
+   }
+  ],
+  "enriched": true
+ },
+ {
+  "id": "nancy-anderson-1972",
+  "name": "Nancy Anderson",
+  "type": "Homicide",
+  "status": "No Conviction",
+  "year": 1972,
+  "date": "January 7, 1972",
+  "state": "Hawaii",
+  "city": "Honolulu",
+  "age": 19,
+  "gender": "Female",
+  "summary": "Nancy Anderson, 19, was found stabbed 63 times in her Waikiki apartment in Honolulu on January 7, 1972. The case was unsolved for 50 years until genetic genealogy led police to Tudor Chirila, a former Nevada deputy attorney general, who was arrested in 2022. He pleaded not guilty and died on December 25, 2023, before trial. The murder charge was dismissed and he was never convicted.",
+  "lastSeen": "January 7, 1972, at her apartment on Aloha Drive in Waikiki, Honolulu, Hawaii",
+  "tags": [
+   "teenager",
+   "stabbing",
+   "genetic genealogy",
+   "dna evidence",
+   "suspect deceased"
+  ],
+  "sources": [
+   {
+    "title": "Aloha State Daily - One family's 50-year journey to get answers in Hawai'i cold case",
+    "url": "https://alohastatedaily.com/2026/12/26/one-familys-50-year-journey-to-get-answers-in-hawaii-cold-case/"
+   },
+   {
+    "title": "NBC News - 50 years later, Nevada man accused in fatal stabbing of woman in Hawaii",
+    "url": "https://www.nbcnews.com/news/us-news/50-years-later-nevada-man-accused-fatal-stabbing-woman-hawaii-rcna47834"
+   },
+   {
+    "title": "CBS News - Former Nevada deputy attorney general indicted on murder charge in 1972 killing",
+    "url": "https://www.cbsnews.com/amp/news/tudor-chirila-nevada-deputy-attorney-general-indicted-murder-charge-nancy-anderson"
+   },
+   {
+    "title": "Denver7 - Colorado family gets closure 50 years after murder of loved one thanks to genetic genealogy",
+    "url": "https://www.denver7.com/news/local-news/colorado-family-finally-gets-closure-they-need-50-years-after-murder-of-loved-one-thanks-to-genetic-genealogy"
+   },
+   {
+    "title": "Hawaii News Now - 78-year-old suspect in cold case murder of Waikiki teen dies behind bars",
+    "url": "https://www.hawaiinewsnow.com/2024/01/06/78-year-old-suspect-1972-cold-case-murder-waikiki-teen-dies-behind-bars/?outputType=amp"
+   }
+  ],
+  "narrative": [
+   "Nancy Anderson, 19, was the fourth of 10 children from Bay City, Michigan. She moved to Honolulu in October 1971, worked at a McDonald's at Ala Moana Center and shared an apartment on Aloha Drive in Waikiki. On the afternoon of January 7, 1972, her roommate found her dead in her bedroom. A medical examiner counted 63 stab wounds.",
+   "Police interviewed dozens of people, including two knife salesmen who had visited the apartment that day and were ruled out by alibis and fingerprints. The case was reopened several times. In the early 2000s DNA from an unknown man was obtained from towels and other items in the apartment, but it matched no one who had been questioned.",
+   "In 2019 Anderson's brother Jack contacted genetic genealogist CeCe Moore. Her work led to a tip to Honolulu police in December 2021 naming Tudor Chirila, a retired lawyer who had been a graduate assistant at the University of Hawaii in the early 1970s and later a deputy attorney general in Nevada. A DNA sample volunteered by his son supported the link, and police said a sample taken from Chirila under a search warrant matched DNA on a towel found beside Anderson.",
+   "Chirila was arrested in Reno in September 2022, indicted for second-degree murder and extradited to Honolulu, where he pleaded not guilty. He died in custody on December 25, 2023, aged 78, while awaiting trial. The charge was dismissed and the case closed in 2024. No court ever found him guilty, and investigators found no known connection between him and Anderson. Her family's search for answers was the subject of a feature in Aloha State Daily on December 26, 2026."
+  ],
+  "timeline": [
+   {
+    "date": "1972-01-07",
+    "event": "Nancy Anderson, 19, is found stabbed to death in her Waikiki apartment."
+   },
+   {
+    "date": "2019",
+    "event": "Her brother contacts genetic genealogist CeCe Moore about the case."
+   },
+   {
+    "date": "2021-12",
+    "event": "Honolulu police receive a tip naming Tudor Chirila."
+   },
+   {
+    "date": "2022-09",
+    "event": "Chirila, 77, is arrested in Reno, Nevada, and indicted in Hawaii on a charge of second-degree murder; he later pleads not guilty."
+   },
+   {
+    "date": "2023-12-25",
+    "event": "Chirila dies in custody while awaiting trial."
+   },
+   {
+    "date": "2024-04",
+    "event": "The case is closed after the murder charge is dismissed."
+   }
+  ],
+  "enriched": true
+ },
+ {
+  "id": "rye-jane-doe-2022",
+  "name": "Rye Jane Doe",
+  "type": "Unidentified Person",
+  "status": "Unsolved",
+  "year": 2022,
+  "date": "December 2022 (remains discovered)",
+  "state": "Colorado",
+  "city": "Rye",
+  "age": null,
+  "gender": "Female",
+  "summary": "In December 2022 a hiker found the skeletal remains of a woman in a remote field in Rye, in Pueblo County, Colorado. She was of European descent, probably 45 to 65 years old, and had been pregnant at least once. Genetic genealogy has reached only distant relatives. In December 2026 the Pueblo County Sheriff's Office released facial reconstruction images and asked for help identifying her.",
+  "lastSeen": "Remains found in December 2022 in a remote field in Rye, Pueblo County, Colorado",
+  "tags": [
+   "jane doe",
+   "unidentified remains",
+   "genetic genealogy",
+   "facial reconstruction"
+  ],
+  "sources": [
+   {
+    "title": "The Pueblo Chieftain via Yahoo - Woman's identity a mystery 4 years after her remains were found in Rye",
+    "url": "https://www.yahoo.com/news/us/articles/womans-identity-mystery-4-years-180035543.html"
+   },
+   {
+    "title": "KOAA - Pueblo County Sheriff's Office asking for help identifying woman whose remains were found in field in 2022",
+    "url": "https://www.koaa.com/news/local-news/pueblo-county-sheriffs-office-asking-for-help-identifying-woman-whose-remains-were-found-in-field-in-2022"
+   },
+   {
+    "title": "KKTV - Pueblo County Sheriff's Office asking for help identifying woman whose remains were found in field in 2022",
+    "url": "https://www.kktv.com/news/local-news/pueblo-county-sheriffs-office-asking-for-help-identifying-woman-whose-remains-were-found-in-field-in-2022"
+   }
+  ],
+  "narrative": [
+   "In December 2022 a hiker came across skeletal remains in a remote field in Rye, a small town in Pueblo County, Colorado. A dark-colored jacket, a pair of Faded Glory boots and a coin purse were found with them.",
+   "The remains are those of a woman of European descent, believed to have been between 45 and 65 years old. The skeleton suggests that she had been pregnant at least once. Her height, weight, hair color and eye color are unknown. The reports reviewed for this entry do not give a cause of death.",
+   "Pueblo County sheriff's detectives and the Colorado Bureau of Investigation turned to forensic genealogy, which identified distant relatives. They were contacted, but none of them knew who she was.",
+   "In December 2026 the sheriff's office released facial reconstruction images and photographs of the belongings found with her. Anyone who recognizes the woman or the items can call the sheriff's investigations line at 719-583-6400, or 719-583-6250 after hours."
+  ],
+  "timeline": [
+   {
+    "date": "2022-12",
+    "event": "A hiker finds a woman's skeletal remains in a remote field in Rye, Colorado."
+   },
+   {
+    "date": "2026-12-23",
+    "event": "The release of facial reconstruction images is reported as the Pueblo County Sheriff's Office asks for help identifying her."
+   }
+  ],
+  "enriched": true
  }
 ]

@@ -3829,7 +3829,14 @@
 {"date": "2026-12-23", "fields": ["timeline", "details"], "id": "richard-glossip-oklahoma", "kind": "revised", "name": "Richard Glossip (case)"},
 {"date": "2026-12-23", "fields": ["timeline", "details"], "id": "tupac-shakur", "kind": "revised", "name": "Tupac Shakur"},
 {"date": "2026-12-23", "fields": ["details"], "id": "veta-hardebeck-1994", "kind": "revised", "name": "Veta Hardebeck"},
+{"date": "2026-12-28", "id": "julian-quintero-2017", "kind": "added", "name": "Julian Quintero"},
+{"date": "2026-12-28", "id": "julie-barnyock-1993", "kind": "added", "name": "Julie Barnyock"},
+{"date": "2026-12-28", "id": "marilee-burt-1970", "kind": "added", "name": "Marilee Burt"},
+{"date": "2026-12-28", "id": "nancy-anderson-1972", "kind": "added", "name": "Nancy Anderson"},
+{"date": "2026-12-28", "id": "rye-jane-doe-2022", "kind": "added", "name": "Rye Jane Doe"},
+{"date": "2026-12-28", "id": "tj-murray-2011", "kind": "added", "name": "T.J. Murray"},
 {"date": "2026-12-28", "fields": ["details"], "id": "jun-lin-2012", "kind": "revised", "name": "Jun Lin"},
+{"date": "2026-12-28", "fields": ["details"], "id": "nancy-anderson-1972", "kind": "revised", "name": "Nancy Anderson"},
 {"date": "2026-12-28", "fields": ["details"], "id": "new-bedford-highway-killer", "kind": "revised", "name": "New Bedford Highway Killer Victims"},
 {"date": "2026-12-28", "fields": ["details"], "id": "starr-faithfull", "kind": "revised", "name": "Starr Faithfull"}
 ]

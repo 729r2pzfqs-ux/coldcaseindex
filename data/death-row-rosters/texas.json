@@ -7,9 +7,9 @@
  "updated": {
   "onRow": "2026-11-13",
   "executed": "2026-11-20",
-  "scheduled": "2026-12-10"
+  "scheduled": "2026-12-28"
  },
- "fetched": "2026-12-13",
+ "fetched": "2026-12-28",
  "onRow": [
   {
    "name": "Harvey Earvin",
@@ -6170,6 +6170,13 @@
    "county": "Bexar",
    "date": "2027-05-03",
    "received": "2006-04-25"
+  },
+  {
+   "name": "Bartholomew Granger",
+   "tdcj": "999579",
+   "county": "Jefferson",
+   "date": "2027-05-19",
+   "received": "2013-05-08"
   }
  ]
 }

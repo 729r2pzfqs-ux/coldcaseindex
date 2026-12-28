@@ -3509,6 +3509,24 @@
 "text": "d16e97ffd971",
 "timeline": "b54cd2c950de"
 },
+"julian-quintero-2017": {
+"events": 3,
+"last_date": "2026-12-22",
+"last_event": "Monterey County deputies arrest Jose Carmen Torres-Coria, 29, in Salinas on suspicion of murder.",
+"name": "Julian Quintero",
+"status": "Arrest Made",
+"text": "99b04ca3bb69",
+"timeline": "a00bc83650f6"
+},
+"julie-barnyock-1993": {
+"events": 7,
+"last_date": "2027-01-06",
+"last_event": "Scheduled preliminary hearing in Montgomery County.",
+"name": "Julie Barnyock",
+"status": "Arrest Made",
+"text": "7e270aa3c4c7",
+"timeline": "f2e1ccd52866"
+},
 "julie-doe-clermont": {
 "events": 11,
 "last_date": "March 10, 2025",
@@ -4481,6 +4499,15 @@
 "text": "99307f296154",
 "timeline": "6816212fe2c2"
 },
+"marilee-burt-1970": {
+"events": 7,
+"last_date": "2027-01-08",
+"last_event": "Scheduled status hearing in Arapahoe County.",
+"name": "Marilee Burt",
+"status": "Arrest Made",
+"text": "97ebcd0bb0b3",
+"timeline": "e898c5d9e1d2"
+},
 "marilyn-sheppard-1954": {
 "events": 11,
 "last_date": "2002-02-22",
@@ -4948,6 +4975,15 @@
 "status": "Conviction",
 "text": "722b89ec81e3",
 "timeline": "fb59cc4d8dc2"
+},
+"nancy-anderson-1972": {
+"events": 6,
+"last_date": "2024-04",
+"last_event": "The case is closed after the murder charge is dismissed.",
+"name": "Nancy Anderson",
+"status": "No Conviction",
+"text": "fb0a8eb66f76",
+"timeline": "e090363e8857"
 },
 "nancy-guthrie-2026": {
 "events": 7,
@@ -5812,6 +5848,15 @@
 "status": "Conviction",
 "text": "ff0551d1d76b",
 "timeline": "cac29cb7ce8f"
+},
+"rye-jane-doe-2022": {
+"events": 2,
+"last_date": "2026-12-23",
+"last_event": "The release of facial reconstruction images is reported as the Pueblo County Sheriff's Office asks for help identifying her.",
+"name": "Rye Jane Doe",
+"status": "Unsolved",
+"text": "791a4ee03764",
+"timeline": "83246475cd29"
 },
 "sabrina-aisenberg-1997": {
 "events": 6,
@@ -6748,6 +6793,15 @@
 "status": "Conviction",
 "text": "51277b5629dd",
 "timeline": "3768f897b2bb"
+},
+"tj-murray-2011": {
+"events": 4,
+"last_date": "2026-12-17",
+"last_event": "The Texas Department of Public Safety raises the reward to as much as $6,000 and appeals for information.",
+"name": "T.J. Murray",
+"status": "Unsolved",
+"text": "18e33866dd17",
+"timeline": "a8cf97347a45"
 },
 "todd-kohlhepp": {
 "events": 9,
