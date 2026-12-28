@@ -715,7 +715,7 @@ def profile_desc(p):
     """The summary already opens with the outcome (Executed in 2002. / Under sentence of death.)."""
     summary = p['summary']
     tail = f' Victims, timeline, how {"the case stands" if p["_open"] else "the killer was caught"} and sources.'
-    return first_fit(summary, summary + tail)
+    return first_fit(summary, summary + tail, B.fit(summary, 158) + tail)
 
 
 def render_profile(p, profiles, state_links):
