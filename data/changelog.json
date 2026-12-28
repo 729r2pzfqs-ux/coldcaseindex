@@ -3828,5 +3828,8 @@
 {"date": "2026-12-23", "fields": ["timeline", "details"], "id": "michael-alex-smith-1994", "kind": "revised", "name": "Michael & Alex Smith"},
 {"date": "2026-12-23", "fields": ["timeline", "details"], "id": "richard-glossip-oklahoma", "kind": "revised", "name": "Richard Glossip (case)"},
 {"date": "2026-12-23", "fields": ["timeline", "details"], "id": "tupac-shakur", "kind": "revised", "name": "Tupac Shakur"},
-{"date": "2026-12-23", "fields": ["details"], "id": "veta-hardebeck-1994", "kind": "revised", "name": "Veta Hardebeck"}
+{"date": "2026-12-23", "fields": ["details"], "id": "veta-hardebeck-1994", "kind": "revised", "name": "Veta Hardebeck"},
+{"date": "2026-12-28", "fields": ["details"], "id": "jun-lin-2012", "kind": "revised", "name": "Jun Lin"},
+{"date": "2026-12-28", "fields": ["details"], "id": "new-bedford-highway-killer", "kind": "revised", "name": "New Bedford Highway Killer Victims"},
+{"date": "2026-12-28", "fields": ["details"], "id": "starr-faithfull", "kind": "revised", "name": "Starr Faithfull"}
 ]
