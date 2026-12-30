@@ -3838,5 +3838,14 @@
 {"date": "2026-12-28", "fields": ["details"], "id": "jun-lin-2012", "kind": "revised", "name": "Jun Lin"},
 {"date": "2026-12-28", "fields": ["details"], "id": "nancy-anderson-1972", "kind": "revised", "name": "Nancy Anderson"},
 {"date": "2026-12-28", "fields": ["details"], "id": "new-bedford-highway-killer", "kind": "revised", "name": "New Bedford Highway Killer Victims"},
-{"date": "2026-12-28", "fields": ["details"], "id": "starr-faithfull", "kind": "revised", "name": "Starr Faithfull"}
+{"date": "2026-12-28", "fields": ["details"], "id": "starr-faithfull", "kind": "revised", "name": "Starr Faithfull"},
+{"date": "2026-12-30", "id": "betty-jo-norris-1983", "kind": "added", "name": "Betty Jo Norris"},
+{"date": "2026-12-30", "id": "bobbi-ann-campbell-1994", "kind": "added", "name": "Bobbi Ann Campbell"},
+{"date": "2026-12-30", "id": "carla-anderson-1987", "kind": "added", "name": "Carla Anderson"},
+{"date": "2026-12-30", "id": "joe-reynolds-2022", "kind": "added", "name": "Charles \"Joe\" Reynolds"},
+{"date": "2026-12-30", "id": "john-rollins-1996", "kind": "added", "name": "John Douglas Rollins Jr."},
+{"date": "2026-12-30", "id": "paige-moore-2012", "kind": "added", "name": "Paige Moore"},
+{"date": "2026-12-30", "id": "sun-pugh-1997", "kind": "added", "name": "Sun I. Pugh"},
+{"count": 2, "date": "2026-12-30", "event": "The San Luis Obispo County Sheriff's Office says the search has ended and that Smart was not found.", "id": "kristin-smart", "kind": "extended", "name": "Kristin Smart", "when": "2026-05-09"},
+{"date": "2026-12-30", "fields": ["details"], "id": "kristin-smart", "kind": "revised", "name": "Kristin Smart"}
 ]

@@ -611,6 +611,15 @@
 "text": "2c18f854e333",
 "timeline": "22d2433887bb"
 },
+"betty-jo-norris-1983": {
+"events": 6,
+"last_date": "2026-10-05",
+"last_event": "The Texas Department of Public Safety announces the identification and asks for information about the killing.",
+"name": "Betty Jo Norris",
+"status": "Unsolved",
+"text": "27d9754471d4",
+"timeline": "6ba5ab779692"
+},
 "beverly-lynn-smith-1974": {
 "events": 6,
 "last_date": "2022-05-06",
@@ -727,6 +736,15 @@
 "status": "Unsolved",
 "text": "0475a9c466db",
 "timeline": "490f381b6aad"
+},
+"bobbi-ann-campbell-1994": {
+"events": 5,
+"last_date": "2026-12-23",
+"last_event": "Her daughter speaks publicly about the case as the 32nd anniversary approaches; authorities say it remains open.",
+"name": "Bobbi Ann Campbell",
+"status": "Unsolved",
+"text": "c5430eaad0d8",
+"timeline": "b870c9fe6267"
 },
 "bobbie-jo-stinnett-2004": {
 "events": 6,
@@ -988,6 +1006,15 @@
 "status": "Conviction",
 "text": "e47c462b29a7",
 "timeline": "2be1137fe8e5"
+},
+"carla-anderson-1987": {
+"events": 3,
+"last_date": "2026-06-15",
+"last_event": "Authorities announce a reward of up to $25,000 from Spotlight on Crime.",
+"name": "Carla Anderson",
+"status": "Unsolved",
+"text": "876f61ef8949",
+"timeline": "49b7a157546c"
 },
 "carla-walker-1974": {
 "events": 6,
@@ -3320,6 +3347,15 @@
 "text": "3c2911db6368",
 "timeline": "6df81322e414"
 },
+"joe-reynolds-2022": {
+"events": 3,
+"last_date": "2026-12-22",
+"last_event": "Montgomery County police release new video of two people who were in the garage around the time of the shooting.",
+"name": "Charles \"Joe\" Reynolds",
+"status": "Unsolved",
+"text": "630c6d0d994d",
+"timeline": "772c475ae909"
+},
 "joel-guy-jr-2016": {
 "events": 9,
 "last_date": "2023-05",
@@ -3373,6 +3409,15 @@
 "status": "Conviction",
 "text": "7cdcf7ab008e",
 "timeline": "5b766645887e"
+},
+"john-rollins-1996": {
+"events": 9,
+"last_date": "2026-12-30",
+"last_event": "Scheduled initial hearing for Lumley in Washington County Circuit Court.",
+"name": "John Douglas Rollins Jr.",
+"status": "Arrest Made",
+"text": "530fbb4380e2",
+"timeline": "070e18adf77a"
 },
 "john-wayne-gacy": {
 "events": 11,
@@ -3870,13 +3915,13 @@
 "timeline": "f1412ba28b38"
 },
 "kristin-smart": {
-"events": 9,
-"last_date": "2023-03-10",
-"last_event": "Paul Flores is sentenced to 25 years to life in prison.",
+"events": 11,
+"last_date": "2026-05-09",
+"last_event": "The San Luis Obispo County Sheriff's Office says the search has ended and that Smart was not found.",
 "name": "Kristin Smart",
 "status": "Conviction",
-"text": "f12fbfdc13e0",
-"timeline": "d15c9a4734d3"
+"text": "cb8ea20f8e49",
+"timeline": "dfa11d5ba5ad"
 },
 "kurt-newton-1975": {
 "events": 6,
@@ -5246,6 +5291,15 @@
 "text": "b20e59bd5666",
 "timeline": "65424a798007"
 },
+"paige-moore-2012": {
+"events": 4,
+"last_date": "2026-11-09",
+"last_event": "The FBI is reported to be offering a $25,000 reward.",
+"name": "Paige Moore",
+"status": "Unsolved",
+"text": "47463b7cb431",
+"timeline": "6c7f8d49d2d1"
+},
 "paige-renkoski": {
 "events": 7,
 "last_date": "2024-04",
@@ -6397,6 +6451,15 @@
 "status": "Unsolved",
 "text": "e370763c31bb",
 "timeline": "0fe551bbd780"
+},
+"sun-pugh-1997": {
+"events": 5,
+"last_date": "2026-12-23",
+"last_event": "The Catawba County Sheriff's Office announces that Whitt has been charged with felony murder in Pugh's death.",
+"name": "Sun I. Pugh",
+"status": "Arrest Made",
+"text": "cb4c816f708e",
+"timeline": "a385cbb9ed3a"
 },
 "susan-negersmith-1990": {
 "events": 8,

@@ -13259,6 +13259,14 @@
    {
     "title": "A timeline of the Kristin Smart case and Paul Flores' conviction - CBS News",
     "url": "https://www.cbsnews.com/news/kristin-smart-verdict-paul-flores-guilty-48-hours/"
+   },
+   {
+    "title": "Kristin Smart search concludes at San Luis Obispo County home with no remains found - CBS News",
+    "url": "https://www.cbsnews.com/news/kristin-smart-slo-sheriff-arroyo-grande-home-new-search/"
+   },
+   {
+    "title": "Kristin Smart's remains not found in search of California home, authorities say - AP via WCAX",
+    "url": "https://wcax.com/2026/05/10/kristin-smarts-remains-not-found-search-california-home-authorities-say/"
    }
   ],
   "narrative": [
@@ -13266,7 +13274,8 @@
    "Paul Flores emerged almost immediately as the prime suspect. He was seen with a black eye in the days after the disappearance, offered shifting explanations for it, and in a 1996 grand jury appearance and a later civil deposition repeatedly invoked his Fifth Amendment right against self-incrimination. Investigators searched multiple locations over the years, including properties tied to the Flores family, using cadaver dogs and ground-penetrating radar, but no body was recovered. Kristin Smart was legally declared dead in 2002. Despite persistent suspicion, prosecutors long felt they lacked enough physical evidence to bring charges, and the case languished for roughly two decades.",
    "Renewed momentum came in 2019 when Chris Lambert, a local musician with no prior investigative background, launched the podcast \"Your Own Backyard,\" which meticulously re-examined the case, interviewed witnesses, and pressed for answers. Downloaded millions of times, the series drew national attention, surfaced new witnesses, and helped reinvigorate the sheriff's investigation. On April 13, 2021, authorities arrested Paul Flores on a charge of murder and arrested his father, Ruben Flores, as an accessory after the fact, alleging that Ruben had helped conceal Kristin's body.",
    "The two men were tried together but before separate juries in Monterey County, where the case had been moved because of extensive publicity. Prosecutors argued that Paul Flores killed Smart during an attempted rape in his dorm room and that her body had at one point been buried beneath the deck of Ruben Flores's Arroyo Grande home before being moved. On October 18, 2022, Paul Flores was convicted of first-degree murder. His father, Ruben Flores, was acquitted of the accessory charge the same day.",
-   "On March 10, 2023, Paul Flores was sentenced to 25 years to life in prison. Kristin Smart's remains have never been found, and searches connected to the case have continued in the years since. Her disappearance also prompted the Kristin Smart Campus Security Act, signed into California law in 1998, which requires public colleges to coordinate with local police on reporting serious crimes. Paul Flores has pursued appeals of his conviction."
+   "On March 10, 2023, Paul Flores was sentenced to 25 years to life in prison. Kristin Smart's remains have never been found, and searches connected to the case have continued in the years since. Her disappearance also prompted the Kristin Smart Campus Security Act, signed into California law in 1998, which requires public colleges to coordinate with local police on reporting serious crimes. Paul Flores has pursued appeals of his conviction.",
+   "In May 2026 the San Luis Obispo County Sheriff's Office searched the Arroyo Grande home of Susan Flores, Paul Flores's mother, using ground-penetrating radar and soil testing. Sheriff Ian Parkinson said on May 8 that evidence suggested human remains had been at the property at some point. The office announced the next day that the search was over and that Smart had not been recovered. Detectives are evaluating the evidence collected there."
   ],
   "timeline": [
    {
@@ -13304,6 +13313,14 @@
    {
     "date": "2023-03-10",
     "event": "Paul Flores is sentenced to 25 years to life in prison."
+   },
+   {
+    "date": "2026-05-06",
+    "event": "Investigators serve a search warrant at the Arroyo Grande home of Susan Flores, Paul Flores's mother."
+   },
+   {
+    "date": "2026-05-09",
+    "event": "The San Luis Obispo County Sheriff's Office says the search has ended and that Smart was not found."
    }
   ],
   "enriched": true
@@ -67133,6 +67150,469 @@
    {
     "date": "2026-12-23",
     "event": "The release of facial reconstruction images is reported as the Pueblo County Sheriff's Office asks for help identifying her."
+   }
+  ],
+  "enriched": true
+ },
+ {
+  "id": "john-rollins-1996",
+  "name": "John Douglas Rollins Jr.",
+  "type": "Homicide",
+  "status": "Arrest Made",
+  "year": 1996,
+  "date": "October 16, 1996 (remains discovered)",
+  "state": "Arkansas",
+  "city": "Monte Ne",
+  "age": 31,
+  "gender": "Male",
+  "summary": "In October 1996 a man's body, partly covered by a sleeping bag, was found floating in Beaver Lake, Arkansas. He was known as Lake Man until 2022, when genetic genealogy identified him as John Douglas Rollins Jr., 31, of Springdale. Two men were arrested in 2026: Roger Ewer, who has pleaded not guilty to related charges, and James Lumley, held on a capital murder charge. Neither has been convicted.",
+  "lastSeen": "Last seen by his family in 1995; remains found in Beaver Lake near Monte Ne, Benton County, Arkansas",
+  "tags": [
+   "remains identified",
+   "genetic genealogy",
+   "othram",
+   "cold case arrest",
+   "lake"
+  ],
+  "sources": [
+   {
+    "title": "KFSM via Yahoo - Second suspect arrested on capital murder charge in connection with \"Lake Man\" cold case",
+    "url": "https://www.yahoo.com/news/us/articles/second-suspect-arrested-capital-murder-215149154.html"
+   },
+   {
+    "title": "KATV - Two arrested in 30 year Benton County cold case homicide",
+    "url": "https://katv.com/news/two-arrested-in-30-year-benton-county-cold-case-homicide-crime-beaver-lake-lake-man-john-douglas-rollins-lieutenant-hunter-petray-roger-gene-ewer-james-clai-lumley"
+   },
+   {
+    "title": "KHBS - Benton County cold case leads to capital murder arrest after victim identified",
+    "url": "https://www.4029tv.com/article/benton-county-cold-case-leads-to-capital-murder-arrest-after-victim-identified/74812991"
+   },
+   {
+    "title": "DNASolves - Benton County John D. Rollins",
+    "url": "https://dnasolves.com/articles/benton-county-john-d-rollins/"
+   }
+  ],
+  "narrative": [
+   "On October 16, 1996, Benton County sheriff's deputies were called to the Railroad Cut area of Beaver Lake, in northwest Arkansas, where human remains were floating in the water. The body was partly covered by the remnants of a sleeping bag. The medical examiner ruled the death a homicide.",
+   "The victim could not be identified and became known as Lake Man. A facial reconstruction was released in 1998 and a partial mitochondrial DNA profile was produced after remains were sent to the University of North Texas in 2008, but neither led to a name.",
+   "Lt. Hunter Petray began a full review of the case in 2016. In 2021 the sheriff's office sent remains to Othram, a private laboratory in Texas, which built a DNA profile suitable for genetic genealogy. The work pointed to a family in the Springdale area with a son who had been missing since the mid-1990s and had never been reported to police. A DNA comparison confirmed in October 2022 that the victim was John Douglas Rollins Jr., 31, of Springdale. His family had last seen him in 1995.",
+   "On July 10, 2026, Roger Gene Ewer was arrested on charges of abuse of a corpse, tampering with physical evidence and hindering apprehension or prosecution. He pleaded not guilty on September 8. On December 29, 2026, the sheriff's office announced the arrest of James Clair Lumley, 65, on a capital murder charge. Neither man has been convicted, and both are presumed innocent.",
+   "Detectives are still looking for information about a 1979 Ford Bronco that they say Lumley drove around the time of the killing. Lt. Petray can be reached at 479-271-1008."
+  ],
+  "timeline": [
+   {
+    "date": "1995",
+    "event": "Rollins is last seen by his family."
+   },
+   {
+    "date": "1996-10-16",
+    "event": "Deputies recover a man's remains from Beaver Lake; the death is ruled a homicide."
+   },
+   {
+    "date": "1998-04-03",
+    "event": "A facial reconstruction of the unidentified man is completed and released."
+   },
+   {
+    "date": "2016-08",
+    "event": "Lt. Hunter Petray begins a review of the case."
+   },
+   {
+    "date": "2022-10-12",
+    "event": "DNA comparison with a relative identifies the victim as John Douglas Rollins Jr."
+   },
+   {
+    "date": "2026-07-10",
+    "event": "Roger Gene Ewer is arrested on charges of abuse of a corpse, evidence tampering and hindering apprehension or prosecution."
+   },
+   {
+    "date": "2026-09-08",
+    "event": "Ewer pleads not guilty."
+   },
+   {
+    "date": "2026-12-29",
+    "event": "James Clair Lumley, 65, is arrested on a capital murder charge."
+   },
+   {
+    "date": "2026-12-30",
+    "event": "Scheduled initial hearing for Lumley in Washington County Circuit Court."
+   }
+  ],
+  "enriched": true
+ },
+ {
+  "id": "sun-pugh-1997",
+  "name": "Sun I. Pugh",
+  "type": "Homicide",
+  "status": "Arrest Made",
+  "year": 1997,
+  "date": "July 24, 1997 (body discovered)",
+  "state": "North Carolina",
+  "city": "Lake Norman",
+  "age": 37,
+  "gender": "Female",
+  "summary": "On July 24, 1997, a boater found the body of a woman in Lake Norman, on the Catawba County shoreline in North Carolina. She had been asphyxiated, bound with plastic ties and weighted with a boat anchor. Known as the Lady in the Lake, she was identified in 2024 as Sun I. Pugh, 37. In December 2026 John Russell Whitt, already imprisoned for killing his wife and son, was charged with her murder.",
+  "lastSeen": "Body found in Lake Norman, along the Catawba County shoreline in North Carolina, on July 24, 1997",
+  "tags": [
+   "jane doe",
+   "remains identified",
+   "fingerprint evidence",
+   "asphyxiation",
+   "lake",
+   "cold case arrest"
+  ],
+  "sources": [
+   {
+    "title": "WBTV - Man who killed wife, son charged with murder in decades-old Catawba County 'Lady in the Lake' case",
+    "url": "https://www.wbtv.com/2026/12/23/man-who-killed-wife-son-charged-with-murder-decades-old-catawba-county-lady-lake-case/"
+   },
+   {
+    "title": "WSOC-TV - Man charged in 1997 'Lady in the Lake' cold case murder",
+    "url": "https://www.wsoctv.com/news/local/man-charged-1997-lady-lake-cold-case-murder/BP2YK5KQEJDCHAXUE6V3DPIILE/"
+   },
+   {
+    "title": "The Korea Daily - 1997 Catawba County case (in Korean)",
+    "url": "https://www.koreadaily.com/article/20261224130427665"
+   },
+   {
+    "title": "WRAL - Man to spend rest of life behind bars for killing wife, boy whose remains were found under Mebane billboard",
+    "url": "https://www.wral.com/story/18888831/"
+   }
+  ],
+  "narrative": [
+   "On July 24, 1997, a boater found a woman's body in Lake Norman, along the Catawba County shoreline in North Carolina. She had been bound with plastic ties, and a boat anchor was attached to her. An autopsy found that she had been asphyxiated, and the death was ruled a homicide.",
+   "She remained unidentified for almost 27 years and became known as the Lady in the Lake. In 2018 the Orange County Sheriff's Office developed new information while working on an unrelated cold case. Catawba County investigators later worked with the Consulate General of the Republic of Korea in Atlanta and the Korean National Police Agency to compare her fingerprints with South Korean government records. On May 17, 2024, she was identified as Sun I. Pugh, who was 37.",
+   "Detectives then found evidence that connected Pugh to John Russell Whitt, according to the Catawba County Sheriff's Office, and he acknowledged in an interview that he had known her. Whitt had pleaded guilty in January 2020 to two counts of second-degree murder for the 1998 killings of his wife, Myoung Hwa Cho, and their son, Robert \"Bobby\" Whitt. The two were found in different states and were not identified until 2019. He was sentenced to 26 to 32 years for each murder, to follow a federal sentence for robbery.",
+   "The sheriff's office announced on December 23, 2026, that Whitt had been charged with felony murder in Pugh's death. He has not been convicted of that charge and is presumed innocent of it. The investigation is continuing."
+  ],
+  "timeline": [
+   {
+    "date": "1997-07-24",
+    "event": "A boater finds the body of an unidentified woman in Lake Norman; the death is ruled a homicide."
+   },
+   {
+    "date": "2018",
+    "event": "The Orange County Sheriff's Office develops new information during an unrelated cold case investigation."
+   },
+   {
+    "date": "2020-01-15",
+    "event": "John Russell Whitt is reported to have pleaded guilty to murdering his wife and son in 1998."
+   },
+   {
+    "date": "2024-05-17",
+    "event": "The victim is identified as Sun I. Pugh through South Korean fingerprint records."
+   },
+   {
+    "date": "2026-12-23",
+    "event": "The Catawba County Sheriff's Office announces that Whitt has been charged with felony murder in Pugh's death."
+   }
+  ],
+  "enriched": true
+ },
+ {
+  "id": "joe-reynolds-2022",
+  "name": "Charles \"Joe\" Reynolds",
+  "type": "Homicide",
+  "status": "Unsolved",
+  "year": 2022,
+  "date": "December 21, 2022",
+  "state": "Maryland",
+  "city": "Silver Spring",
+  "age": 62,
+  "gender": "Male",
+  "summary": "Joe Reynolds, 62, was shot dead on December 21, 2022, in a stairwell of the Wayne Avenue parking garage in downtown Silver Spring, Maryland. He had gone to put leftovers in his car after dinner with his family. No suspect or motive has been identified. In December 2026 Montgomery County police released new video of two people they want to identify, who are not considered suspects.",
+  "lastSeen": "Wayne Avenue parking garage, downtown Silver Spring, Maryland",
+  "tags": [
+   "shooting",
+   "parking garage",
+   "surveillance video",
+   "reward"
+  ],
+  "sources": [
+   {
+    "title": "WJLA - New video shows 2 wanted for questioning in deadly 2022 Silver Spring shooting",
+    "url": "https://wjla.com/news/local/new-video-tied-to-2022-montgomery-county-cold-case-released-people-of-interest-charles-joseph-joe-reynolds-silver-spring-security-footage"
+   },
+   {
+    "title": "Patch - MoCo police seek public's help with 5 unsolved cases",
+    "url": "https://patch.com/maryland/rockville/moco-police-seek-publics-help-5-unsolved-cases"
+   },
+   {
+    "title": "WJLA - Tips sought in 5 unsolved Montgomery County deaths, including decades-old cold case",
+    "url": "https://wjla.com/news/local/tips-sought-in-5-unsolved-montgomery-county-deaths-including-decades-old-cold-case"
+   },
+   {
+    "title": "FOX 5 DC - New leads emerge in 2022 Silver Spring parking garage murder",
+    "url": "https://www.fox5dc.com/news/new-leads-emerge-2022-silver-spring-parking-garage-murder"
+   }
+  ],
+  "narrative": [
+   "Charles Joseph \"Joe\" Reynolds, 62, had dinner with his family in downtown Silver Spring, Maryland, on December 21, 2022. Afterward he walked to the Wayne Avenue parking garage to put the leftovers in his car, and was due to rejoin his family for ice cream. He was shot in one of the garage stairwells and pronounced dead at the scene. He left a wife and three children.",
+   "No one has been arrested, and police have not identified a suspect or a motive. In February 2025 the Montgomery County Police cold case unit released descriptions of two men it hoped to identify, one of them using a wheelchair, and said it was still reviewing surveillance footage.",
+   "On December 22, 2026, police held a news conference about five unsolved deaths in the county and released new video of two people who were in the garage around the time of the shooting. They are described as people of interest and are not considered suspects.",
+   "A reward of up to $10,000 is available for information that leads to an arrest. Anonymous tips can be made to Crime Solvers of Montgomery County at 1-866-411-8477."
+  ],
+  "timeline": [
+   {
+    "date": "2022-12-21",
+    "event": "Reynolds is shot dead in a stairwell of the Wayne Avenue parking garage."
+   },
+   {
+    "date": "2025-02",
+    "event": "Police release descriptions of two men they want to identify."
+   },
+   {
+    "date": "2026-12-22",
+    "event": "Montgomery County police release new video of two people who were in the garage around the time of the shooting."
+   }
+  ],
+  "enriched": true
+ },
+ {
+  "id": "bobbi-ann-campbell-1994",
+  "name": "Bobbi Ann Campbell",
+  "type": "Missing Person",
+  "status": "Unsolved",
+  "year": 1994,
+  "date": "December 27, 1994",
+  "state": "Utah",
+  "city": "Salt Lake City",
+  "age": 24,
+  "gender": "Female",
+  "summary": "Bobbi Ann Campbell, 24, disappeared in Salt Lake City on December 27, 1994, after leaving to collect her paycheck and buy groceries. Her five-year-old daughter was waiting for her. The paycheck was never collected, and her car was found months later near the Jordan River with Christmas presents still inside. No remains have been found. Her daughter renewed her search for answers in December 2026.",
+  "lastSeen": "Salt Lake City, Utah, leaving to collect her paycheck and buy groceries on December 27, 1994",
+  "tags": [
+   "mother",
+   "abandoned vehicle",
+   "private investigator",
+   "reopened investigation"
+  ],
+  "sources": [
+   {
+    "title": "KSL via Hawaii News Now - Woman still seeking answers nearly 32 years after mother's disappearance",
+    "url": "https://www.hawaiinewsnow.com/2026/12/24/woman-still-seeking-answers-nearly-32-years-after-mothers-disappearance/?outputType=amp"
+   },
+   {
+    "title": "KSL - New tips in 23-year-old missing mom case suggest accidental death, body dump",
+    "url": "https://www.ksl.com/article/46239181/new-tips-in-23-year-old-missing-mom-case-suggest-accidental-death-body-dump"
+   },
+   {
+    "title": "KSL - Police reopen case in hopes of finding missing woman",
+    "url": "https://www.ksl.com/article/11527769/police-reopen-case-in-hopes-of-finding-missing-woman"
+   }
+  ],
+  "narrative": [
+   "Bobbi Ann Campbell, a 24-year-old single mother, was living in Salt Lake City, Utah, in December 1994. On December 27, two days after Christmas, she set out to pick up her paycheck and buy groceries. Her five-year-old daughter, Stephanie, stayed behind at a friend's home. Campbell did not return, and the paycheck was never collected.",
+   "Her car was found in 1995, about eight months later, after a parking ticket for expired plates reached her family. It had been left unlocked near 240 South and 1100 West, not far from the Jordan River. Christmas presents, clothing and money were still inside.",
+   "There were several possible sightings in the first months, but none led to her. The Salt Lake County Sheriff's Office reopened the case in 2010 and released an age-progressed photograph.",
+   "In January 2018 a private investigator hired by her daughter said that anonymous tips suggested Campbell had died in the company of other people, who then disposed of her body. The tips were passed to Unified Police detectives. They have not been confirmed publicly, no remains have been found and no one has been charged.",
+   "Her daughter, who was raised by her great-grandparents, spoke about the case again in December 2026, shortly before the 32nd anniversary. Authorities say the investigation remains open."
+  ],
+  "timeline": [
+   {
+    "date": "1994-12-27",
+    "event": "Campbell leaves to collect her paycheck and buy groceries in Salt Lake City and does not return."
+   },
+   {
+    "date": "1995",
+    "event": "Her car is found abandoned near the Jordan River with Christmas presents inside."
+   },
+   {
+    "date": "2010-07",
+    "event": "The Salt Lake County Sheriff's Office is reported to have reopened the case; the family dedicates a headstone."
+   },
+   {
+    "date": "2018-01",
+    "event": "A private investigator passes new anonymous tips to Unified Police detectives."
+   },
+   {
+    "date": "2026-12-23",
+    "event": "Her daughter speaks publicly about the case as the 32nd anniversary approaches; authorities say it remains open."
+   }
+  ],
+  "enriched": true
+ },
+ {
+  "id": "paige-moore-2012",
+  "name": "Paige Moore",
+  "type": "Missing Person",
+  "status": "Unsolved",
+  "year": 2012,
+  "date": "July 10, 2012",
+  "state": "Oklahoma",
+  "city": "Broken Arrow",
+  "age": 17,
+  "gender": "Female",
+  "summary": "Paige Summer Moore, 17, was reported missing from her home in Broken Arrow, Oklahoma, on July 10, 2012. She was due at summer school that day and never arrived. Police reclassified the case as a homicide in 2025, though her remains have not been found. In November 2026 the FBI offered $25,000 for information leading to her recovery or to the arrest and conviction of whoever is responsible.",
+  "lastSeen": "Her home in the 1100 block of North Ironwood Avenue, Broken Arrow, Oklahoma, between 1:00 and 6:30 a.m. on July 10, 2012",
+  "tags": [
+   "teenager",
+   "presumed homicide",
+   "body never found",
+   "fbi",
+   "reward",
+   "vehicle of interest"
+  ],
+  "sources": [
+   {
+    "title": "KOKH - FBI offering $25,000 reward in connection to Oklahoma cold case disappearance",
+    "url": "https://okcfox.com/news/local/fbi-offering-25000-reward-in-connection-to-oklahoma-cold-case-disappearance"
+   },
+   {
+    "title": "News On 6 - 13 years after Paige Moore's disappearance, Broken Arrow Police now call case a homicide",
+    "url": "https://newson6.com/story/686fea1a8a7c7ed9690144a3/-paige-moore-broken-arrow-homicide-investigation-2025-missing-woman"
+   },
+   {
+    "title": "The Charley Project - Paige Summer Moore",
+    "url": "https://charleyproject.org/case/paige-summer-moore"
+   }
+  ],
+  "narrative": [
+   "Paige Summer Moore had turned 17 five days before she disappeared. She was last believed to be at her home in the 1100 block of North Ironwood Avenue in Broken Arrow, Oklahoma, between 1:00 and 6:30 a.m. on July 10, 2012. She was expected at summer school later that day but did not arrive, and her parents reported her missing.",
+   "Police reopened the case after a social media post and a tip in 2024. Over the following year detectives interviewed more than 70 people and searched several locations. In July 2025 the Broken Arrow Police Department said it was treating the case as a homicide. It has not said how it believes she died, and her remains have not been found.",
+   "Investigators are trying to find a dark green 2002 Chevrolet Tracker with the Oklahoma license plate 931KSW. It was last registered in 2016 and may have been abandoned in the Tulsa area.",
+   "In November 2026 the FBI announced a reward of $25,000 for information leading to Moore's recovery or to the arrest and conviction of whoever is responsible. No one has been charged. Tips can be given to the Broken Arrow Police Department at 918-259-8400 or to Crime Stoppers at 918-596-COPS."
+  ],
+  "timeline": [
+   {
+    "date": "2012-07-10",
+    "event": "Moore is reported missing from her home in Broken Arrow."
+   },
+   {
+    "date": "2024",
+    "event": "A social media post and a tip lead police to reopen the case."
+   },
+   {
+    "date": "2025-07-10",
+    "event": "Broken Arrow police are reported to have reclassified the case as a homicide."
+   },
+   {
+    "date": "2026-11-09",
+    "event": "The FBI is reported to be offering a $25,000 reward."
+   }
+  ],
+  "enriched": true
+ },
+ {
+  "id": "betty-jo-norris-1983",
+  "name": "Betty Jo Norris",
+  "type": "Homicide",
+  "status": "Unsolved",
+  "year": 1983,
+  "date": "September 1, 1983 (remains discovered)",
+  "state": "Texas",
+  "city": "Hamilton",
+  "age": 44,
+  "gender": "Female",
+  "summary": "On September 1, 1983, ranchers found the skeleton of a woman beside Highway 36 in rural Hamilton County, Texas. She had been shot once in the head months earlier. She was unidentified for more than 42 years, until advanced DNA testing and genealogy named her in August 2026 as Betty Jo Norris, 44. Her killer has not been identified, and the Texas Rangers are asking for information.",
+  "lastSeen": "Remains found along Highway 36 in rural Hamilton County, Texas, on September 1, 1983",
+  "tags": [
+   "jane doe",
+   "remains identified",
+   "genetic genealogy",
+   "shooting",
+   "texas rangers",
+   "mother"
+  ],
+  "sources": [
+   {
+    "title": "Texas Department of Public Safety - Victim in 1983 Cold Case Murder Now Identified",
+    "url": "https://www.dps.texas.gov/node/6395"
+   },
+   {
+    "title": "FOX 4 - 1983 Texas cold case murder victim identified through advanced DNA testing",
+    "url": "https://www.fox4news.com/news/betty-jo-norris-texas-cold-case-murder-victim-identified"
+   },
+   {
+    "title": "KBTX - 1983 Texas cold case murder victim now identified",
+    "url": "https://www.kbtx.com/2026/10/06/1983-cold-case-murder-victim-now-identified/"
+   }
+  ],
+  "narrative": [
+   "Ranchers working cattle along Highway 36 in rural Hamilton County, west of Waco, Texas, found a skeleton with women's clothing on September 1, 1983. The woman had been shot once in the head several months earlier.",
+   "She had been wearing brown knee-length boots, a blue and white polka dot blouse, blue jeans and a Timex watch, and had two barrettes with orange roses. Statewide appeals, forensic reconstruction images and DNA testing in 2005 did not identify her.",
+   "The Texas Rangers reopened the case in January 2024 and sent evidence to the state crime laboratory in Waco. A sample of male DNA was recovered from the clothing in early 2025, but it was too degraded to produce a profile. Further testing and genealogy work by Bode Technologies, paid for through the state's Sexual Assault Kit Initiative, led in July 2026 to relatives in Brazos and Bell counties.",
+   "They pointed investigators to a man in Belton whose mother had disappeared in the early 1980s. A DNA comparison confirmed on August 20, 2026, that the victim was his mother, Betty Jo Norris, 44. The Texas Department of Public Safety announced the identification on October 5.",
+   "No suspect has been named. The Texas Rangers and the Hamilton County Sheriff's Office are still investigating, and anyone with information can call 254-386-3300."
+  ],
+  "timeline": [
+   {
+    "date": "1983-09-01",
+    "event": "Ranchers find a woman's skeleton along Highway 36 in Hamilton County; she had been shot."
+   },
+   {
+    "date": "2005",
+    "event": "DNA testing does not identify her."
+   },
+   {
+    "date": "2024-01",
+    "event": "The Texas Rangers reopen the case."
+   },
+   {
+    "date": "2026-07",
+    "event": "Advanced DNA testing and genealogy lead investigators to relatives in Brazos and Bell counties."
+   },
+   {
+    "date": "2026-08-20",
+    "event": "A DNA sample from her son confirms that the victim is Betty Jo Norris."
+   },
+   {
+    "date": "2026-10-05",
+    "event": "The Texas Department of Public Safety announces the identification and asks for information about the killing."
+   }
+  ],
+  "enriched": true
+ },
+ {
+  "id": "carla-anderson-1987",
+  "name": "Carla Anderson",
+  "type": "Missing Person",
+  "status": "Unsolved",
+  "year": 1987,
+  "date": "November 13, 1987",
+  "state": "Minnesota",
+  "city": "Wadena",
+  "age": 23,
+  "gender": "Female",
+  "summary": "Carla Beth Anderson, 23, vanished from her locked apartment in Wadena, Minnesota, between the evening of November 13 and noon on November 14, 1987. Her purse was still inside and a rented movie was in the VCR, but her keys and work jacket were gone. Investigators do not believe she left by choice. A reward of up to $25,000 was announced in June 2026.",
+  "lastSeen": "Greenwood Apartments, Wadena, Minnesota, around 8 p.m. on November 13, 1987",
+  "tags": [
+   "vulnerable adult",
+   "apartment",
+   "reward",
+   "foul play suspected"
+  ],
+  "sources": [
+   {
+    "title": "Minnesota Department of Public Safety - Reward offered in investigation of missing Wadena woman",
+    "url": "https://dps.mn.gov/news/bca/reward-offered-investigation-missing-wadena-woman"
+   },
+   {
+    "title": "MPR News - Reward offered in case of Wadena woman who vanished in 1987",
+    "url": "https://www.mprnews.org/story/2026/06/15/rearward-offered-for-carla-anderson-a-wadena-woman-who-vanished-in-1987"
+   },
+   {
+    "title": "The Charley Project - Carla Beth Anderson",
+    "url": "https://charleyproject.org/case/carla-beth-anderson"
+   }
+  ],
+  "narrative": [
+   "Carla Beth Anderson, 23, lived alone at the Greenwood Apartments in Wadena, Minnesota, and worked at a Hardee's restaurant. Investigators describe her as a vulnerable adult. On Friday, November 13, 1987, she had dinner and rented movies with her mother and stepfather, and was back at her apartment around 8 p.m.",
+   "She was due at work at noon the next day but did not arrive, and she did not answer calls. Her apartment was locked, with no sign of a break-in or a struggle. Her purse was inside and one of the rented movies was still in the VCR. Only her apartment keys and her Hardee's jacket were missing.",
+   "Investigators have carried out hundreds of interviews and followed hundreds of leads. They do not believe that Anderson chose to disappear, and they know of no one with a motive to harm her. No witnesses have been found and no arrests have been made.",
+   "On June 15, 2026, the Minnesota Bureau of Criminal Apprehension and Wadena police announced that the nonprofit Spotlight on Crime was offering up to $25,000 for information about her whereabouts and those responsible. Tips can be given to the Wadena Police Department at 218-631-7700 or the BCA at 877-996-6222."
+  ],
+  "timeline": [
+   {
+    "date": "1987-11-13",
+    "event": "Anderson returns to her apartment around 8 p.m. after an evening with her mother and stepfather."
+   },
+   {
+    "date": "1987-11-14",
+    "event": "She does not arrive for work at noon; her apartment is found locked with her purse inside."
+   },
+   {
+    "date": "2026-06-15",
+    "event": "Authorities announce a reward of up to $25,000 from Spotlight on Crime."
    }
   ],
   "enriched": true
